@@ -1,0 +1,213 @@
+ob_id	ob_ime	tot_p
+1	Ajdovščina	19727
+2	Ankaran	3282
+3	Apače	3556
+4	Beltinci	8104
+5	Benedikt	2684
+6	Bistrica ob Sotli	1361
+7	Bled	8250
+8	Bloke	1610
+9	Bohinj	5676
+10	Borovnica	4629
+11	Bovec	3178
+12	Braslovče	5681
+13	Brda	5632
+14	Brezovica	12823
+15	Brežice	24370
+16	Cankova	1740
+17	Celje	48679
+18	Cerklje na Gorenjskem	7901
+19	Cerknica	11718
+20	Cerkno	4546
+21	Cerkvenjak	2179
+22	Cirkulane	2363
+23	Črenšovci	3982
+24	Črna na Koroškem	3201
+25	Črnomelj	14279
+26	Destrnik	2632
+27	Divača	4371
+28	Dobje	942
+29	Dobrepolje	3871
+30	Dobrna	2277
+31	Dobrova-Polhov Gradec	7844
+32	Dobrovnik	1263
+33	Dol pri Ljubljani	6348
+34	Dolenjske Toplice	3589
+35	Domžale	36905
+36	Dornava	2880
+37	Dravograd	8882
+38	Duplek	7015
+39	Gorenja vas-Poljane	7672
+40	Gorišnica	4180
+41	Gorje	2779
+42	Gornja Radgona	8476
+43	Gornji Grad	2552
+44	Gornji Petrovci	2010
+45	Grad	2063
+46	Grosuplje	21333
+47	Hajdina	3873
+48	Hoče-Slivnica	11723
+49	Hodoš	362
+50	Horjul	3006
+51	Hrastnik	8963
+52	Hrpelje-Kozina	4970
+53	Idrija	11729
+54	Ig	7695
+55	Ilirska Bistrica	13399
+56	Ivančna Gorica	17599
+57	Izola	16647
+58	Jesenice	21758
+59	Jezersko	667
+60	Juršinci	2501
+61	Kamnik	29793
+62	Kanal	5245
+63	Kidričevo	6547
+64	Kobarid	4044
+65	Kobilje	532
+66	Kočevje	15623
+67	Komen	3634
+68	Komenda	6482
+69	Koper	53462
+70	Kostanjevica na Krki	2453
+71	Kostel	678
+72	Kozje	3029
+73	Kranj	56639
+74	Kranjska Gora	7689
+75	Križevci	3536
+76	Krško	25833
+77	Kungota	4916
+78	Kuzma	1654
+79	Laško	12976
+80	Lenart	8561
+81	Lendava	10312
+82	Litija	15720
+83	Ljubljana	293218
+84	Ljubno	2542
+85	Ljutomer	11140
+86	Log-Dragomer	3681
+87	Logatec	14699
+88	Loška dolina	3624
+89	Loški Potok	1807
+90	Lovrenc na Pohorju	2958
+91	Luče	1455
+92	Lukovica	5978
+93	Majšperk	4026
+94	Makole	2048
+95	Maribor	113004
+96	Markovci	4022
+97	Medvode	16792
+98	Mengeš	8487
+99	Metlika	8452
+100	Mežica	3567
+101	Miklavž na Dravskem polju	7045
+102	Miren-Kostanjevica	5072
+103	Mirna	2694
+104	Mirna Peč	3077
+105	Mislinja	4532
+106	Mokronog-Trebelno	3164
+107	Moravče	5522
+108	Moravske Toplice	5990
+109	Mozirje	4401
+110	Murska Sobota	18543
+111	Muta	3402
+112	Naklo	5380
+113	Nazarje	2682
+114	Nova Gorica	31824
+115	Novo mesto	37615
+116	Odranci	1595
+117	Oplotnica	4131
+118	Ormož	11890
+119	Osilnica	321
+120	Pesnica	7576
+121	Piran	18432
+122	Pivka	6230
+123	Podčetrtek	3657
+124	Podlehnik	1844
+125	Podvelka	2337
+126	Poljčane	4493
+127	Polzela	6386
+128	Postojna	16753
+129	Prebold	5302
+130	Preddvor	3811
+131	Prevalje	6732
+132	Ptuj	23509
+133	Puconci	5871
+134	Rače-Fram	7749
+135	Radeče	4146
+136	Radenci	5056
+137	Radlje ob Dravi	6181
+138	Radovljica	19325
+139	Ravne na Koroškem	11228
+140	Razkrižje	1237
+141	Rečica ob Savinji	2324
+142	Renče-Vogrsko	4377
+143	Ribnica	9684
+144	Ribnica na Pohorju	1141
+145	Rogaška Slatina	11438
+146	Rogašovci	3125
+147	Rogatec	3055
+148	Ruše	7091
+149	Selnica ob Dravi	4513
+150	Semič	3864
+151	Sevnica	17661
+152	Sežana	13842
+153	Slovenj Gradec	16716
+154	Slovenska Bistrica	26042
+155	Slovenske Konjice	15221
+156	Sodražica	2269
+157	Solčava	524
+158	Središče ob Dravi	1904
+159	Starše	4077
+160	Straža	3881
+161	Sveta Ana	2326
+162	Sveta Trojica v Slovenskih goricah	2194
+163	Sveti Andraž v Slov. goricah	1201
+164	Sveti Jurij ob Ščavnici	2855
+165	Sveti Jurij v Slovenskih goricah	2118
+166	Sveti Tomaž	2015
+167	Šalovci	1372
+168	Šempeter-Vrtojba	6164
+169	Šenčur	8893
+170	Šentilj	8367
+171	Šentjernej	7247
+172	Šentjur	19378
+173	Šentrupert	2935
+174	Škocjan	3419
+175	Škofja Loka	23622
+176	Škofljica	11666
+177	Šmarje pri Jelšah	10361
+178	Šmarješke Toplice	3522
+179	Šmartno ob Paki	3324
+180	Šmartno pri Litiji	5700
+181	Šoštanj	8822
+182	Štore	4396
+183	Tabor	1693
+184	Tišina	3941
+185	Tolmin	10953
+186	Trbovlje	15893
+187	Trebnje	13413
+188	Trnovska vas	1385
+189	Trzin	3900
+190	Tržič	15011
+191	Turnišče	3153
+192	Velenje	33548
+193	Velika Polana	1387
+194	Velike Lašče	4584
+195	Veržej	1371
+196	Videm	5601
+197	Vipava	5822
+198	Vitanje	2266
+199	Vodice	4974
+200	Vojnik	9063
+201	Vransko	2672
+202	Vrhnika	17684
+203	Vuzenica	2652
+204	Zagorje ob Savi	16307
+205	Zavrč	1506
+206	Zreče	6576
+207	Žalec	21477
+208	Železniki	6685
+209	Žetale	1309
+210	Žiri	4990
+211	Žirovnica	4479
+212	Žužemberk	4719

@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_b55312320e1975f749938d9db9e76df5 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_b55312320e1975f749938d9db9e76df5" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_b55312320e1975f749938d9db9e76df5 = L.map(
+                "map_b55312320e1975f749938d9db9e76df5",
+                {
+                    center: [45.9, 13.9],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 8,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_e26fd0a44d9814a7c08f861b2db57af5 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors", "detectRetina": false, "maxNativeZoom": 19, "maxZoom": 19, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            );
+        
+    
+            tile_layer_e26fd0a44d9814a7c08f861b2db57af5.addTo(map_b55312320e1975f749938d9db9e76df5);
+        
+    
+            var marker_a583bddd9aed96c9bbf8d56898c2c9fc = L.marker(
+                [46.36359, 14.0938],
+                {}
+            ).addTo(map_b55312320e1975f749938d9db9e76df5);
+        
+    
+            var icon_f3b13f0b4a9669598ed868d56ff3651d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_a583bddd9aed96c9bbf8d56898c2c9fc.setIcon(icon_f3b13f0b4a9669598ed868d56ff3651d);
+        
+    
+        var popup_d18ccc1e77f28f260334add6c205c638 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_39e2c3daacff776358badab8e0ce15d9 = $(`<div id="html_39e2c3daacff776358badab8e0ce15d9" style="width: 100.0%; height: 100.0%;">Bled</div>`)[0];
+                popup_d18ccc1e77f28f260334add6c205c638.setContent(html_39e2c3daacff776358badab8e0ce15d9);
+            
+        
+
+        marker_a583bddd9aed96c9bbf8d56898c2c9fc.bindPopup(popup_d18ccc1e77f28f260334add6c205c638)
+        ;
+
+        
+    
+    
+            var marker_4dc3ef37fa8662880e13e166e24aa2c4 = L.marker(
+                [45.7816, 14.2055],
+                {}
+            ).addTo(map_b55312320e1975f749938d9db9e76df5);
+        
+    
+            var icon_2136e312879fa5e0185853a26c6ef874 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_4dc3ef37fa8662880e13e166e24aa2c4.setIcon(icon_2136e312879fa5e0185853a26c6ef874);
+        
+    
+        var popup_d6a548b9dc7326adf5224031e6e99f02 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a1a3314479c969c81ab6d646d0bda40d = $(`<div id="html_a1a3314479c969c81ab6d646d0bda40d" style="width: 100.0%; height: 100.0%;">Postojna Cave</div>`)[0];
+                popup_d6a548b9dc7326adf5224031e6e99f02.setContent(html_a1a3314479c969c81ab6d646d0bda40d);
+            
+        
+
+        marker_4dc3ef37fa8662880e13e166e24aa2c4.bindPopup(popup_d6a548b9dc7326adf5224031e6e99f02)
+        ;
+
+        
+    
+    
+            var marker_88f2a97d6e81fa936254400023dc4968 = L.marker(
+                [45.5285, 13.568],
+                {}
+            ).addTo(map_b55312320e1975f749938d9db9e76df5);
+        
+    
+            var icon_c13bf9e5374e7fad5666c084067694a9 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_88f2a97d6e81fa936254400023dc4968.setIcon(icon_c13bf9e5374e7fad5666c084067694a9);
+        
+    
+        var popup_d7bdb5327523f9de48de8f5a17e09c8b = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_56262723b890c96604a2f596771c1435 = $(`<div id="html_56262723b890c96604a2f596771c1435" style="width: 100.0%; height: 100.0%;">Piran</div>`)[0];
+                popup_d7bdb5327523f9de48de8f5a17e09c8b.setContent(html_56262723b890c96604a2f596771c1435);
+            
+        
+
+        marker_88f2a97d6e81fa936254400023dc4968.bindPopup(popup_d7bdb5327523f9de48de8f5a17e09c8b)
+        ;
+
+        
+    
+    
+            var marker_350420b2a679347b6f600060b194f9ab = L.marker(
+                [46.3670821, 14.1096822],
+                {}
+            ).addTo(map_b55312320e1975f749938d9db9e76df5);
+        
+    
+            var icon_9312499e726b7bb6b810d5a02b244762 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_350420b2a679347b6f600060b194f9ab.setIcon(icon_9312499e726b7bb6b810d5a02b244762);
+        
+    
+        var popup_0a50f71ffa80f991df008ec72d856167 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_a0759b4eda12c616d4e7fe592680b783 = $(`<div id="html_a0759b4eda12c616d4e7fe592680b783" style="width: 100.0%; height: 100.0%;">Transacciones: 4866<br>Estatus: Cajero automático disponible y funciona sin errores<br>Distancia: 1.28 km</div>`)[0];
+                popup_0a50f71ffa80f991df008ec72d856167.setContent(html_a0759b4eda12c616d4e7fe592680b783);
+            
+        
+
+        marker_350420b2a679347b6f600060b194f9ab.bindPopup(popup_0a50f71ffa80f991df008ec72d856167)
+        ;
+
+        
+    
+    
+            var marker_6890367c400b69e253f0dcbd76486e00 = L.marker(
+                [45.5139258, 13.5888064],
+                {}
+            ).addTo(map_b55312320e1975f749938d9db9e76df5);
+        
+    
+            var icon_3a0aa0200e75d7397f421ac77320f608 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_6890367c400b69e253f0dcbd76486e00.setIcon(icon_3a0aa0200e75d7397f421ac77320f608);
+        
+    
+        var popup_e2d8d075f2814ce56b88cb2eff762ba5 = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_c9c62b144088f0f64921e664fbd35805 = $(`<div id="html_c9c62b144088f0f64921e664fbd35805" style="width: 100.0%; height: 100.0%;">Transacciones: 4797<br>Estatus: Cajero automático disponible y funciona sin errores<br>Distancia: 2.29 km</div>`)[0];
+                popup_e2d8d075f2814ce56b88cb2eff762ba5.setContent(html_c9c62b144088f0f64921e664fbd35805);
+            
+        
+
+        marker_6890367c400b69e253f0dcbd76486e00.bindPopup(popup_e2d8d075f2814ce56b88cb2eff762ba5)
+        ;
+
+        
+    
+    
+            var marker_a589b878777899b608a1a9c7de6113d3 = L.marker(
+                [45.77548, 14.2125],
+                {}
+            ).addTo(map_b55312320e1975f749938d9db9e76df5);
+        
+    
+            var icon_30d7c0b8c9edd7245f96800b559b4843 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_a589b878777899b608a1a9c7de6113d3.setIcon(icon_30d7c0b8c9edd7245f96800b559b4843);
+        
+    
+        var popup_18260e79d0a757e98edc46365ab3e3fc = L.popup({"maxWidth": "100%"});
+
+        
+            
+                var html_6ee2c9f37c05ca50cfc4bb4e82e2499f = $(`<div id="html_6ee2c9f37c05ca50cfc4bb4e82e2499f" style="width: 100.0%; height: 100.0%;">Transacciones: 4781<br>Estatus: Cajero automático disponible y funciona sin errores<br>Distancia: 0.87 km</div>`)[0];
+                popup_18260e79d0a757e98edc46365ab3e3fc.setContent(html_6ee2c9f37c05ca50cfc4bb4e82e2499f);
+            
+        
+
+        marker_a589b878777899b608a1a9c7de6113d3.bindPopup(popup_18260e79d0a757e98edc46365ab3e3fc)
+        ;
+
+        
+    
+</script>
+</html>

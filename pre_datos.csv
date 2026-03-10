@@ -1,0 +1,1051 @@
+termId,bankId,location,address,city,postCode,printer,deposit,availability,cards,specialPayments,bna,transactionReceipt,latitude,longitude,status,status_description
+BA00002N,0250,OTP LJUBLJANA SLOVENSKA,Slovenska cesta 50,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0554117,14.5051585,1,Cajero automático disponible y funciona sin errores
+BA00003N,0250,NKBM LJUBLJANA SMELT,Dunajska cesta 160,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0827836,14.5138754,1,Cajero automático disponible y funciona sin errores
+BA00006S,0900,PETROL VRTOJBA SEVER,Mednarodni prehod 1A,Vrtojba,5290      ,True,False,False,DECPVR,False,False,False,45.9205469,13.6285905,1,Cajero automático disponible y funciona sin errores
+BA00013N,0250,KRESIJA,Adamič-Lundrovo nabrežje 2,Ljubljana,1000      ,True,False,False,PVCEDR,False,False,False,46.051018,14.5065933,0,Cajero automático no disponible
+BA00014N,0250,KRESIJA,Adamič-Lundrovo nabrežje 2,Ljubljana,1000      ,True,False,False,PVCEDR,False,True,False,46.051018,14.5065933,1,Cajero automático disponible y funciona sin errores
+BA00015N,0250,KRESIJA,Adamič-Lundrovo nabrežje 2,Ljubljana,1000      ,True,False,False,PVCEDR,False,False,False,46.051018,14.5065933,0,Cajero automático no disponible
+BA00027N,0250,OTP LJUBLJANA BEŽIGRAD,Dunajska cesta 48,Ljubljana,1000      ,True,False,False,PVCEDR,False,True,False,46.0640029,14.5089986,1,Cajero automático disponible y funciona sin errores
+BA00028N,0250,BTC LJUBLJANA HALA A APG,Šmartinska cesta 152,Ljubljana,1000      ,True,False,True,PVCEDR,False,True,False,46.0655743,14.5432646,1,Cajero automático disponible y funciona sin errores
+BA00029N,0250,BTC LJUBLJANA HALA A,Šmartinska cesta 152,Ljubljana,1000      ,True,False,True,PVCEDR,False,False,False,46.0655743,14.5432646,1,Cajero automático disponible y funciona sin errores
+BA00036S,0250,OTP NOVA GORICA C1 APG,Kidričeva ulica 11,Nova Gorica,5000      ,True,False,False,DECPVR,False,True,False,45.9574478,13.6483792,0,Cajero automático no disponible
+BA00052N,0900,ENOTA BANKE,Trg republike 2,Ljubljana,1000      ,True,True,True,DECPVR,False,True,False,46.0506399,14.5001996,1,Cajero automático disponible y funciona sin errores
+BA00056N,0590,POSLOVALNICA ŠUMI,Slovenska cesta 16,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0509848,14.5054116,1,Cajero automático disponible y funciona sin errores
+BA00057N,0590,CENTER LEDINA,Kotnikova ulica 5,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0539937,14.5129355,1,Cajero automático disponible y funciona sin errores
+BA00059N,0590,ENOTA BANKE,Ul. škofa Maksimilijana Držečnika 6,Maribor,2000      ,True,False,False,DECPVR,False,True,False,46.5595601,15.6492159,1,Cajero automático disponible y funciona sin errores
+BA00062N,0900,ENOTA BANKE,Slovenska cesta 61,Mengeš,1234      ,True,False,False,DECPVR,False,True,False,46.1629505,14.5712619,1,Cajero automático disponible y funciona sin errores
+BA00067S,0900,ENOTA BANKE BA1,Proletarska cesta 2A,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0562831,14.5340108,1,Cajero automático disponible y funciona sin errores
+BA00068S,0900,MERCATOR,Podutiška cesta 161,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0735713,14.44955,1,Cajero automático disponible y funciona sin errores
+BA00069S,0900,MERCATOR,Trg komandanta Staneta 6,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0755368,14.4813084,1,Cajero automático disponible y funciona sin errores
+BA00073S,0900,PETROL TIVOLSKA,Tivolska cesta 43,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0580804,14.5034427,1,Cajero automático disponible y funciona sin errores
+BA00080N,0900,MERCATOR ČRNUČE,Cesta 24. junija 17,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0990092,14.5265259,0,Cajero automático no disponible
+BA00083N,0900,PETROL,Mlakarjeva ulica 79,Šenčur,4000      ,True,False,False,DECPVR,False,False,False,46.2379144,14.4122185,1,Cajero automático disponible y funciona sin errores
+BA00084S,0900,PETROL KOROŠKA,Koroška cesta 53b,Kranj,4000      ,True,False,False,DECPVR,False,False,False,46.2474196,14.3496203,1,Cajero automático disponible y funciona sin errores
+BA00089S,0900,TC KATICA,Ronkova ulica 4,Slovenj Gradec,2380      ,True,False,False,DECPVR,False,False,False,46.5029987,15.0854817,1,Cajero automático disponible y funciona sin errores
+BA00090S,0900,TUŠ ČEČOVJE,Čečovje 5,Ravne na Koroškem,2390      ,True,False,False,DECPVR,False,False,False,46.5422899,14.9654189,1,Cajero automático disponible y funciona sin errores
+BA00093S,0900,ENOTA BANKE,Glavni trg 30,Slovenj Gradec,2380      ,True,False,False,DECPVR,False,True,False,46.508987,15.078181,1,Cajero automático disponible y funciona sin errores
+BA00094N,0900,MERCATOR ŠENTJANŽ,Šentjanž pri Dravogradu 75,Šentjanž pri Dravogradu,2373      ,True,False,False,DECPVR,False,False,False,46.5618735,15.0390112,3,Impresión de recibo no disponible
+BA00095C,0900,PRI POŠTI,Šmartno pri Slovenj Gradcu 60,Šmartno pri Slovenj Gradcu,2383      ,True,False,False,DECPVR,False,False,False,46.4935427,15.1067528,1,Cajero automático disponible y funciona sin errores
+BA00096N,0900,ENOTA BANKE,Trg 4. julija 44,Dravograd,2370      ,True,False,False,DECPVR,False,True,False,46.5900028,15.0194701,1,Cajero automático disponible y funciona sin errores
+BA00097N,0900,ENOTA BANKE,Trg svobode 16,Mežica,2392      ,True,False,False,DECPVR,False,True,False,46.5213474,14.852729,1,Cajero automático disponible y funciona sin errores
+BA00100N,0900,ENOTA BANKE,Mariborska cesta 7,Radlje ob Dravi,2360      ,True,False,False,DECPVR,False,True,False,46.6146927,15.2246171,1,Cajero automático disponible y funciona sin errores
+BA00101N,0900,ENOTA BANKE,Prežihova ulica 3,Ravne na Koroškem,2390      ,True,False,False,DECPVR,False,True,False,46.5448431,14.9633529,1,Cajero automático disponible y funciona sin errores
+BA00132N,0900,ENOTA BANKE,Trg svobode 2,Črnomelj,8340      ,True,False,False,DECPVR,False,True,False,45.5705191,15.1928277,0,Cajero automático no disponible
+BA00134S,0900,ENOTA BANKE,Seidlova cesta 3,Novo mesto,8000      ,True,False,False,DECPVR,False,True,False,45.8056007,15.1638791,1,Cajero automático disponible y funciona sin errores
+BA00141N,0900,ENOTA BANKE,Gubčeva cesta 8,Trebnje,8210      ,True,False,False,DECPVR,False,True,False,45.9078494,15.0090785,1,Cajero automático disponible y funciona sin errores
+BA00149N,0250,OTP SEŽANA,Partizanska cesta 41,Sežana,6210      ,True,False,False,PVCEDR,False,True,False,45.7071131,13.8687272,1,Cajero automático disponible y funciona sin errores
+BA00188C,0250,STARSE,Starše 89L,Starše,2205      ,True,False,False,DECPVR,False,False,False,46.4677297,15.7648206,1,Cajero automático disponible y funciona sin errores
+BA00192S,0250,OTP MARIBOR TABOR,Kardeljeva cesta 61,Maribor,2000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00193N,0250,TUŠ,Ulica Staneta Severja 10a,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,46.5369934,15.6320278,3,Impresión de recibo no disponible
+BA00206N,0250,OTP VELENJE,Kersnikova cesta 1,Velenje,3320      ,True,False,False,DECPVR,False,True,False,46.3629128,15.1088974,1,Cajero automático disponible y funciona sin errores
+BA00209N,0250,OTP JESENICE,Cesta maršala Tita 39a,Jesenice,4270      ,True,False,False,DECPVR,False,True,False,46.4377353,14.0499728,1,Cajero automático disponible y funciona sin errores
+BA00210N,0250,OTP TRŽIČ,Cankarjeva cesta 1a,Tržič,4290      ,True,False,False,PVCEDR,False,True,False,46.3627646,14.3093328,1,Cajero automático disponible y funciona sin errores
+BA00251N,0900,LEKARNA TOPLAK,Potrčeva cesta 23,Ptuj,2250      ,True,False,False,DECPVR,False,False,False,46.4260946,15.877092,1,Cajero automático disponible y funciona sin errores
+BA00254N,0900,ENOTA BANKE,Trg republike 2,Ljubljana,1000      ,True,False,True,DECPVR,False,True,False,46.0500505,14.5004647,1,Cajero automático disponible y funciona sin errores
+BA00256S,0900,INŠTITUT JOŽEF ŠTEFAN,Jamova cesta 39,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0422981,14.488922,1,Cajero automático disponible y funciona sin errores
+BA00258S,0900,MAXIMARKET,Trg republike 1,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.05037,14.50131,1,Cajero automático disponible y funciona sin errores
+BA00265S,0900,POSLOVALNIVA PTUJ,Vinarski trg 1,Ptuj,2250      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00266N,0900,PETROL BS PTUJ ORMOŠKA,Ormoška cesta 26b,Ptuj,2250      ,True,False,False,DECPVR,False,False,False,46.4167758,15.8802454,1,Cajero automático disponible y funciona sin errores
+BA00298N,0250,MERCATOR,Prušnikova ulica 12,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,46.5425421,15.626814,1,Cajero automático disponible y funciona sin errores
+BA00300C,0250,TRGOVINA LIPA,Fram 203,Fram,2313      ,True,False,False,DECPVR,False,False,False,46.4573459,15.6363505,1,Cajero automático disponible y funciona sin errores
+BA00301S,0250,APOLON BAR,Kramarjeva ulica 1,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5278289,15.6810006,1,Cajero automático disponible y funciona sin errores
+BA00303C,0250,MERCATOR,Ptujska cesta 155,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.528724,15.673121,1,Cajero automático disponible y funciona sin errores
+BA00305N,0250,DROGERIE MARKT,Jurčičeva ulica 4,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,46.5590936,15.6467611,1,Cajero automático disponible y funciona sin errores
+BA00307C,0250,MERCATOR,Borštnikova ulica 33a,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5368601,15.6238559,1,Cajero automático disponible y funciona sin errores
+BA00308N,0250,TRGOVINA PARIŠKE KOMUNE,Ulica Pariške komune 40,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5476223,15.6464404,1,Cajero automático disponible y funciona sin errores
+BA00309C,0250,TRGOVINA GORIŠKA,Goriška ulica 10,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5399097,15.6376624,1,Cajero automático disponible y funciona sin errores
+BA00311N,0250,MERCATOR,Pohorska cesta 18,Spodnje Hoče,2311      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00316S,0900,ONKOLOŠKI INŠTITUT,Zaloška cesta 2,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0522248,14.5207694,1,Cajero automático disponible y funciona sin errores
+BA00322S,0900,KRAJEVNA SKUPNOS PRULE,Prijateljeva ulica 2,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.04409,14.5084,1,Cajero automático disponible y funciona sin errores
+BA00327S,0900,AVTOBUSNA POSTAJA LJUBLJANA,Trg Osvobodilne fronte 4,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.057698,14.509337,1,Cajero automático disponible y funciona sin errores
+BA00328S,0900,STANOVANJSKI BLOK,Kotnikova ulica 16,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0558202,14.5136782,1,Cajero automático disponible y funciona sin errores
+BA00334S,0900,MERCATOR,Medvoška cesta 3,Medvode,1215      ,True,False,False,DECPVR,False,False,False,46.140471,14.4120226,1,Cajero automático disponible y funciona sin errores
+BA00336N,0900,ŠPORTNA DVORANA,Glavarjeva cesta 37,Komenda,1000      ,True,False,False,DECPVR,False,False,False,46.2017523,14.5421949,1,Cajero automático disponible y funciona sin errores
+BA00338N,0900,TUŠ BAKOVNIK,Ljubljanska cesta 14,Kamnik,1240      ,True,False,False,DECPVR,False,False,False,46.2088001,14.5982387,1,Cajero automático disponible y funciona sin errores
+BA00339N,0900,PETROL BARJE JUG,Cesta dveh cesarjev 73,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0288169,14.4784243,1,Cajero automático disponible y funciona sin errores
+BA00340N,0900,PETROL BARJE SEVER,Cesta dveh cesarjev 71,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0291468,14.481741,1,Cajero automático disponible y funciona sin errores
+BA00341N,0900,UPRAVNA ENOTA VIČ,Trg mladinskih delov. brigad 7,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.047068,14.495264,1,Cajero automático disponible y funciona sin errores
+BA00342N,0900,TUŠ MESTNI LOG,Cesta v Mestni log 84,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0353132,14.4823941,1,Cajero automático disponible y funciona sin errores
+BA00343N,0900,MERCATOR VRHNIKA BA1,Robova cesta 6,Vrhnika,1360      ,True,False,False,DECPVR,False,False,False,45.9675012,14.2972172,1,Cajero automático disponible y funciona sin errores
+BA00345N,0900,PETROL LOM 1,Notranjska cesta 75,Logatec,1370      ,True,False,False,DECPVR,False,False,False,45.8985358,14.2551255,1,Cajero automático disponible y funciona sin errores
+BA00346N,0900,MERCATOR,Cesta na Bokalce 9,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0475139,14.4532839,1,Cajero automático disponible y funciona sin errores
+BA00347S,0900,ŠTUDENTSKO NASELJE,Svetčeva ulica 9,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0516138,14.4876958,1,Cajero automático disponible y funciona sin errores
+BA00348S,0900,PRISTAVA PRI POLHOVEM GRADCU,Pristava pri Polh. Gradcu 4,Pristava pri Polh. Gradcu,1355      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00351S,0900,TUŠ,Jakčeva ulica 41,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0535101,14.5447991,0,Cajero automático no disponible
+BA00352S,0900,MERCATOR,Zaloška cesta 168A,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0546766,14.5768915,1,Cajero automático disponible y funciona sin errores
+BA00357S,0900,EMPORIUM,Šmartinska cesta 152,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.06359,14.54751,1,Cajero automático disponible y funciona sin errores
+BA00360S,0900,PETROL,Zaloška cesta 60A,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0558801,14.5389252,1,Cajero automático disponible y funciona sin errores
+BA00361S,0900,Želežniška postaja,Trg Osvobodilne fronte 6,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0581224,14.510527,1,Cajero automático disponible y funciona sin errores
+BA00364S,0900,OMV DOL PRI LJUBLJANI,Dol pri Ljubljani 40,Dol pri Ljubljani,1262      ,True,False,False,DECPVR,False,False,False,46.0900818,14.6510355,1,Cajero automático disponible y funciona sin errores
+BA00365S,0900,MERCATOR TEHNIKA,Pot k sejmišču 32,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0990031,14.5360452,1,Cajero automático disponible y funciona sin errores
+BA00370S,0900,MERCATOR VOJKOVA,Vojkova cesta 75,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0778322,14.519496,1,Cajero automático disponible y funciona sin errores
+BA00374S,0900,TRŽNICA KOSEZE-ZUNAJ,Vodnikova cesta 187,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0740428,14.475285,1,Cajero automático disponible y funciona sin errores
+BA00376S,0900,ENOTA BANKE - LECLERC BA1,Jurčkova cesta 225,Ljubljana,1000      ,True,False,True,DECPVR,False,True,False,46.0202672,14.5366758,1,Cajero automático disponible y funciona sin errores
+BA00380N,0900,POSLOVALNICA VIR,Šaranovičeva cesta 21,Domžale,1230      ,True,False,False,DECPVR,False,True,False,46.1478657,14.6102477,1,Cajero automático disponible y funciona sin errores
+BA00383N,0900,GP TROJANE,Trojane 11,Trojane,1222      ,True,False,False,DECPVR,False,False,False,46.1881904,14.8837814,1,Cajero automático disponible y funciona sin errores
+BA00388S,0250,PENZION PETELIN,Čolnikov trg 1,Benedikt,2234      ,True,False,False,DECPVR,False,False,False,46.6066905,15.8906125,1,Cajero automático disponible y funciona sin errores
+BA00389N,0250,MERCATOR RUŠE,Falska cesta 18,Ruše,2342      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00390N,0250,OTP MARIBOR KOROŠKA VRATA,Turnerjeva ulica 17,Maribor,2000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00393N,0250,Mercator Maja,Vrbanska cesta 3,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,46.5621152,15.6366234,1,Cajero automático disponible y funciona sin errores
+BA00394N,0250,Mercator Market Selnica,Gasilska ulica 2,Selnica ob Dravi,2352      ,True,False,False,DECPVR,False,False,False,46.550926,15.491686,1,Cajero automático disponible y funciona sin errores
+BA00397N,0250,INA SPODNJI DUPLEK,Cesta 4. julija 69,Spodnji Duplek,2241      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00398N,0250,KAMNICA,Cesta v Rošpoh 22,Kamnica,2351      ,True,False,False,DECPVR,False,True,False,46.5732659,15.6122789,1,Cajero automático disponible y funciona sin errores
+BA00399C,0250,BS BEZENA,Bezenska pot 99,Ruše,2342      ,True,False,False,DECPVR,False,False,False,46.5426367,15.5273962,1,Cajero automático disponible y funciona sin errores
+BA00400N,0250,MARIBOR MERKUR SOKOLSKA,Sokolska ulica 58,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,46.5583121,15.6194066,1,Cajero automático disponible y funciona sin errores
+BA00403N,0250,SLADKI VRH,Sladki Vrh 5,Sladki Vrh,2214      ,True,False,False,PVCEDR,False,False,False,46.6977693,15.7368096,1,Cajero automático disponible y funciona sin errores
+BA00406N,0250,MERCATOR,Obrobna ulica 1,Bresternica,2354      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00407N,0250,MAKSINA,Zgornja Kungota 10f,Zgornja Kungota,2201      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00408C,0250,LEKARNA BREZJE,Ulica borcev 1B,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5361806,15.6881649,1,Cajero automático disponible y funciona sin errores
+BA00410C,0250,MERCATOR,Cerkvenjak 13B,Cerkvenjak,2236      ,True,False,False,DECPVR,False,False,False,46.5677985,15.9433153,1,Cajero automático disponible y funciona sin errores
+BA00415S,0250,OTP LJUBLJANA CENTER I APG 2,Ajdovščina 4,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0536281,14.5052628,1,Cajero automático disponible y funciona sin errores
+BA00417S,0250,OTP POSTOJNA,Tržaška cesta 59,Postojna,6230      ,True,False,False,DECPVR,False,True,False,45.7697267,14.1937839,1,Cajero automático disponible y funciona sin errores
+BA00420S,0250,OTP ŠKOFJA LOKA,Kapucinski trg 4,Škofja Loka,4220      ,True,False,False,DECPVR,False,True,False,46.1677229,14.3050832,1,Cajero automático disponible y funciona sin errores
+BA00424S,0250,OTP KAMNIK,Glavni trg 13,Kamnik,1240      ,True,False,False,DECPVR,False,True,False,46.2257791,14.6116534,1,Cajero automático disponible y funciona sin errores
+BA00426S,0250,OTP ILIRSKA BISTRICA,Kosovelova ulica 2,Ilirska Bistrica,6250      ,True,False,False,DECPVR,False,True,False,45.5713949,14.2410611,1,Cajero automático disponible y funciona sin errores
+BA00429S,0250,OTP BREŽICE I,Cesta prvih borcev 39,Brežice,8250      ,True,False,False,DECPVR,False,True,False,45.9058755,15.5918284,1,Cajero automático disponible y funciona sin errores
+BA00434S,0250,OTP KRANJ CENTER,Koroška cesta 5,Kranj,4000      ,True,False,False,DECPVR,False,True,False,46.2422507,14.3553406,1,Cajero automático disponible y funciona sin errores
+BA00439S,0250,OTP NOVO MESTO NOVI TRG,Novi trg 3,Novo mesto,8000      ,True,False,False,DECPVR,False,True,False,45.8048627,15.1652775,1,Cajero automático disponible y funciona sin errores
+BA00446S,0900,AVTOHISA REAL  ,Vodovodna cesta 93,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0747725,14.5037977,1,Cajero automático disponible y funciona sin errores
+BA00453S,0900,PETROL AJDOVŠČINA,Vipavska cesta 4C,Ajdovščina,5270      ,True,False,False,DECPVR,False,False,False,45.8827117,13.9109247,1,Cajero automático disponible y funciona sin errores
+BA00455S,0900,PETROL LAŠKO,Celjska cesta 40,Laško,3270      ,True,False,False,DECPVR,False,False,False,46.1673303,15.2329008,0,Cajero automático no disponible
+BA00468S,0900,Mercator,Nove Fužine 41,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.055256,14.563406,1,Cajero automático disponible y funciona sin errores
+BA00469S,0900,PETROL VOJKOVA,Vojkova cesta 51,Nova Gorica,5000      ,True,False,False,DECPVR,False,False,False,45.9623313,13.6495961,1,Cajero automático disponible y funciona sin errores
+BA00470S,0900,PETROL,Jagodje 9,Izola,2390      ,True,False,False,DECPVR,False,False,False,45.5259834,13.648917,1,Cajero automático disponible y funciona sin errores
+BA00471S,0900,HOTEL KRKA,Strunjan 148,Strunjan,6320      ,True,False,False,DECPVR,False,False,False,45.532464,13.6027313,1,Cajero automático disponible y funciona sin errores
+BA00486S,0250,MERCATOR,Partizanska cesta 7,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5603376,15.6500861,1,Cajero automático disponible y funciona sin errores
+BA00490S,0900,ENOTA BANKE,Prešernova ulica 27,Celje,3000      ,True,False,False,DECPVR,False,True,False,46.2326486,15.2669535,1,Cajero automático disponible y funciona sin errores
+BA00491S,0900,ENOTA BANKE,Trg Matije Gubca 1,Krško,8270      ,True,False,False,DECPVR,False,True,False,45.9579966,15.4944917,1,Cajero automático disponible y funciona sin errores
+BA00492N,0900,POSLOVALNICA SEVNICA BA1,Trg svobode 6,Sevnica,8290      ,True,False,False,DECPVR,False,False,False,46.0098077,15.3023513,1,Cajero automático disponible y funciona sin errores
+BA00499N,0900,ENOTA BANKE,Šmartinska cesta 152,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0688428,14.5423628,1,Cajero automático disponible y funciona sin errores
+BA00500S,0900,POSL.NOVE JARŠE BA1,Šmartinska cesta 152,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0689024,14.5423199,1,Cajero automático disponible y funciona sin errores
+BA00505C,0900,PLAVA LAGUNA BA2,Linhartova cesta 3,Ljubinje,1000      ,True,False,False,DECPVR,False,True,False,46.0640117,14.5096808,1,Cajero automático disponible y funciona sin errores
+BA00512S,0900,ENOTA BANKE,Cesta na Brdo 9,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0445174,14.4763518,1,Cajero automático disponible y funciona sin errores
+BA00514S,0900,ENOTA BANKE,Tržaška cesta 19a,Logatec,1370      ,True,False,False,DECPVR,False,True,False,45.9173217,14.2262493,1,Cajero automático disponible y funciona sin errores
+BA00516N,0900,ENOTA BANKE,Trg Karla Grabeljška 2a,Vrhnika,5000      ,True,True,False,DECPVR,False,True,False,45.9665107,14.2985082,1,Cajero automático disponible y funciona sin errores
+BA00517N,0900,ENOTA BANKE,Cesta 4. maja 65,Cerknica,1380      ,True,True,False,DECPVR,False,True,False,45.7940561,14.3603067,1,Cajero automático disponible y funciona sin errores
+BA00525N,0900,ENOTA BANKE,Zadobrovška cesta 14,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0560536,14.5843639,1,Cajero automático disponible y funciona sin errores
+BA00526S,0900,ENOTA BANKE,Cesta v Mestni log 7,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0380041,14.4987253,1,Cajero automático disponible y funciona sin errores
+BA00527N,0900,Riharjeva,Riharjeva ulica 38,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0390235,14.4993492,1,Cajero automático disponible y funciona sin errores
+BA00528S,0900,ENOTA BANKE,Ploščad Osvobodilne fronte 3,Ivančna Gorica,1295      ,True,False,False,DECPVR,False,True,False,0.0,14.8057568,1,Cajero automático disponible y funciona sin errores
+BA00529N,0900,ENOTA BANKE,Cesta ob Sori 3,Medvode,1215      ,True,False,False,DECPVR,False,False,False,46.1387042,14.411857,1,Cajero automático disponible y funciona sin errores
+BA00530N,0900,ENOTA BANKE,Celjska cesta 2,Slovenske Konjice,3210      ,True,True,False,DECPVR,False,True,False,46.3385223,15.4232116,1,Cajero automático disponible y funciona sin errores
+BA00533S,0900,ENOTA BANKE,Cesta Zore Perello-Godina 7,Koper,6000      ,True,False,False,DECPVR,False,True,False,45.54376,13.72813,1,Cajero automático disponible y funciona sin errores
+BA00534N,0900,Poslovalnica Grosuplje,Taborska cesta 3,Grosuplje,1290      ,True,False,False,DECPVR,False,True,False,45.9565965,14.6532849,1,Cajero automático disponible y funciona sin errores
+BA00536N,0900,ENOTA BANKE,Goriška cesta 20,Ajdovščina,5270      ,True,False,False,DECPVR,False,True,False,45.887389,13.904309,1,Cajero automático disponible y funciona sin errores
+BA00537S,0900,POSLOVALNICA ŠKOFJA LOKA,Kapucinski trg 9,Škofja Loka,4220      ,True,False,False,DECPVR,False,True,False,46.1662639,14.3082847,1,Cajero automático disponible y funciona sin errores
+BA00542S,0900,ENOTA BANKE,Nove Fužine 33,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0549325,14.5588095,1,Cajero automático disponible y funciona sin errores
+BA00544S,0900,,Proletarska cesta 2a,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0562831,14.5340108,1,Cajero automático disponible y funciona sin errores
+BA00545S,0900,ENOTA BANKE,Glavni trg 10,Kamnik,1240      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00546S,0900,POSLOVALNICA KAMNIK BA1,Glavni trg 102,Kamnik,1241      ,True,False,False,DECPVR,False,True,False,46.2254132,14.6113139,1,Cajero automático disponible y funciona sin errores
+BA00547N,0900,ENOTA BANKE,Nove Fužine 33,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0546349,14.5589236,1,Cajero automático disponible y funciona sin errores
+BA00550N,0900,POSLOVALNICA NOVA GORICA,Bevkov trg 3,Nova Gorica,5000      ,True,True,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00554N,0900,ENOTA BANKE,Ljubljanska cesta 45,Kamnik,1240      ,True,True,False,DECPVR,False,True,False,46.2029847,14.5977623,1,Cajero automático disponible y funciona sin errores
+BA00560S,0900,ENOTA BANKE,Trg zbora odposlancev 20,Kočevje,1330      ,True,False,False,DECPVR,False,True,False,45.6372971,14.8606254,1,Cajero automático disponible y funciona sin errores
+BA00562N,0900,POSLOVALNICA RIBNICA,Škrabčev trg 11,Ribnica,1310      ,True,False,False,DECPVR,False,True,False,45.7379225,14.7283296,1,Cajero automático disponible y funciona sin errores
+BA00569C,0250,TRGOVSKA HIŠA,Delpinova ulica 22,Nova Gorica,5000      ,True,False,False,DECPVR,False,False,False,45.9566222,13.6459232,1,Cajero automático disponible y funciona sin errores
+BA00570S,0250,MARKET ŠEMPAS,Šempas 29,Šempas,5261      ,True,False,False,DECPVR,False,False,False,45.9281764,13.7465427,3,Impresión de recibo no disponible
+BA00573N,0900,MERCATOR,Kolodvorska ulica 2a,Ribnica,1310      ,True,False,False,DECPVR,False,False,False,45.7399175,14.7272663,1,Cajero automático disponible y funciona sin errores
+BA00575N,0900,AMZS,Podjetniško naselje Kočevje 14,Kočevje,1330      ,True,False,False,DECPVR,False,False,False,45.6540487,14.8507558,1,Cajero automático disponible y funciona sin errores
+BA00577S,0250,TRŽNICA MARIBOR,Vodnikov trg 7,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5578183,15.640985,1,Cajero automático disponible y funciona sin errores
+BA00580S,0900,ŽANA ŽALEC,Mestni trg 2,Žalec,3310      ,True,False,False,DECPVR,False,False,False,46.2530831,15.1614125,1,Cajero automático disponible y funciona sin errores
+BA00581S,0250,OTP TREBNJE,Gubčeva cesta 16,Trebnje,8210      ,True,False,False,DECPVR,False,True,False,45.9080975,15.0102118,1,Cajero automático disponible y funciona sin errores
+BA00585S,0250,OTP DOMŽALE,Ljubljanska cesta 85,Domžale,1230      ,True,False,False,DECPVR,False,True,False,46.1419647,14.5935628,1,Cajero automático disponible y funciona sin errores
+BA00586S,0250,OTP GROSUPLJE,Taborska cesta 2,Grosuplje,1290      ,True,False,False,DECPVR,False,True,False,45.9576066,14.6531412,1,Cajero automático disponible y funciona sin errores
+BA00588S,0250,OTP LITIJA,Jerebova ulica 14,Litija,1270      ,True,False,False,DECPVR,False,True,False,46.0571071,14.8305954,1,Cajero automático disponible y funciona sin errores
+BA00589S,0250,OTP ZAGORJE OB SAVI,Kopališka ulica 14,Zagorje ob Savi,1410      ,True,False,False,DECPVR,False,True,False,46.1372626,14.9902532,1,Cajero automático disponible y funciona sin errores
+BA00591S,0250,OTP KOČEVJE,Trg zbora odposlancev 18,Kočevje,1330      ,True,False,False,DECPVR,False,True,False,45.638867,14.859193,1,Cajero automático disponible y funciona sin errores
+BA00595S,0250,OTP MOZIRJE,Šmihelska cesta 2,Mozirje,3330      ,True,False,False,DECPVR,False,True,False,46.3404795,14.9654951,1,Cajero automático disponible y funciona sin errores
+BA00596S,0250,CELJE VRUNČEVA,Vrunčeva ulica 2,Celje,3000      ,True,False,False,DECPVR,False,True,False,46.234411,15.2661574,1,Cajero automático disponible y funciona sin errores
+BA00607S,0250,OTP LJUTOMER,Stari trg 7,Ljutomer,9240      ,True,False,False,DECPVR,False,True,False,46.5171129,16.1976,1,Cajero automático disponible y funciona sin errores
+BA00609S,0250,OTP  MARIBOR EUROPARK,Pobreška cesta 18,Maribor,2000      ,True,False,True,DECPVR,False,True,False,46.553977,15.653144,1,Cajero automático disponible y funciona sin errores
+BA00610N,0250,MARIBOR EUROPARK SPAR,Pobreška cesta 18,Maribor,2000      ,True,False,True,DECPVR,False,False,False,46.5547987,15.6528501,1,Cajero automático disponible y funciona sin errores
+BA00614S,0900,FRANC FAKIN TRBOVLJE,Trg Franca Fakina 1A,Trbovlje,1420      ,True,False,False,DECPVR,False,False,False,46.1593255,15.0530453,1,Cajero automático disponible y funciona sin errores
+BA00620N,0900,ENOTA BANKE,Cesta Borisa Kidriča 4c,Zagorje ob Savi,1410      ,True,False,False,DECPVR,False,True,False,46.1348389,14.9944297,1,Cajero automático disponible y funciona sin errores
+BA00623S,0900,TRŽNICA ZAGORJE,Cesta zmage 35B,Zagorje ob Savi,1410      ,True,False,False,DECPVR,False,False,False,46.1314285,14.9966965,1,Cajero automático disponible y funciona sin errores
+BA00626S,0250,SLOVENJ GRADEC FRANCETOVA,Francetova cesta 7,Slovenj Gradec,2380      ,True,False,False,DECPVR,False,True,False,46.5114612,15.0803803,1,Cajero automático disponible y funciona sin errores
+BA00627N,0250,CZPD KLAS,Ulica Gradnikove brigade 47,Nova Gorica,5000      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00639N,0900,OMV TREBNJE,Obrtniška ulica 28,Trebnje,8210      ,True,False,False,DECPVR,False,False,False,45.9101937,15.0254891,1,Cajero automático disponible y funciona sin errores
+BA00641N,0900,POSLOVALNICA ŠENTJERNEJ,Trg gorjanskega bataljona 2,Šentjernej,8310      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00642N,0900,POSLOVALNICA METLIKA,Naselje Borisa Kidriča 6,Metlika,8330      ,True,False,False,DECPVR,False,True,False,45.6457316,15.316596,1,Cajero automático disponible y funciona sin errores
+BA00644N,0900,ENOTA BANKE,Mestni trg 11,Idrija,5280      ,True,False,False,DECPVR,False,True,False,46.0006147,14.0216281,1,Cajero automático disponible y funciona sin errores
+BA00655S,0830,ENOTA BANKE,Trg Osvobodilne fronte 12,Ljubljana,1000      ,True,False,False,DECRPV,False,True,False,46.0575721,14.5099352,3,Impresión de recibo no disponible
+BA00656S,0830,ENOTA BANKE CELJE,Ljubljanska cesta 20b,Celje,3000      ,True,False,False,DECRPV,False,True,False,46.2343241,15.2544592,1,Cajero automático disponible y funciona sin errores
+BA00658S,0900,FAKULTETA ZA ŠPORT,Gortanova ulica 22,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.05075,14.53263,1,Cajero automático disponible y funciona sin errores
+BA00687S,0250,OTP RADOVLJICA,Kranjska cesta 4,Radovljica,4240      ,True,False,False,DECPVR,False,True,False,46.3435312,14.1722529,1,Cajero automático disponible y funciona sin errores
+BA00697S,0250,OTP LJUBLJANA CITY PARK 1 APG,Moskovska ulica 4,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.068191,14.5418797,1,Cajero automático disponible y funciona sin errores
+BA00708N,0250,KIDRIČEVA 7/2,Kidričeva ulica 7,Nova Gorica,5000      ,True,False,False,DECPVR,False,False,False,45.959054,13.649445,1,Cajero automático disponible y funciona sin errores
+BA00712N,0250,Bukovica KD,Bukovica 43,Bukovica,5293      ,True,False,False,PVCEDR,False,False,False,45.8994715,13.6692636,1,Cajero automático disponible y funciona sin errores
+BA00715S,0900,ENOTA BANKE,Trg Matije Gubca 1,Krško,8270      ,True,False,False,DECPVR,False,True,False,45.9579966,15.4944917,1,Cajero automático disponible y funciona sin errores
+BA00716S,0900,GASILSKI DOM ,Ulica Vladimirja Dolničarja 11,Dobrova,1356      ,True,False,False,DECPVR,False,False,False,46.0535449,14.4172592,1,Cajero automático disponible y funciona sin errores
+BA00717S,0900,Posl. Lj.- Vič  BA2,Cesta na Brdo 9,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0445174,14.4763518,1,Cajero automático disponible y funciona sin errores
+BA00726S,0900,POSL. MURSKA SOBOTA BA1,Trg zmage 7,Murska Sobota,9000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00727S,0900,DELAVSKI DOM TRBOVLJE,Trg svobode 1A,Trbovlje,1420      ,True,False,False,DECPVR,False,False,False,46.150242,15.0441166,1,Cajero automático disponible y funciona sin errores
+BA00732S,0900,MARKET TUŠ,Prešernova cesta 21,Radomlje,1235      ,True,False,False,DECPVR,False,False,False,46.1748368,14.6098728,1,Cajero automático disponible y funciona sin errores
+BA00733S,0900,SPAR DOMŽALE,Breznikova ulica 15,Domžale,1230      ,True,False,False,DECPVR,False,False,False,46.1464016,14.597927,1,Cajero automático disponible y funciona sin errores
+BA00738S,0250,KAPITELJ,Poljanski nasip 8,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.051605,14.511563,1,Cajero automático disponible y funciona sin errores
+BA00739C,0250,MERCATOR,Mihovci pri Vel. Nedelji 10,Mihovci pri Vel. Nedelji,2274      ,True,False,False,DECPVR,False,False,False,46.417269,16.1073018,1,Cajero automático disponible y funciona sin errores
+BA00742N,0250,OTP SLOVENJ GRADEC APG,Ronkova ulica 4,Slovenj Gradec,2380      ,True,False,True,PVCEDR,False,True,False,46.5052099,15.088638,1,Cajero automático disponible y funciona sin errores
+BA00770S,0900,POSLOVALNICA LENDAVA,Mlinska ulica 2,Lendava,9220      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA00773S,0900,POSLOVALNICA LITIJA BA2,Jerebova ulica 14,Litija,1270      ,True,False,False,DECPVR,False,True,False,46.0573191,14.8309725,1,Cajero automático disponible y funciona sin errores
+BA00789S,0900,TUŠ Ruski car,Dunajska cesta 211,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0892102,14.5134838,1,Cajero automático disponible y funciona sin errores
+BA00796S,0900,TUŠ STAHOVICA,Zgornje Stranje 2,Zgornje Stranje,1242      ,True,False,False,DECPVR,False,False,False,46.2520882,14.6013093,1,Cajero automático disponible y funciona sin errores
+BA00808N,0250,TUŠ Ravne,Prežihova ulica 5,Ravne na Koroškem,2390      ,True,False,False,DECPVR,False,False,False,46.5447053,14.9638785,3,Impresión de recibo no disponible
+BA00810S,0900,PETROL VOKLO ZAHOD,Gasilska cesta 55,Šenčur,4208      ,True,False,False,DECPVR,False,False,False,46.2265349,14.4250693,1,Cajero automático disponible y funciona sin errores
+BA00811N,0900,PETROL VOKLO VZHOD,Gasilska cesta 51,Šenčur,4208      ,True,False,False,DECPVR,False,False,False,46.228073,14.4196213,1,Cajero automático disponible y funciona sin errores
+BA00812N,0900,PETROL TRŽIČ,Cesta Ste Marie aux mines 13,Tržič,4290      ,True,False,False,DECPVR,False,False,False,46.3537529,14.2924511,1,Cajero automático disponible y funciona sin errores
+BA00815S,0900,Poslovalnica NLB Postojna,Titov trg 1,Postojna,6230      ,True,False,False,DECPVR,False,True,False,45.77548,14.2125,1,Cajero automático disponible y funciona sin errores
+BA00823C,0250,MERCATOR SOLKAN,Med ogradami 1,Solkan,5250      ,True,False,False,DECPVR,False,False,False,45.9707226,13.6465333,1,Cajero automático disponible y funciona sin errores
+BA00833S,0900,MERCATOR KOTLJE,Kotlje 3D,Kotlje,2394      ,True,False,False,DECPVR,False,False,False,46.5221049,14.9856857,1,Cajero automático disponible y funciona sin errores
+BA00834N,0900,EKONOMSKA FAKULTETA,Kardeljeva ploščad 17,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0745954,14.5167547,1,Cajero automático disponible y funciona sin errores
+BA00836N,0900,PETROL,Dunajska cesta 130,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0780604,14.512684,1,Cajero automático disponible y funciona sin errores
+BA00839S,0900,ENOTA BANKE - E.LECLERC BA2,Jurčkova cesta 225,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.0202672,14.5366758,1,Cajero automático disponible y funciona sin errores
+BA00842N,0900,POSL. MURSKA SOBOTA BA2,Trg zmage 7,Murska Sobota,9000      ,True,False,False,DECPVR,False,True,False,46.6608575,16.1642279,1,Cajero automático disponible y funciona sin errores
+BA00844N,0900,PETROL TEPANJE 2,Spodnje Grušovje 10B,Spodnje Grušovje,3210      ,True,False,False,DECPVR,False,False,False,46.3474876,15.4874373,1,Cajero automático disponible y funciona sin errores
+BA00851N,0900,BS PETROL,Šmartinska cesta 101,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0661701,14.5312293,1,Cajero automático disponible y funciona sin errores
+BA00853C,0250,BETNAVSKA,Betnavska cesta 6,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5509565,15.6407876,1,Cajero automático disponible y funciona sin errores
+BA00856N,0590,ENOTA BANKE,Zoisova ulica 1,Kranj,4000      ,True,False,False,DECPVR,False,True,False,46.246452,14.357316,1,Cajero automático disponible y funciona sin errores
+BA00858N,0590,ENOTA BANKE,Glavni trg 20,Novo mesto,8000      ,True,False,False,DECPVR,False,True,False,45.8028001,15.1703357,1,Cajero automático disponible y funciona sin errores
+BA00863N,0900,ENOTA BANKE,Na trgu 9,Mozirje,3330      ,True,False,False,DECPVR,False,True,False,46.3397297,14.9616764,1,Cajero automático disponible y funciona sin errores
+BA00871N,0900,ENOTA BANKE,Rudarska cesta 3,Velenje,3320      ,True,False,True,DECPVR,False,True,False,46.3595435,15.1131346,1,Cajero automático disponible y funciona sin errores
+BA00880N,0900,ENOTA BANKE,Partizanska cesta 15,Gornja Radgona,9250      ,True,False,False,DECPVR,False,True,False,46.6780675,15.9897672,1,Cajero automático disponible y funciona sin errores
+BA00892S,0900,ENOTA BANKE,Panonska ulica 9A,Beltinci,9231      ,True,False,False,DECPVR,False,True,False,46.60858,16.23385,1,Cajero automático disponible y funciona sin errores
+BA00917C,0250,MERCATOR,Mariborska cesta 5,Sv. Trojica v Slov. goricah,2235      ,True,False,False,DECPVR,False,False,False,46.5746448,15.8762969,1,Cajero automático disponible y funciona sin errores
+BA00934N,0250,ELEKTRO PRIMORSKA,Erjavčeva ulica 24,Nova Gorica,5000      ,True,False,False,DECPVR,False,False,False,45.9538637,13.6389121,1,Cajero automático disponible y funciona sin errores
+BA00938S,0250,POŠTA LJUBLJANA - ČRNUČE,Dunajska cesta 361,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.102512,14.529677,1,Cajero automático disponible y funciona sin errores
+BA00940S,0250,TC MURGLE,Cesta v Mestni log 55,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.036678,14.4895861,1,Cajero automático disponible y funciona sin errores
+BA00941S,0250,POŠTA MB - SLOMŠKOV TRG,Slomškov trg 10,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5588547,15.6449878,1,Cajero automático disponible y funciona sin errores
+BA00943S,0250,POŠTA KRANJ PLANINA,Ulica Lojzeta Hrovata 2,Kranj,4105      ,True,False,False,DECPVR,False,False,False,46.237836,14.365528,1,Cajero automático disponible y funciona sin errores
+BA00944N,0250,NAKLO,Glavna cesta 24,Naklo,4202      ,True,False,False,DECPVR,False,False,False,46.272968,14.315601,1,Cajero automático disponible y funciona sin errores
+BA00946S,0250,POŠTA KRANJ DRAŽGOŠKA,Dražgoška ulica 8,Kranj,4101      ,True,False,False,DECPVR,False,False,False,46.248556,14.356558,1,Cajero automático disponible y funciona sin errores
+BA00949N,0900,MERCATOR,Glavni trg 24,Sevnica,8290      ,True,False,False,DECPVR,False,False,False,46.0063912,15.314625,1,Cajero automático disponible y funciona sin errores
+BA00965N,0900,Laboratorij Ravne na Koroškem,Javornik 21,Ravne na Koroškem,2390      ,True,False,False,DECPVR,False,False,True,46.5448013,14.9699942,2,Retiro de efectivo no disponible
+BA00973N,0900,ENOTA BANKE,Bratovševa ploščad 14,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0892897,14.511461,0,Cajero automático no disponible
+BA00980C,0250,TRGOVINA KRAMBERGER,Pernica 8,Pernica,2231      ,True,False,False,DECPVR,False,False,False,46.5788572,15.7266599,1,Cajero automático disponible y funciona sin errores
+BA00981N,0900,PETROL LOM 2,Notranjska cesta 77,Logatec,1370      ,True,False,False,DECPVR,False,False,False,45.8990248,14.2562844,1,Cajero automático disponible y funciona sin errores
+BA00985S,0250,OBČINA SVETA ANA,Sv. Ana v Slov. goricah 17,Sv. Ana v Slov. goricah,2233      ,True,False,False,DECPVR,False,False,False,46.6470326,15.8442474,1,Cajero automático disponible y funciona sin errores
+BA00988N,0250,MERCATOR,Celjska cesta 7,Žalec,3310      ,True,False,False,PVCEDR,False,False,False,46.2507655,15.1715085,1,Cajero automático disponible y funciona sin errores
+BA01001S,0900,TUŠ SREDNJA VAS,Srednja vas pri Kamniku 3B,Srednja vas pri Kamniku,1241      ,True,False,False,DECPVR,False,False,False,46.2256623,14.6818747,1,Cajero automático disponible y funciona sin errores
+BA01003N,0900,BS OMV,Kidričeva cesta 23a,Škofja Loka,4220      ,True,False,False,DECPVR,False,False,False,46.1687567,14.3192196,1,Cajero automático disponible y funciona sin errores
+BA01007S,0900,MERCATOR,Nove Fužine 8,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.053983,14.552924,1,Cajero automático disponible y funciona sin errores
+BA01008N,0900,MERCATOR,Podgorica 63,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0953285,14.5844324,1,Cajero automático disponible y funciona sin errores
+BA01009S,0900,MERCATOR POKOPALIŠKA,Pokopališka ulica 36,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0634623,14.5315852,1,Cajero automático disponible y funciona sin errores
+BA01011S,0900,KS PIRNIČE,Zgornje Pirniče 6,Zgornje Pirniče,1215      ,True,False,False,DECPVR,False,False,False,46.1373605,14.4338698,1,Cajero automático disponible y funciona sin errores
+BA01020C,0250,MERCATOR,Industrijska ulica 7,Lenart v Slov. goricah,2230      ,True,False,False,DECPVR,False,False,False,46.5834586,15.8413062,1,Cajero automático disponible y funciona sin errores
+BA01021N,0900,OMV,Šaranovičeva cesta 10a,Vir,1230      ,True,False,False,DECPVR,False,False,False,46.1475718,14.6065847,1,Cajero automático disponible y funciona sin errores
+BA01024C,0900,MERCATOR IHAN,Breznikova ulica 61A,Domžale,1230      ,True,False,False,DECPVR,False,False,False,46.1226103,14.6157874,1,Cajero automático disponible y funciona sin errores
+BA01033S,0900,BAUHAUS,Kajuhova ulica 45,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.0629179,14.5393451,1,Cajero automático disponible y funciona sin errores
+BA01034N,0900,ZADRUŽNI DOM,Podpeška cesta 380,Notranje Gorice,1357      ,True,False,False,DECPVR,False,False,False,45.9894784,14.4027237,1,Cajero automático disponible y funciona sin errores
+BA01035N,0900,MERCATOR,Dol pri Ljubljani 1a,Dol pri Ljubljani,1262      ,True,False,False,DECPVR,False,False,False,46.0884455,14.6404897,1,Cajero automático disponible y funciona sin errores
+BA01036S,0900,TUŠ,Miklošičeva ulica 1,Domžale,1230      ,True,False,False,DECPVR,False,False,False,46.139953,14.5986597,1,Cajero automático disponible y funciona sin errores
+BA01038N,0250,POŠTA MALEČNIK,Malečnik 56,Malečnik,2229      ,True,False,False,DECPVR,False,False,False,46.5557385,15.6937022,1,Cajero automático disponible y funciona sin errores
+BA01041S,0900,PETROL PEROVO,Perovo 24,Kamnik,1241      ,True,False,False,DECPVR,False,False,False,46.2090771,14.6071046,1,Cajero automático disponible y funciona sin errores
+BA01043N,0900,Petrol Kočevje,Ljubljanska cesta 69a,Kočevje,1330      ,True,False,False,DECPVR,False,False,False,45.6487615,14.8537205,0,Cajero automático no disponible
+BA01044N,0900,Petrol Vrhnika,Ljubljanska cesta 3,Vrhnika,1360      ,True,False,False,DECPVR,False,False,False,45.96828,14.2992566,1,Cajero automático disponible y funciona sin errores
+BA01048S,0250,OTP HOČE,Miklavška cesta 63,Spodnje Hoče,2311      ,True,False,False,DECPVR,False,True,False,46.4989364,15.657967,1,Cajero automático disponible y funciona sin errores
+BA01056N,0250,OTP KOPER,Ferrarska ulica 12,Koper,6000      ,True,False,False,DECPVR,False,True,False,45.5434527,13.7334363,1,Cajero automático disponible y funciona sin errores
+BA01058C,0250,AVTOPRALNICA GATIS,Polje 4,Šempeter pri Gorici,5290      ,True,False,False,DECPVR,False,False,False,45.9258244,13.6301677,1,Cajero automático disponible y funciona sin errores
+BA01060S,0900,PETROL BOVEC,Dvor 44,Bovec,5230      ,True,False,False,DECPVR,False,False,False,46.3327489,13.5414532,1,Cajero automático disponible y funciona sin errores
+BA01064N,0900,PETROL TEPANJE 1,Spodnje Grušovje 10c,Spodnje Grušovje,3210      ,True,False,False,DECPVR,False,False,False,46.3488331,15.4874483,1,Cajero automático disponible y funciona sin errores
+BA01067S,0900,MERCATOR CENTER,Delavska cesta 12,Slovenske Konjice,3210      ,True,False,False,DECPVR,False,False,False,46.3373186,15.4322822,1,Cajero automático disponible y funciona sin errores
+BA01071N,0900,PETROL PODSMREKA,Podsmreka pri Višnji Gori 15,Podsmreka pri Višnji Gori,1294      ,True,False,False,DECPVR,False,False,False,45.9477854,14.7710654,1,Cajero automático disponible y funciona sin errores
+BA01072N,0900,PETROL,Ljubljanska cesta 23,Kranj,4000      ,True,False,False,DECPVR,False,False,False,46.2290854,14.3546993,1,Cajero automático disponible y funciona sin errores
+BA01073N,0900,Petrol Šmartinska 150,Šmartinska cesta 150,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0692198,14.5424729,1,Cajero automático disponible y funciona sin errores
+BA01076S,0900,MERCATOR CENTER KAMNIK,Kovinarska cesta 36,Kamnik,1241      ,True,False,False,DECPVR,False,False,False,46.2137314,14.6018886,1,Cajero automático disponible y funciona sin errores
+BA01077C,0900,FOTO GROHAR,Ljubljanska cesta 3D,Kamnik,1240      ,True,False,False,DECPVR,False,False,False,46.2189467,14.6053071,1,Cajero automático disponible y funciona sin errores
+BA01089N,0250,Celje Ljubljanska cesta,Ljubljanska cesta 8,Celje,3000      ,True,False,False,DECPVR,False,True,False,46.2297928,15.2611757,1,Cajero automático disponible y funciona sin errores
+BA01092N,0250,Planet TUŠ Celje,Mariborska cesta 128,Celje,3000      ,True,False,True,DECPVR,False,False,False,46.2431076,15.2772541,1,Cajero automático disponible y funciona sin errores
+BA01097N,0250,CITY CENTER CELJE,Mariborska cesta 100,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.241004,15.279267,1,Cajero automático disponible y funciona sin errores
+BA01098N,0250,MERCATOR,Ulica Frankolovskih žrtev 17,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.251294,15.2758322,1,Cajero automático disponible y funciona sin errores
+BA01101N,0250,BOLNIŠNICA CELJE,Ipavčeva ulica 8,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.2339289,15.2595715,1,Cajero automático disponible y funciona sin errores
+BA01103N,0250,MARKET,Cesta na Ostrožno 94,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.2515773,15.2459983,1,Cajero automático disponible y funciona sin errores
+BA01104S,0250,SHELL CELJE DEČKOVA,Dečkova cesta 39,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.2402088,15.2653903,1,Cajero automático disponible y funciona sin errores
+BA01105N,0250,MERCATOR,Trubarjeva ulica 55,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.232449,15.2532108,1,Cajero automático disponible y funciona sin errores
+BA01114N,0250,OTP SLOVENSKE KONJICE,Oplotniška cesta 1,Slovenske Konjice,3210      ,True,False,False,DECPVR,False,True,False,46.341809,15.429549,1,Cajero automático disponible y funciona sin errores
+BA01116N,0250,PETROL BS KRAČUN,Slomškova ulica 6,Loče,3215      ,True,False,False,DECPVR,False,False,False,46.3007122,15.5016111,0,Cajero automático no disponible
+BA01117N,0250,TC MERCATOR,Levec 71,Levec,3301      ,True,False,False,DECPVR,False,False,False,46.240622,15.220898,1,Cajero automático disponible y funciona sin errores
+BA01118N,0250,BLAGOVNICA BALA,Petrovče 1,Petrovče,3301      ,True,False,False,DECPVR,False,False,False,46.2449398,15.1881408,3,Impresión de recibo no disponible
+BA01119N,0250,OTP ŽALEC,Savinjska cesta 20,Žalec,3310      ,True,False,False,DECPVR,False,True,False,46.2522459,15.1625455,1,Cajero automático disponible y funciona sin errores
+BA01124S,0250,BRASLOVČE,Braslovče 25,Braslovče,3314      ,True,False,False,DECPVR,False,False,False,46.2870472,15.03926,1,Cajero automático disponible y funciona sin errores
+BA01125N,0250,TUŠ MOZIRJE,Na trgu 53,Mozirje,3330      ,True,False,False,DECPVR,False,True,False,46.3401997,14.9681034,0,Cajero automático no disponible
+BA01128N,0250,MARKET LIPA ŠTORE,Udarniška ulica 3,Štore,3220      ,True,False,False,DECPVR,False,False,False,46.2212189,15.3151389,1,Cajero automático disponible y funciona sin errores
+BA01137N,0250,PODČETRTEK,Zdraviliška cesta 27c,Podčetrtek,3254      ,True,False,False,DECPVR,False,True,False,46.151706,15.600745,1,Cajero automático disponible y funciona sin errores
+BA01138N,0250,KOZJE,Kozje 38,Kozje,3260      ,True,False,False,DECPVR,False,False,False,46.0717304,15.5559903,1,Cajero automático disponible y funciona sin errores
+BA01141N,0250,MARKET,Zdraviliška cesta 53,Rimske Toplice,3272      ,True,False,False,DECPVR,False,False,False,46.1210386,15.2005651,1,Cajero automático disponible y funciona sin errores
+BA01173N,0250,JAGER CENTER,Prvomajska ulica 29,Rogaška Slatina,3250      ,True,False,False,DECPVR,False,False,False,46.243917,15.626485,1,Cajero automático disponible y funciona sin errores
+BA01176S,0900,OMV ZAGRADEC,Zagradec 34,Zagradec,1303      ,True,False,False,DECPVR,False,False,False,45.8594434,14.8352942,1,Cajero automático disponible y funciona sin errores
+BA01182S,0250,AKVONIJ,Cesta Kozjanskega odreda 13,Šentjur,3230      ,True,False,False,DECPVR,False,False,False,46.2139565,15.4007539,1,Cajero automático disponible y funciona sin errores
+BA01193S,0900,TUŠ,Gasilska cesta 1,Grosuplje,1290      ,True,False,False,DECPVR,False,False,False,45.9521674,14.6616327,1,Cajero automático disponible y funciona sin errores
+BA01199C,0900,OBI,Jurčkova cesta 226,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0183466,14.5334501,1,Cajero automático disponible y funciona sin errores
+BA01202N,0900,PETROL LUKOVICA,Koseskega cesta 1,Lukovica pri Domžalah,1225      ,True,False,False,DECPVR,False,False,False,46.1668051,14.6932834,0,Cajero automático no disponible
+BA01203N,0250,MERKUR,Cesta Staneta Žagarja 67,Kranj,4000      ,True,False,False,PVCEDR,False,False,False,46.2425061,14.3754308,0,Cajero automático no disponible
+BA01207S,0250,OTP LJUBLJANA CITY PARK 2,Moskovska ulica 4,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.068191,14.5418797,1,Cajero automático disponible y funciona sin errores
+BA01210N,0900,ENOTA BANKE,Trg Republike 3,Izola,6310      ,True,False,False,DECPVR,False,True,False,45.5364179,13.6603514,1,Cajero automático disponible y funciona sin errores
+BA01213S,0900,MERCATOR,Kotnikova ulica 32,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0569591,14.5147483,1,Cajero automático disponible y funciona sin errores
+BA01214N,0900,SPAR LJUTOMER,Kolodvorska ulica 20,Ljutomer,9240      ,True,False,False,DECPVR,False,False,False,46.5302021,16.1872003,1,Cajero automático disponible y funciona sin errores
+BA01219N,0900,MERCATOR VOJKOVA,Vojkova cesta 89,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0812334,14.5197075,1,Cajero automático disponible y funciona sin errores
+BA01220S,0900,PETROL Velenje,Partizanska cesta 6,Velenje,3320      ,True,False,False,DECPVR,False,False,False,46.3591719,15.1062429,1,Cajero automático disponible y funciona sin errores
+BA01228S,0900,MERCATOR,Užiška ulica 13,Ljutomer,9240      ,True,False,False,DECPVR,False,False,False,46.5185897,16.200697,1,Cajero automático disponible y funciona sin errores
+BA01231C,0250,OBČINA,Maistrova ulica 2,Šentilj v Slov. goricah,2212      ,True,False,False,DECPVR,False,False,False,46.6786206,15.6534671,1,Cajero automático disponible y funciona sin errores
+BA01232S,0250,OTP MARIBOR LJUBLJANSKA,Ljubljanska ulica 3a,Maribor,2000      ,True,False,False,DECPVR,False,True,False,46.5534357,15.6475901,1,Cajero automático disponible y funciona sin errores
+BA01236S,0900,POSLOVALNICA NLB MARIBOR,Titova cesta 2,Maribor,2000      ,True,False,False,DECPVR,False,True,False,46.5597012,15.6509184,1,Cajero automático disponible y funciona sin errores
+BA01246S,0900,PETROL MARIBOR TRŽAŠKA,Tržaška cesta 36,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5376877,15.6461686,1,Cajero automático disponible y funciona sin errores
+BA01252S,0900,MERCATOR,Cesta Ceneta Štuparja 2,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.1026987,14.5304547,1,Cajero automático disponible y funciona sin errores
+BA01253S,0900,MOL VODICE,Škofjeloška cesta 14,Vodice,1217      ,True,False,False,DECPVR,False,False,False,46.1929769,14.4725824,1,Cajero automático disponible y funciona sin errores
+BA01256N,0250,LIMBUŠ,Ob Blažovnici 53,Limbuš,2341      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01257N,0250,VOLIČINA DOM KULTURE,Spodnja Voličina 81,Spodnja Voličina,2232      ,True,False,False,PVCEDR,False,False,False,46.5448348,15.8157604,1,Cajero automático disponible y funciona sin errores
+BA01258N,0250,INTERSPAR,Šalek 112,Velenje,3320      ,True,False,True,PVCEDR,False,False,False,46.369309,15.1313818,3,Impresión de recibo no disponible
+BA01269N,0900,SPAR Ravne na Koroškem,Koroška cesta 6,Ravne na Koroškem,2390      ,True,False,False,DECPVR,False,False,False,46.5465268,14.9630432,1,Cajero automático disponible y funciona sin errores
+BA01272N,0250,OTP PLANET TUŠ CELJE,Mariborska cesta 128,Celje,3000      ,True,False,True,DECPVR,False,True,False,46.2431076,15.27856,1,Cajero automático disponible y funciona sin errores
+BA01274S,0250,MERCATOR,Savinjska ulica 2,Šempeter v Savinj. dolini,3311      ,True,False,False,DECPVR,False,False,False,46.2565711,15.1178855,1,Cajero automático disponible y funciona sin errores
+BA01275N,0900,MERCATOR,Kolodvorska ulica 2a,Lendava,9220      ,True,False,False,DECPVR,False,False,False,46.5617242,16.4507165,1,Cajero automático disponible y funciona sin errores
+BA01276S,0900,BS Petrol Poljane,Na Poljanah 10,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5554078,15.622374,1,Cajero automático disponible y funciona sin errores
+BA01282S,0900,OBČINA PROSENJAKOVCI,Prosenjakovci 70,Prosenjakovci,9207      ,True,False,False,DECPVR,False,False,False,46.740311,16.3126759,1,Cajero automático disponible y funciona sin errores
+BA01284S,0900,SPAR,Slovenska ulica 40,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.6598741,16.1653828,1,Cajero automático disponible y funciona sin errores
+BA01285S,0900,OBČINA TIŠINA,Tišina 1,Tišina,9251      ,True,False,False,DECPVR,False,False,False,46.6542504,16.0945369,1,Cajero automático disponible y funciona sin errores
+BA01286N,0900,MERCATOR,Cankova 23a,Cankova,9000      ,True,False,False,DECPVR,False,False,False,46.7181375,16.0201962,1,Cajero automático disponible y funciona sin errores
+BA01287N,0900,BOLNIŠNICA RAKICAN,Ulica dr. Vrbnjaka 6,Rakičan,9000      ,True,False,False,DECPVR,False,False,False,46.650139,16.1872658,1,Cajero automático disponible y funciona sin errores
+BA01290S,0900,BTC MURSKA SOBOTA BA1,Nemčavci 1D,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.6697928,16.1781169,1,Cajero automático disponible y funciona sin errores
+BA01291N,0900,MERCATOR MIKLOŠA KUZMIČA,Ulica Mikloša Kuzmiča 1,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.6606048,16.1545657,1,Cajero automático disponible y funciona sin errores
+BA01292S,0900,SPAR PARTNER,Črešnjevci 98,Črešnjevci,9250      ,True,False,False,DECPVR,False,False,False,46.6585478,15.9935393,1,Cajero automático disponible y funciona sin errores
+BA01297S,0900,TUŠ LJUTOMER,Prešernova ulica 36,Ljutomer,9240      ,True,False,False,DECPVR,False,False,False,46.5236103,16.1946686,1,Cajero automático disponible y funciona sin errores
+BA01313N,0900,ZDRAVSTVENI DOM,Kandijska cesta 4,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.8018275,15.1627411,1,Cajero automático disponible y funciona sin errores
+BA01323S,0250,OTP ORMOŽ ,Ptujska cesta 2,Ormož,2270      ,True,False,False,DECPVR,False,True,False,46.4071567,16.1482573,1,Cajero automático disponible y funciona sin errores
+BA01324C,0250,PC SREDIŠČE,Slovenska cesta 55,Središče ob Dravi,2277      ,True,False,False,DECPVR,False,False,False,46.3960271,16.2702663,1,Cajero automático disponible y funciona sin errores
+BA01325N,0250,KEA-TRGOVINA,Cesta Miloša Zidanška 12,Šentjur,3230      ,True,False,False,DECPVR,False,False,False,46.224314,15.395775,1,Cajero automático disponible y funciona sin errores
+BA01332N,0900,AGRARIA,Ulica 15.maja 17,Koper,6000      ,True,False,False,DECPVR,False,False,False,45.5362094,13.7304673,1,Cajero automático disponible y funciona sin errores
+BA01334S,0250,OTP MARIBOR CENTRALA 1,Ulica Vita Kraigherja 4,Maribor,2000      ,True,False,False,DECPVR,False,True,False,46.5592733,15.6501689,1,Cajero automático disponible y funciona sin errores
+BA01335N,0250,OTP MARIBOR CENTRALA 2,Ulica Vita Kraigherja 4,Maribor,2000      ,True,False,False,DECPVR,False,True,False,46.5592733,15.6501689,1,Cajero automático disponible y funciona sin errores
+BA01336S,0250,OTP KRŠKO,Cesta 4. julija 42,Krško,8270      ,True,False,False,DECPVR,False,True,False,45.9580365,15.4933373,1,Cajero automático disponible y funciona sin errores
+BA01340N,0250,OTP PTUJ NOVI TRG,Novi trg 1,Ptuj,2250      ,True,False,False,DECPVR,False,True,False,46.4204285,15.8726362,1,Cajero automático disponible y funciona sin errores
+BA01341S,0250,PTUJ MERCATOR NOVA VAS,Slovenskogoriška cesta 15,Ptuj,2250      ,True,False,False,DECPVR,False,False,False,0.0,0.0,0,Cajero automático no disponible
+BA01342N,0250,ZDRAVSTVENI  DOM,Trnovska vas 42a,Trnovska vas,2254      ,True,False,False,PVCEDR,False,False,False,46.5203551,15.8862616,1,Cajero automático disponible y funciona sin errores
+BA01343C,0250,GORIŠNICA,Gorišnica 61,Gorišnica,2272      ,True,False,False,DECPVR,False,False,False,46.4106305,16.0135022,1,Cajero automático disponible y funciona sin errores
+BA01344S,0250,OTP KIDRIČEVO,Mladinska ulica 10,Kidričevo,2325      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01346C,0250,VIDEM ŽERAK,Videm pri Ptuju 43,Videm pri Ptuju,2284      ,True,False,False,DECPVR,False,False,False,46.369849,15.9005599,1,Cajero automático disponible y funciona sin errores
+BA01349N,0250,MAJŠPERK BREG,Breg 12,Breg,2322      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01351N,0250,MARKET TUŠ,Markovci 35d,Markovci,2281      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01352N,0250,OTP PTUJ BREG    ,Zagrebška cesta 4a,Ptuj,2250      ,True,False,False,DECPVR,False,True,False,46.4147356,15.8644493,1,Cajero automático disponible y funciona sin errores
+BA01353N,0250,JURŠINCI,Juršinci 3b,Juršinci,2256      ,True,False,False,DECPVR,False,False,False,46.4856038,15.9675162,1,Cajero automático disponible y funciona sin errores
+BA01354C,0250,CIRKOVCE,Cirkovce 2B,Cirkovce,2326      ,True,False,False,DECPVR,False,False,False,46.3942817,15.7288788,1,Cajero automático disponible y funciona sin errores
+BA01356S,0250,OBČINA,Vitomarci 71,Vitomarci,2255      ,True,False,False,DECPVR,False,False,False,46.5272764,15.9324137,1,Cajero automático disponible y funciona sin errores
+BA01357C,0250,KRAJEVNI URAD,Cirkulane 40a,Cirkulane,2282      ,True,False,False,DECPVR,False,False,False,46.3439598,15.9948154,1,Cajero automático disponible y funciona sin errores
+BA01358N,0590,ENOTA BANKE,Trg zmage 5,Murska Sobota,9000      ,True,False,False,DECPVR,False,True,False,46.6612399,16.1649037,1,Cajero automático disponible y funciona sin errores
+BA01359N,0250,LJUBLJANA POSLOVNA STAVBA OTP ,Slovenska cesta 58,Ljubljana,1000      ,True,False,False,PVCEDR,False,False,False,46.056594,14.506001,1,Cajero automático disponible y funciona sin errores
+BA01360N,0900,TC TUŠ,Slovenska cesta 85,Mengeš,1234      ,True,False,False,DECPVR,False,False,False,46.1568259,14.5695614,1,Cajero automático disponible y funciona sin errores
+BA01361S,0250,TRGOVSKI CENTER INPOS,Plečnikova ulica 27,Slovenska Bistrica,2310      ,True,False,False,DECPVR,False,False,False,46.3905366,15.5723116,1,Cajero automático disponible y funciona sin errores
+BA01368C,0250,MERCATOR,Spodnja Polskava 278,Spodnja Polskava,2331      ,True,False,False,DECPVR,False,False,False,46.414359,15.636178,1,Cajero automático disponible y funciona sin errores
+BA01369C,0250,MERCATOR,Ljubljanska cesta 36,Slovenska Bistrica,2310      ,True,False,False,DECPVR,False,False,False,46.388522,15.570219,1,Cajero automático disponible y funciona sin errores
+BA01370N,0250,OTP SLOVENSKA BISTRICA,Ljubljanska cesta 11,Slovenska Bistrica,2310      ,True,False,False,DECPVR,False,True,False,46.3905366,15.5723116,1,Cajero automático disponible y funciona sin errores
+BA01371C,0250,MAKOLE,Makole 26,Makole,2321      ,True,False,False,DECPVR,False,False,False,46.31795,15.6673289,1,Cajero automático disponible y funciona sin errores
+BA01373S,0250,MERCATOR - MARKET SOČA,Partizanska ulica 37,Slovenska Bistrica,2310      ,True,False,False,DECPVR,False,False,False,46.3945385,15.5656025,1,Cajero automático disponible y funciona sin errores
+BA01376S,0900,MERCATOR,Zemljemerska ulica 16,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.046254,14.5188807,1,Cajero automático disponible y funciona sin errores
+BA01380S,0900,PETROL IVANČNA GORICA,Vodotučine 14,Ivančna Gorica,1295      ,True,False,False,DECPVR,False,False,False,45.9352685,14.804826,1,Cajero automático disponible y funciona sin errores
+BA01382N,0900,MERCATOR VOJKOVA 3,Vojkova cesta 3,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0656592,14.5139755,1,Cajero automático disponible y funciona sin errores
+BA01383N,0900,MERCATOR VRHNIKA BA2,Robova cesta 6,Vrhnika,1360      ,True,False,False,DECPVR,False,False,False,45.9675012,14.2972172,1,Cajero automático disponible y funciona sin errores
+BA01386C,0250,MARKET SV.MARTIN,Dvorjane 15C,Dvorjane,2241      ,True,False,False,DECPVR,False,False,False,46.4949597,15.7708089,1,Cajero automático disponible y funciona sin errores
+BA01387C,0250,MERCATOR,Jurovski Dol 40A,Jurovski Dol,2223      ,True,False,False,DECPVR,False,False,False,46.6055381,15.7836905,1,Cajero automático disponible y funciona sin errores
+BA01393N,0900,KRAJEVNA SKUPNOST,Smlednik 4B,Smlednik,1216      ,True,False,False,DECPVR,False,False,False,46.1675593,14.4346563,1,Cajero automático disponible y funciona sin errores
+BA01395N,0900,PETROL BANDAG,Kidričeva cesta 8,Škofja Loka,4220      ,True,False,False,DECPVR,False,False,False,46.1668124,14.3140009,3,Impresión de recibo no disponible
+BA01396S,0900,PETROL,Cesta Staneta Žagarja 65,Kranj,4000      ,True,False,False,DECPVR,False,False,False,46.2419582,14.3755259,0,Cajero automático no disponible
+BA01399S,0900,PETROL VALVASORJEVA,Valvasorjeva ulica 51,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5550232,15.6336201,1,Cajero automático disponible y funciona sin errores
+BA01400N,0900,PETROL GORNJA RADGONA,Ljutomerska cesta 36,Gornja Radgona,9250      ,True,False,False,DECPVR,False,False,False,46.6620371,16.0141889,1,Cajero automático disponible y funciona sin errores
+BA01404S,0900,PETROL CELJE KIDRIČEVA,Kidričeva ulica 28,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.23485,15.2825605,1,Cajero automático disponible y funciona sin errores
+BA01405S,0900,PETROL ŠTORE,Obrtniška cesta 2,Štore,3220      ,True,False,False,DECPVR,False,False,False,46.2240276,15.3124983,1,Cajero automático disponible y funciona sin errores
+BA01406N,0900,TUŠ LJUBEČNA,Kocbekova cesta 42,Ljubečna,3202      ,True,False,False,DECPVR,False,False,False,46.2584015,15.3215587,1,Cajero automático disponible y funciona sin errores
+BA01407S,0900,PETROL DORNBERK,Draga 18A,Draga,5294      ,True,False,False,DECPVR,False,False,False,45.8850757,13.7330259,1,Cajero automático disponible y funciona sin errores
+BA01410N,0900,MERCATOR RADLJE,Koroška cesta 61a,Radlje ob Dravi,2360      ,True,False,False,DECPVR,False,False,False,46.6147787,15.212645,1,Cajero automático disponible y funciona sin errores
+BA01413C,0250,ŽIRI - ALPINA,Loška cesta 15,Žiri,4226      ,True,False,False,DECPVR,False,False,False,46.0495228,14.1094941,1,Cajero automático disponible y funciona sin errores
+BA01414C,0250,KRŠKO,Cesta krških žrtev 137,Krško,8270      ,True,False,False,DECPVR,False,False,False,45.9410858,15.4852085,1,Cajero automático disponible y funciona sin errores
+BA01420N,0900,PETROL,Dolenjska cesta 157a,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0199124,14.542748,1,Cajero automático disponible y funciona sin errores
+BA01424N,0900,PETROL VOJNIK,Celjska cesta 35A,Vojnik,3212      ,True,False,False,DECPVR,False,False,False,46.2858102,15.3041741,1,Cajero automático disponible y funciona sin errores
+BA01430N,0900,SPAR POSTOJNA,Titova cesta 10,Postojna,6230      ,True,False,False,DECPVR,False,False,False,45.771591,14.2027906,1,Cajero automático disponible y funciona sin errores
+BA01441N,0250,SPAR,Liptovska ulica 40,Slovenske Konjice,3210      ,True,False,False,DECPVR,False,False,False,46.3414348,15.4149632,1,Cajero automático disponible y funciona sin errores
+BA01443N,0250,TRG SVOBODE - MB,Trg svobode 6,Maribor,2000      ,True,False,False,DECPVR,False,True,False,46.560165,15.648797,1,Cajero automático disponible y funciona sin errores
+BA01444N,0250,OTP LENART,Partizanska cesta 1,Lenart v Slov. goricah,3250      ,True,False,False,PVCEDR,False,True,False,46.5769692,15.8315645,1,Cajero automático disponible y funciona sin errores
+BA01445N,0250,LOVRENC NA POHORJU,Gornji trg 20,Lovrenc na Pohorju,2344      ,True,False,False,PVCEDR,False,True,False,46.5390777,15.386479,1,Cajero automático disponible y funciona sin errores
+BA01446N,0250,MARIBOR MELJE,Partizanska cesta 42,Maribor,2000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01447S,0250,OTP MARIBOR POBREŽJE,Cesta XIV. divizije 31,Maribor,2000      ,True,False,True,DECPVR,False,True,False,46.5519632,15.6623446,1,Cajero automático disponible y funciona sin errores
+BA01448S,0250,OTP RUŠE,Jamnikova ulica 2,Ruše,2342      ,True,False,False,DECPVR,False,True,False,46.5404656,15.5144506,1,Cajero automático disponible y funciona sin errores
+BA01449N,0250,OTP MARIBOR TEZNO ,Ptujska cesta 105,Maribor,2000      ,True,False,False,PVCEDR,False,True,False,46.5328776,15.6663366,1,Cajero automático disponible y funciona sin errores
+BA01452N,0900,MERCATOR,Cesta na Brdo 5,Kokrica,4000      ,True,False,False,DECPVR,False,False,False,46.2652983,14.3545598,1,Cajero automático disponible y funciona sin errores
+BA01454S,0900,PETROL Črnuška obvoznica,Štajerska cesta 10,Ljubljana,1000      ,False,True,False,DECPVR,False,False,False,46.1057225,14.5450648,1,Cajero automático disponible y funciona sin errores
+BA01455N,0900,MERCATOR TREBNJE,Stari trg 48,Trebnje,8210      ,True,False,False,DECPVR,False,False,False,45.9066903,15.0223903,1,Cajero automático disponible y funciona sin errores
+BA01456N,0900,PETROL ŠENTJERNEJ,Prvomajska cesta 10,Šentjernej,8310      ,True,False,False,DECPVR,False,False,False,45.8438872,15.3405458,1,Cajero automático disponible y funciona sin errores
+BA01462N,0900,POSLOVALNICA LJUTOMER  ,Ormoška cesta 8,Ljutomer,9240      ,True,False,False,DECPVR,False,True,False,46.5174591,16.1978439,1,Cajero automático disponible y funciona sin errores
+BA01463C,0250,PODLEHNIK ŽERAK,Podlehnik 8a,Podlehnik,2286      ,True,False,False,DECPVR,False,False,False,46.3369144,15.878841,1,Cajero automático disponible y funciona sin errores
+BA01469S,0250,CITYPARK,Moskovska ulica 4,Ljubljana,1000      ,True,False,True,DECPVR,False,True,False,46.068191,14.5418797,3,Impresión de recibo no disponible
+BA01477S,0250,MERCATOR HIPERMARKET ŠKOFJA LOKA,Kidričeva cesta 43b,Škofja Loka,4220      ,True,False,False,DECPVR,False,True,False,46.1715836,14.3241983,1,Cajero automático disponible y funciona sin errores
+BA01490S,0250,SPAR HIPERMARKET IZOLA,Prešernova cesta 49,Izola,6310      ,True,False,False,DECPVR,False,False,False,45.5306984,13.653117,1,Cajero automático disponible y funciona sin errores
+BA01492S,0250,MERCATOR SUPERMARKET LJUBLJANA MESARSKA,Mesarska cesta 11,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.047555,14.5241402,1,Cajero automático disponible y funciona sin errores
+BA01497S,0250,JAGER CENTER VELENJE,Cesta Simona Blatnika 7,Velenje,3320      ,True,False,False,DECPVR,False,False,False,46.3658392,15.1004499,1,Cajero automático disponible y funciona sin errores
+BA01498S,0250,SPAR HIPERMARKET SLOVENJ GRADEC,Francetova cesta 16b,Slovenj Gradec,2380      ,True,False,False,DECPVR,False,False,False,46.5138112,15.082194,1,Cajero automático disponible y funciona sin errores
+BA01499S,0250,SPAR HIPERMARKET PREVALJE,Polje 10,Prevalje,2391      ,True,False,False,DECPVR,False,True,False,46.5465478,14.9216582,1,Cajero automático disponible y funciona sin errores
+BA01500S,0250,TELEKOM  CENTER TRBOVLJE,Trg svobode 14,Trbovlje,1420      ,True,False,False,DECPVR,False,False,False,46.1501958,15.0455939,1,Cajero automático disponible y funciona sin errores
+BA01502S,0250,PETROL RADEČE,Hotemež 1,Hotemež,1433      ,True,False,False,DECPVR,False,False,False,46.059529,15.187245,1,Cajero automático disponible y funciona sin errores
+BA01506S,0250,SPAR SUPERMARKET TREBNJE,Stari trg 32a,Trebnje,8210      ,True,False,False,DECPVR,False,False,False,45.907441,15.018816,1,Cajero automático disponible y funciona sin errores
+BA01508N,0900,MERCATOR BELTINCI,Ravenska cesta 2,Beltinci,9231      ,True,False,False,DECPVR,False,False,False,46.6081511,16.2339047,1,Cajero automático disponible y funciona sin errores
+BA01511N,0590,ENOTA BANKE,Murkova ulica 2,Ptuj,2250      ,True,False,False,DECPVR,False,True,False,46.4197182,15.8720394,1,Cajero automático disponible y funciona sin errores
+BA01512S,0830,HARVEY NORMAN,Tržaška cesta 85,Maribor,2000      ,True,False,True,DECRPV,False,False,False,46.51517,15.65324,1,Cajero automático disponible y funciona sin errores
+BA01513N,0250,TUŠ,Topliška cesta 2,Novo mesto,8000      ,True,False,False,PVCEDR,False,False,False,45.8028046,15.1601946,1,Cajero automático disponible y funciona sin errores
+BA01532C,0900,TUŠ,Tovarniška cesta 1,Logatec,1370      ,True,False,False,DECPVR,False,False,False,45.9192887,14.2297287,1,Cajero automático disponible y funciona sin errores
+BA01534N,0900,PETROL,Gorenjska cesta 14,Medvode,1215      ,True,False,False,DECPVR,False,False,False,46.1364722,14.4168577,1,Cajero automático disponible y funciona sin errores
+BA01535N,0900,KONZORCIJ-LOBI,Šubičeva ulica 2,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.051077,14.5026569,1,Cajero automático disponible y funciona sin errores
+BA01537N,0900,NAMA,Tomšičeva ulica 1,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.052013,14.5028392,1,Cajero automático disponible y funciona sin errores
+BA01539S,0830,ENOTA BANKE,Koroška cesta 1,Kranj,4000      ,True,False,False,DECRPV,False,True,False,46.2419411,14.3555608,1,Cajero automático disponible y funciona sin errores
+BA01542S,0900,PETROL PETRINA,Petrina 10,Petrina,1336      ,True,False,False,DECPVR,False,False,False,45.4652428,14.8551321,1,Cajero automático disponible y funciona sin errores
+BA01552N,0250,MERCATOR,Gregorčičeva ulica 31,Dornberk,5294      ,True,False,False,DECPVR,False,False,False,45.887862,13.737614,1,Cajero automático disponible y funciona sin errores
+BA01553S,0250,OTP LJUBLJANA CENTER I 3,Ajdovščina 4,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0536281,14.5052628,1,Cajero automático disponible y funciona sin errores
+BA01555S,0250,TUŠ POLJČANE,Bistriška cesta 57,Poljčane,2319      ,True,False,False,DECPVR,False,True,False,46.3134979,15.5785767,1,Cajero automático disponible y funciona sin errores
+BA01559N,0900,TUŠ MS,Bakovska ulica 31A,Murska Sobota,9000      ,True,False,True,DECPVR,False,False,False,46.644211,16.1671098,1,Cajero automático disponible y funciona sin errores
+BA01560N,0900,MERCATOR PLESE,Plese 1,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.659144,16.1744381,1,Cajero automático disponible y funciona sin errores
+BA01572N,0590,ENOTA BANKE,Šaleška cesta 20a,Velenje,3320      ,True,False,False,DECPVR,False,True,False,46.3587252,15.117173,1,Cajero automático disponible y funciona sin errores
+BA01577C,0250,MERCATOR-ZUNANJI,Opekarniška cesta 9,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.246448,15.271741,1,Cajero automático disponible y funciona sin errores
+BA01582N,0900,PETROL CELJE MARIBORSKA,Mariborska cesta 121,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.2428831,15.2770725,1,Cajero automático disponible y funciona sin errores
+BA01583N,0900,PETROL ŽALEC,Gotoveljska cesta 10,Žalec,3310      ,True,False,False,DECPVR,False,False,False,46.256318,15.1564034,1,Cajero automático disponible y funciona sin errores
+BA01585C,0900,PETROL BELTINCI,Panonska ulica 2B,Beltinci,9231      ,True,False,False,DECPVR,False,False,False,46.6116829,16.2272069,0,Cajero automático no disponible
+BA01588N,0900,ENOTA BANKE,Cesta prvih borcev 42,Brežice,8250      ,True,False,False,DECPVR,False,True,False,45.9058649,15.5918675,1,Cajero automático disponible y funciona sin errores
+BA01591N,0590,ENOTA BANKE,Prešernova ulica 8,Celje,3000      ,True,False,False,DECPVR,False,True,False,46.2285362,15.2649709,1,Cajero automático disponible y funciona sin errores
+BA01592N,0590,ENOTA BANKE,Celovška cesta 150,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0732937,14.4864317,1,Cajero automático disponible y funciona sin errores
+BA01593N,0590,ENOTA BANKE,Tržaška cesta 19,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0460837,14.4914066,1,Cajero automático disponible y funciona sin errores
+BA01601N,0250,SPAR,Prvomajska ulica 28,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,46.532469,15.668285,1,Cajero automático disponible y funciona sin errores
+BA01607N,0900,MARKET SLAVIČ,Šafarsko 45B,Šahovec,9246      ,True,False,False,DECPVR,False,False,False,46.521465,16.2836631,1,Cajero automático disponible y funciona sin errores
+BA01610N,0900,PETROL LETALIŠKA,Letališka cesta 38,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0617706,14.5730634,1,Cajero automático disponible y funciona sin errores
+BA01613N,0250,SHELL MARIBOR-PTUJSKA 1,Ptujska cesta 104,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01618C,0250,MOL LJUTOMER,Kolodvorska ulica 7a,Ljutomer,9240      ,True,False,False,DECPVR,False,False,False,46.5291025,16.190259,1,Cajero automático disponible y funciona sin errores
+BA01621N,0250,INA Šentjur,Ljubljanska cesta 20a,Šentjur,3230      ,True,False,False,PVCEDR,False,False,False,46.215691,15.3840081,1,Cajero automático disponible y funciona sin errores
+BA01622C,0250,MOL VELENJE,Partizanska cesta 15A,Velenje,3320      ,True,False,False,DECPVR,False,False,False,46.3602451,15.0973895,1,Cajero automático disponible y funciona sin errores
+BA01623N,0250,SHELL MARIBOR-PTUJSKA,Ptujska cesta 252,Maribor,2000      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01624N,0250,SHELL BOHOVA,Tržaška cesta 83,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01625N,0250,SHELL POLSKAVA,Bukovec 1b,Bukovec,2314      ,True,False,False,PVCEDR,False,False,False,46.430775,15.627035,1,Cajero automático disponible y funciona sin errores
+BA01626N,0250,MOL CELJE EMO,Mariborska cesta 84,Celje,3000      ,True,False,False,PVCEDR,False,False,False,46.2394066,15.2741719,1,Cajero automático disponible y funciona sin errores
+BA01630S,0250,MOL LJUBLJANA ZALOŠKA,Zaloška cesta 158,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0560885,14.558541,1,Cajero automático disponible y funciona sin errores
+BA01634N,0250,SPAR,Fužinska cesta 8,Jesenice,4270      ,True,False,False,PVCEDR,False,False,False,46.4325883,14.0586635,1,Cajero automático disponible y funciona sin errores
+BA01637S,0900,MERCATOR ZAGORJE OB SAVI,Cesta 9. avgusta 109,Zagorje ob Savi,1410      ,True,False,False,DECPVR,False,False,False,46.1392832,15.0035044,1,Cajero automático disponible y funciona sin errores
+BA01640S,0900,MECATOR NEGOVA,Negova 17,Negova,9245      ,True,False,False,DECPVR,False,False,False,46.6092517,15.9374659,1,Cajero automático disponible y funciona sin errores
+BA01647S,0830,HARVEY NORMAN,Letališka cesta 3D,Ljubljana,1000      ,True,False,True,DECRPV,False,False,False,46.0611557,14.5432595,1,Cajero automático disponible y funciona sin errores
+BA01648N,0250,OTP CELJE AŠKERČEVA,Aškerčeva ulica 10,Celje,3000      ,True,False,False,PVCEDR,False,True,False,46.2297059,15.2678593,1,Cajero automático disponible y funciona sin errores
+BA01659N,0900,POSLOVALNICA BANKE,Tacenska cesta 123,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.1137929,14.4614156,1,Cajero automático disponible y funciona sin errores
+BA01663S,0900,PETROL ZAGORJE,Cesta zmage 26,Zagorje ob Savi,1410      ,True,False,False,DECPVR,False,False,False,46.133066,14.9939139,1,Cajero automático disponible y funciona sin errores
+BA01668N,0700,ENOTA BANKE,Roška cesta 8,Kočevje,1330      ,True,False,False,DECRPV,False,False,False,45.6386453,14.8627855,2,Retiro de efectivo no disponible
+BA01669S,0900,HIŠICA ZA BANKOMAT,Videm 12,Sveti Jurij ob Ščavnici,9244      ,True,False,False,DECPVR,False,False,False,46.5689951,16.0219533,1,Cajero automático disponible y funciona sin errores
+BA01672N,0700,ENOTA BANKE,Cesta Zore Perello-Godina 2,Koper,6000      ,True,False,False,DECRPV,False,False,False,45.5442265,13.726861,1,Cajero automático disponible y funciona sin errores
+BA01674N,0250,TUŠ,Cesta železarjev 4b,Jesenice,4270      ,True,False,False,PVCEDR,False,False,False,46.432231,14.061181,1,Cajero automático disponible y funciona sin errores
+BA01675N,0250,SPAR,Drofenikova ulica 2a,Šentjur,3230      ,True,False,False,PVCEDR,False,False,False,46.2155005,15.3866957,1,Cajero automático disponible y funciona sin errores
+BA01676N,0250,PETROL,Šentrupert 6b,Šentrupert,3303      ,True,False,False,PVCEDR,False,False,False,46.2501146,15.0754037,1,Cajero automático disponible y funciona sin errores
+BA01682N,0250,HIPERMARKET MERCATOR,Industrijska cesta 6,Kromberk,5000      ,True,False,True,PVCEDR,False,False,False,45.9535445,13.6704711,1,Cajero automático disponible y funciona sin errores
+BA01684N,0900,BS PETROL TREBNJE,Pod Gradom 11A,Trebnje,8210      ,True,False,False,DECPVR,False,False,False,45.9048142,15.0035267,1,Cajero automático disponible y funciona sin errores
+BA01685S,0900,PETROL METLIKA,Cesta XV. brigade 34,Metlika,8330      ,True,False,False,DECPVR,False,False,False,45.6504999,15.3054937,0,Cajero automático no disponible
+BA01696N,0250,RENČE ZDRAVSTVENI DOM,Trg 24,Renče,5292      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01698S,0250,PTUJ PETROL DORNAVSKA,Dornavska cesta 7,Ptuj,2250      ,True,False,False,DECPVR,False,False,False,46.4254505,15.8944553,1,Cajero automático disponible y funciona sin errores
+BA01700N,0250,SPAR,Belokranjska cesta 26,Črnomelj,8340      ,True,False,False,PVCEDR,False,False,False,45.5819374,15.1981042,1,Cajero automático disponible y funciona sin errores
+BA01701N,0250,PERUTNINA PTUJ,Zagrebška cesta 32,Ptuj,2250      ,True,False,False,PVCEDR,False,False,False,46.4093839,15.8655597,1,Cajero automático disponible y funciona sin errores
+BA01703S,0830,ENOTA BANKE,Kocljeva ulica 2,Murska Sobota,9000      ,True,False,False,DECRPV,False,True,False,46.6608657,16.1634587,5,Depósito de efectivo no disponible
+BA01705S,0830,ENOTA BANKE,Dunajska cesta 117,Ljubljana,1000      ,True,False,False,DECRPV,False,True,False,46.0751292,14.5115177,1,Cajero automático disponible y funciona sin errores
+BA01708S,0850,ENOTA BANKE QLANDIA,Otoška cesta 5,Novo mesto,8000      ,True,False,False,DEC,False,False,False,45.8205401,15.177577,1,Cajero automático disponible y funciona sin errores
+BA01709S,0850,ENOTA BANKE,Slovenska ulica 29,Murska Sobota,9000      ,True,False,False,DEC,False,False,False,46.6658399,16.1409622,1,Cajero automático disponible y funciona sin errores
+BA01711N,0900,ENOTA BANKE,Ulica Savinjske čete 1,Žalec,3310      ,True,False,False,DECPVR,False,True,False,46.2518449,15.1647912,1,Cajero automático disponible y funciona sin errores
+BA01712N,0900,Mercator,Apače 43,Apače,9253      ,True,False,False,DECPVR,False,False,False,46.6979379,15.9090768,1,Cajero automático disponible y funciona sin errores
+BA01716N,0900,REVOZ,Belokranjska cesta 4,Novo mesto,8000      ,True,False,True,DECPVR,False,False,False,45.7949152,15.1769331,1,Cajero automático disponible y funciona sin errores
+BA01722N,0250,OTP LJUBLJANA VIČ,Tržaška cesta 87,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0417217,14.4776304,1,Cajero automático disponible y funciona sin errores
+BA01723N,0250,KANAL,Trg svobode 22,Kanal,5213      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01726N,0250,PETROL,Ajševica 19,Ajševica,5000      ,True,False,False,PVCEDR,False,False,False,45.953194,13.6908012,1,Cajero automático disponible y funciona sin errores
+BA01730N,0700,KZ LITIJA,Savska cesta 2,Litija,1270      ,True,False,False,DECRPV,False,False,False,46.059348,14.834094,1,Cajero automático disponible y funciona sin errores
+BA01732N,0700,ENOTA BANKE,Dutovlje 60a,Dutovlje,6221      ,True,False,False,DECRPV,False,False,False,45.7557555,13.8326821,1,Cajero automático disponible y funciona sin errores
+BA01734N,0900,MERCATOR,Papirniški trg 9,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0496872,14.5935347,1,Cajero automático disponible y funciona sin errores
+BA01735N,0900,MERCATOR,"Novo Polje, cesta XV 1",Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0639076,14.5827629,1,Cajero automático disponible y funciona sin errores
+BA01736N,0900,PETROL,Goriška cesta 41,Vipava,5271      ,True,False,False,DECPVR,False,False,False,45.8488835,13.9546601,1,Cajero automático disponible y funciona sin errores
+BA01739N,0900,Center NOVA II,Šaleška cesta 21,Velenje,3320      ,True,False,False,DECPVR,False,False,False,46.3596284,15.1178319,1,Cajero automático disponible y funciona sin errores
+BA01740S,0900,ENOTA BANKE,Rudarska cesta 3,Velenje,3320      ,True,False,False,DECPVR,False,True,False,46.3593276,15.112932,1,Cajero automático disponible y funciona sin errores
+BA01743C,0250,Mala tržnica,Kersnikova ulica 5,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5637497,15.6549327,1,Cajero automático disponible y funciona sin errores
+BA01744S,0250,JAGER CENTER MARIBOR MELJE,Kraljeviča Marka ulica 19,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5581727,15.6639467,1,Cajero automático disponible y funciona sin errores
+BA01747S,0900,KZ DOBRNA,Dobrna 11a,Dobrna,3204      ,True,False,False,DECPVR,False,False,False,46.3351105,15.2250578,1,Cajero automático disponible y funciona sin errores
+BA01748N,0900,MERCATOR,Trstenjakova ulica 57,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.6553131,16.1630376,1,Cajero automático disponible y funciona sin errores
+BA01751S,0900,BIZELJSKO,Bizeljska cesta 72,Bizeljsko,8259      ,True,False,False,DECPVR,False,False,False,46.015011,15.6928943,1,Cajero automático disponible y funciona sin errores
+BA01752N,0900,MERCATOR,Vodotučine 18,Ivančna Gorica,1295      ,True,False,False,DECPVR,False,False,False,45.9362521,14.8064732,1,Cajero automático disponible y funciona sin errores
+BA01761N,0250,MOL MARIBOR RADVANJE,Streliška cesta 16a,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5359865,15.6203608,1,Cajero automático disponible y funciona sin errores
+BA01768S,0830,ENOTA BANKE Mercator Center NM,Ljubljanska 47,Novo mesto,8000      ,True,False,False,DECRPV,False,True,False,45.8056021,15.1656269,1,Cajero automático disponible y funciona sin errores
+BA01770S,0850,ENOTA BANKE,Delavska cesta 26,Šenčur,4208      ,True,False,False,DEC,False,False,False,46.2379559,14.4145216,1,Cajero automático disponible y funciona sin errores
+BA01773S,0850,ENOTA BANKE,Titova cesta 8,Maribor,2000      ,True,False,False,DEC,False,False,False,46.5576237,15.6508553,1,Cajero automático disponible y funciona sin errores
+BA01774S,0850,ENOTA BANKE,Kolodvorska cesta 1,Koper,5000      ,True,False,False,DEC,False,False,False,45.5437406,13.734388,1,Cajero automático disponible y funciona sin errores
+BA01778C,0250,INA ROŽNA DOLINA,Ulica Angela Besednjaka 8,Rožna Dolina,5000      ,True,False,False,DECPVR,False,False,False,45.941655,13.6413892,1,Cajero automático disponible y funciona sin errores
+BA01786S,0250,PETROL IDRIJA,Vojkova ulica 27,Idrija,5280      ,True,False,False,DECPVR,False,False,False,46.0062865,14.0278865,1,Cajero automático disponible y funciona sin errores
+BA01789S,0250,JAGER CENTER KIDRIČEVO,Tovarniška cesta 8,Kidričevo,2325      ,True,False,False,DECPVR,False,False,False,46.4037453,15.7987085,1,Cajero automático disponible y funciona sin errores
+BA01793N,0900,BS PETROL,Zagrebška cesta 49b,Ptuj,2250      ,True,False,False,DECPVR,False,False,False,46.4070594,15.8661339,1,Cajero automático disponible y funciona sin errores
+BA01795S,0250,SPAR SUPERMARKET BRATOV BABNIK,Ulica bratov Babnik 8,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0768247,14.4670214,1,Cajero automático disponible y funciona sin errores
+BA01796S,0830,SPAR TRŽIČ,Cesta Ste Marie aux mines 9A,Tržič,4290      ,True,False,False,DECRPV,False,False,False,46.3587954,14.2982534,1,Cajero automático disponible y funciona sin errores
+BA01798S,0850,ENOTA BANKE,Ljubljanska cesta 5,Celje,3000      ,True,False,False,DEC,False,False,False,46.2307522,15.2604431,1,Cajero automático disponible y funciona sin errores
+BA01802N,0900,PETROL - Pijava Gorica,Kočevska cesta 100,Škofljica,1291      ,True,False,False,DECPVR,False,False,False,45.9600328,14.5725293,1,Cajero automático disponible y funciona sin errores
+BA01803N,0900,MERCATOR,Boštanj 80,Boštanj,8294      ,True,False,False,DECPVR,False,False,False,46.0128921,15.2891961,1,Cajero automático disponible y funciona sin errores
+BA01804N,0900,TUŠ,Ljubljanska cesta 9,Litija,1270      ,True,False,False,DECPVR,False,False,False,46.0566401,14.8221863,1,Cajero automático disponible y funciona sin errores
+BA01806N,0590,SUPERNOVA NOVA GORICA,Cesta 25. junija 1a,Nova Gorica,5000      ,True,False,False,DECPVR,False,False,False,45.9560137,13.6497412,1,Cajero automático disponible y funciona sin errores
+BA01809N,0250,OTP TOLMIN,Trg maršala Tita 14,Tolmin,5220      ,True,False,False,DECPVR,False,True,False,46.1830524,13.7349609,1,Cajero automático disponible y funciona sin errores
+BA01817N,0250,OTP SLOVENJ GRADEC,Ronkova ulica 4a,Slovenj Gradec,2380      ,True,False,False,PVCEDR,False,False,False,46.5052191,15.0883775,1,Cajero automático disponible y funciona sin errores
+BA01821S,0830,ENOTA BANKE - TC MERCATOR,Cesta talcev 4,Domžale,1230      ,True,False,False,DECRPV,False,True,False,46.136499,14.600795,1,Cajero automático disponible y funciona sin errores
+BA01825N,0250,SPAR ZG.BISTRICA,Partizanska ulica 61,Slovenska Bistrica,2310      ,True,False,False,PVCEDR,False,False,False,46.3967409,15.5569395,1,Cajero automático disponible y funciona sin errores
+BA01830N,0900,PETROL  INTERSPAR,Bežigrajska cesta 1,Celje,1000      ,True,False,False,DECPVR,False,False,False,46.2403451,15.2785954,1,Cajero automático disponible y funciona sin errores
+BA01831S,0900,SPAR BELTINCI,Panonska ulica 3b,Beltinci,9231      ,True,False,False,DECPVR,False,False,False,46.6101631,16.2308825,1,Cajero automático disponible y funciona sin errores
+BA01834C,0250,MERCATOR BERTOKI,Cesta borcev 1,Bertoki,6000      ,True,False,False,DECPVR,False,False,False,45.5474006,13.7663126,1,Cajero automático disponible y funciona sin errores
+BA01837S,0850,ENOTA BANKE,Cesta v Kleče 15,Ljubljana,1000      ,True,False,False,DEC,False,False,False,46.0876481,14.4787136,1,Cajero automático disponible y funciona sin errores
+BA01840S,0900,MERCATOR,Dobrovnik 246,Dobrovnik,9223      ,True,False,False,DECPVR,False,False,False,46.6514449,16.3499289,1,Cajero automático disponible y funciona sin errores
+BA01841S,0250,POŠTA HAJDINA,Zgornja Hajdina 44A,Zgornja Hajdina,2288      ,True,False,False,DECPVR,False,False,False,46.292657,14.258821,1,Cajero automático disponible y funciona sin errores
+BA01844N,0900,TRGOVINA DM,Mestni trg 13,Slovenske Konjice,3210      ,True,False,False,DECPVR,False,False,False,46.3398317,15.4267422,1,Cajero automático disponible y funciona sin errores
+BA01845N,0250,ŠPAR,Žolgarjeva ulica 14,Slovenska Bistrica,2310      ,True,False,False,PVCEDR,False,False,False,46.3863166,15.5709941,1,Cajero automático disponible y funciona sin errores
+BA01846N,0820,DH ATM VELENJE,Šaleška cesta 20,Velenje,3320      ,True,False,False,DECRPV,False,True,False,46.3587252,15.117173,1,Cajero automático disponible y funciona sin errores
+BA01850N,0700,ENOTA BANKE,Miklošičeva ulica 12,Ptuj,2250      ,True,False,False,DECRPV,False,False,False,46.4209451,15.8721871,1,Cajero automático disponible y funciona sin errores
+BA01851S,0250,JAGER SM MARIBOR RADVANJE,Pohorska ulica 25,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5381116,15.6041477,1,Cajero automático disponible y funciona sin errores
+BA01852N,0820,DH ATM MIKLOŠIČEVA,Miklošičeva cesta 5,Ljubljana,1000      ,True,False,False,DECRPV,False,True,False,46.0532427,14.5067643,1,Cajero automático disponible y funciona sin errores
+BA01854N,0250,TRŽNICA KOPER,Pristaniška ulica 2,Koper,5000      ,True,False,False,PVCEDR,False,False,False,45.5442967,13.7284185,1,Cajero automático disponible y funciona sin errores
+BA01855S,0250,Slivnica TUŠ,Mariborska cesta 37,Orehova vas,2312      ,True,False,False,DECPVR,False,False,False,46.4798024,15.6529599,1,Cajero automático disponible y funciona sin errores
+BA01858S,0250,TRGOVSKI CENTER VELENJKA VELENJE,Celjska cesta 40,Velenje,3320      ,True,False,True,DECPVR,False,False,False,46.3534896,15.1236027,1,Cajero automático disponible y funciona sin errores
+BA01862N,0590,BS LOGO,Tupaliče 35a,Tupaliče,4205      ,True,False,False,DECPVR,False,False,False,46.2904529,14.4264715,1,Cajero automático disponible y funciona sin errores
+BA01886N,0900,ENOTA BANKE,Tavčarjeva ulica 7,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0548706,14.5057993,1,Cajero automático disponible y funciona sin errores
+BA01887C,0900,PETROL,Celovška cesta 251,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0813299,14.4790175,1,Cajero automático disponible y funciona sin errores
+BA01889S,0900,FRUCTUS,Celovška cesta 111,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.068541,14.4903061,1,Cajero automático disponible y funciona sin errores
+BA01898N,0250,PETROL PODPLAT,Podplat 5,Podplat,3241      ,True,False,False,PVCEDR,False,False,False,46.2448109,15.575744,1,Cajero automático disponible y funciona sin errores
+BA01900N,0900,PETROL,Vinica 61,Vinica,8344      ,True,False,False,DECPVR,False,False,False,45.459701,15.2554555,1,Cajero automático disponible y funciona sin errores
+BA01903S,0900,PETROL ZALOG,Zaloška cesta 255,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0570126,14.6010547,1,Cajero automático disponible y funciona sin errores
+BA01913N,0700,KGZ LITIJA,Staretov trg 11,Šmartno pri Litiji,1275      ,True,False,False,DECRPV,False,False,False,46.0442797,14.8428865,1,Cajero automático disponible y funciona sin errores
+BA01914S,0900,POSLOVALNICA ŠIŠKA BA1,Celovška cesta 89,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0658893,14.4929157,1,Cajero automático disponible y funciona sin errores
+BA01915N,0900,ENOTA BANKE ,Celovška cesta 89,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0660465,14.4930558,1,Cajero automático disponible y funciona sin errores
+BA01917N,0250,OTP MURSKA SOBOTA,Kocljeva ulica 16,Murska Sobota,9000      ,True,False,False,DECPVR,False,True,False,46.659505,16.1631411,1,Cajero automático disponible y funciona sin errores
+BA01921N,0250,OTP ŠENTJUR,Mestni trg 8,Šentjur,3230      ,True,False,False,DECPVR,False,True,False,46.216677,15.3943386,1,Cajero automático disponible y funciona sin errores
+BA01925S,0830,ENOTA BANKE,Kidričeva ulica 20,Nova Gorica,5000      ,True,False,False,DECRPV,False,True,False,45.9575627,13.6483798,1,Cajero automático disponible y funciona sin errores
+BA01926S,0250,MOL BENCINSKI SERVIS LOGATEC,Tržaška cesta 74a,Logatec,1370      ,True,False,True,DECPVR,False,False,False,45.9163521,14.2190824,1,Cajero automático disponible y funciona sin errores
+BA01927S,0830,GH ŠARABON,Zaloška cesta 1,Ljubljana,1000      ,True,False,False,DECRPV,False,False,False,46.052536,14.51984,1,Cajero automático disponible y funciona sin errores
+BA01928S,0250,OTP LENDAVA,Trg ljudske pravice 11,Lendava,9220      ,True,False,False,DECPVR,False,True,False,46.562014,16.4534545,1,Cajero automático disponible y funciona sin errores
+BA01929S,0250,SPAR HIPERMARKET BREŽICE,Pleteršnikova ulica 2,Brežice,8250      ,True,False,False,DECPVR,False,True,False,45.9089564,15.5966449,1,Cajero automático disponible y funciona sin errores
+BA01931N,0250,OTP IZOLA,Sončno nabrežje 6,Izola,6310      ,True,False,False,DECPVR,False,True,False,45.5370221,13.6591482,1,Cajero automático disponible y funciona sin errores
+BA01933N,0900,POSLOVALNICA SEVNICA BA2,Trg svobode 6,Sevnica,8290      ,True,False,False,DECPVR,False,True,False,46.0098077,15.3023513,1,Cajero automático disponible y funciona sin errores
+BA01934S,0900,MERCATOR,Derčeva ulica 29,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.070763,14.4840022,1,Cajero automático disponible y funciona sin errores
+BA01941S,0250,SPAR SUPERMARKET VOJNIK,Arclin 102,Arclin,3211      ,True,False,False,DECPVR,False,False,False,46.2800413,15.3017667,1,Cajero automático disponible y funciona sin errores
+BA01945S,0900,PETROL KOMENDA,Moste 40F,Moste,1218      ,True,False,False,DECPVR,False,False,False,46.191571,14.5499876,1,Cajero automático disponible y funciona sin errores
+BA01946N,0250,OTP DOBROVO BRDA,Trg 25. maja 5,Dobrovo,5212      ,True,False,False,PVCEDR,False,True,False,45.9974965,13.52722,1,Cajero automático disponible y funciona sin errores
+BA01947N,0250,DESKLE,Gregorčičeva ulica 1,Deskle,5210      ,True,False,False,DCERPV,False,False,False,46.0529485,13.6129381,1,Cajero automático disponible y funciona sin errores
+BA01949N,0250,KOJSKO,Kojsko 15,Kojsko,5211      ,True,False,False,DECPVR,False,False,False,46.0088098,13.5748277,1,Cajero automático disponible y funciona sin errores
+BA01950N,0250,OTP AJDOVŠČINA 1,Goriška cesta 25,Ajdovščina,5270      ,True,False,False,DECPVR,False,True,False,45.886546,13.906187,1,Cajero automático disponible y funciona sin errores
+BA01952S,0250,KD VIPAVA,Glavni trg 15,Vipava,5271      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01954C,0250,DROGERIJA TROŠT,Tovarniška cesta 4a,Ajdovščina,5270      ,True,False,False,DECPVR,False,False,False,45.8860713,13.9041683,1,Cajero automático disponible y funciona sin errores
+BA01955N,0250,FAMA VIPAVA,Goriška cesta 13,Vipava,5271      ,True,False,False,PVCEDR,False,False,False,45.840341,13.959077,1,Cajero automático disponible y funciona sin errores
+BA01956N,0250,COL MARKET PODVELB,Col 77A,Col,5273      ,True,False,False,PVCEDR,False,False,False,45.8807505,14.0030923,1,Cajero automático disponible y funciona sin errores
+BA01958S,0250,OTP IDRIJA,Lapajnetova ulica 41,Idrija,5280      ,True,False,False,DECPVR,False,True,False,46.0012504,14.0255732,1,Cajero automático disponible y funciona sin errores
+BA01959C,0250,CERKNO,Glavni trg 5,Cerkno,5282      ,True,False,False,DECPVR,False,False,False,46.1289102,13.9893349,1,Cajero automático disponible y funciona sin errores
+BA01962N,0250,TUŠ Idrija,Gregorčičeva ulica 10,Idrija,5280      ,True,False,False,DECPVR,False,False,False,46.0009283,14.0300948,1,Cajero automático disponible y funciona sin errores
+BA01964N,0250,MOL SPODNJA IDRIJA,Vojkova ulica 24,Idrija,5280      ,True,False,False,PVCEDR,False,False,False,46.0171078,14.028618,1,Cajero automático disponible y funciona sin errores
+BA01965C,0250,TRGOVINA MOBI,Trg maršala Tita 11,Tolmin,5220      ,True,False,False,DECPVR,False,False,False,46.1829125,13.7337233,1,Cajero automático disponible y funciona sin errores
+BA01966S,0250,BOVEC,Trg golobarskih žrtev 47,Bovec,5230      ,True,False,False,DECPVR,False,True,False,46.3378922,13.5522653,1,Cajero automático disponible y funciona sin errores
+BA01967S,0250,OTP KOBARID,Trg svobode 2,Kobarid,5222      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA01968C,0250,MERCATOR,Most na Soči 6,Most na Soči,5216      ,True,False,False,DECPVR,False,False,False,46.152387,13.74192,1,Cajero automático disponible y funciona sin errores
+BA01969C,0250,PODBRDO,Podbrdo 33A,Podbrdo,5243      ,True,False,False,DECPVR,False,False,False,46.2128841,13.9709875,1,Cajero automático disponible y funciona sin errores
+BA01970S,0250,OTP ŠEMPETER,Cesta Prekomorskih brigad 9,Šempeter pri Gorici,5290      ,True,False,False,DECPVR,False,True,False,45.9307069,13.6399836,1,Cajero automático disponible y funciona sin errores
+BA01971C,0250,MIREN,Miren 125A,Miren,5291      ,True,False,False,DECPVR,False,False,False,45.8929516,13.6080334,1,Cajero automático disponible y funciona sin errores
+BA01972C,0250,BRANIK,Branik 75,Branik,5295      ,True,False,False,DECPVR,False,False,False,45.8598972,13.7876,1,Cajero automático disponible y funciona sin errores
+BA01974S,0830,QLANDIJA PTUJ,Ormoška cesta 15,Ptuj,2250      ,True,False,True,DECRPV,False,True,False,46.4177699,15.8781248,1,Cajero automático disponible y funciona sin errores
+BA01975N,0250,IKONA CENTER - MARIBOR,Na Poljanah 18,Maribor,2000      ,True,False,True,DECPVR,False,False,False,46.5519611,15.6279695,1,Cajero automático disponible y funciona sin errores
+BA01976N,0700,ENOTA BANKE,Kidričeva cesta 63a,Trata,4220      ,True,False,False,DECRPV,False,False,False,46.173482,14.333952,1,Cajero automático disponible y funciona sin errores
+BA01977N,0250,BTC Murska Sobota,Nemčavci 1d,Murska Sobota,9000      ,True,False,False,PVCEDR,False,False,False,46.6694992,16.1782681,1,Cajero automático disponible y funciona sin errores
+BA01982N,0700,ENOTA BANKE,Kolodvorska ulica 9,Ljubljana,1000      ,True,False,False,DECRPV,False,False,False,46.0558681,14.5093148,1,Cajero automático disponible y funciona sin errores
+BA01985N,0590,BS MOL,Reška cesta 18b,Prestranek,6258      ,True,False,False,DECPVR,False,False,False,45.7305744,14.1862804,1,Cajero automático disponible y funciona sin errores
+BA01988S,0900,PETROL ŠENTJUR,Cesta Kozjanskega odreda 21A,Šentjur,3230      ,True,False,False,DECPVR,False,False,False,46.213086,15.4002767,1,Cajero automático disponible y funciona sin errores
+BA01989C,0900,TC MERCATOR NOVE JARŠE,Beblerjev trg 2,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.0707211,14.5466878,1,Cajero automático disponible y funciona sin errores
+BA01991N,0250,JAGER ROGATEC,Ceste 10,Rogatec,3252      ,True,False,False,DECPVR,False,True,False,46.223795,15.701908,1,Cajero automático disponible y funciona sin errores
+BA01992S,0900,POSLOVALNICA KANDIJA,Trdinova ulica 2,Novo mesto,8000      ,True,False,True,DECPVR,False,False,False,45.8005388,15.1708666,1,Cajero automático disponible y funciona sin errores
+BA02000S,0900,SPAR MURSKA SOBOTA,Ulica Štefana Kovača 43,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.6618403,16.1453402,1,Cajero automático disponible y funciona sin errores
+BA02006N,0590,OBČINA TRBOVLJE,Mestni trg 4,Trbovlje,1420      ,True,False,False,DECPVR,False,True,False,46.1485522,15.0426178,1,Cajero automático disponible y funciona sin errores
+BA02007S,0900,PETROL VELENJE CELJSKA 53,Celjska cesta 53,Velenje,3320      ,True,False,False,DECPVR,False,False,False,46.3512635,15.1318853,1,Cajero automático disponible y funciona sin errores
+BA02015N,0590,MERCATOR,Prušnikova ulica 63,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0952655,14.4683792,1,Cajero automático disponible y funciona sin errores
+BA02017S,0250,TUŠ VOJNIK,Celjska cesta 24a,Vojnik,3212      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02020S,0900,UPRAVNI CENTER MOZIRJE,Šmihelska cesta 2,Mozirje,3330      ,True,False,False,DECPVR,False,False,False,46.3406125,14.9657342,1,Cajero automático disponible y funciona sin errores
+BA02022N,0250,PETROL,Vosek 22a,Vosek,2231      ,True,False,False,PVCEDR,False,False,False,46.5956148,15.7063871,1,Cajero automático disponible y funciona sin errores
+BA02023N,0250,SHELL GEDEROVCI,Gederovci 17a,Gederovci,9251      ,True,False,False,PVCEDR,False,False,False,46.6791109,16.0559035,1,Cajero automático disponible y funciona sin errores
+BA02026N,0820,DH ATM TRBOVLJE,Trg revolucije 6a,Trbovlje,1420      ,True,False,False,DECRPV,False,False,False,46.1458658,15.041262,1,Cajero automático disponible y funciona sin errores
+BA02027N,0250,OTP MARIBOR CENTRALA 3 NOTRANJI,Ulica Vita Kraigherja 4,Maribor,2000      ,True,False,True,DECPVR,False,True,False,46.5592733,15.6501689,1,Cajero automático disponible y funciona sin errores
+BA02029N,0900,MERCATOR CERKNICA,Cesta 4. maja 4a,Cerknica,1380      ,True,False,False,DECPVR,False,False,False,45.7896815,14.367889,1,Cajero automático disponible y funciona sin errores
+BA02030S,0830,ENOTA BANKE,Pristaniška ulica 6,Koper,6000      ,True,False,False,DECRPV,False,True,False,45.544896,13.72774,1,Cajero automático disponible y funciona sin errores
+BA02031N,0820,DH ATM PTUJ,Ulica heroja Lacka 12,Ptuj,2250      ,True,False,False,DECRPV,False,True,False,46.4186952,15.8748187,1,Cajero automático disponible y funciona sin errores
+BA02033N,0590,BS OMV Kamnik,Perovo 32,Kamnik,1241      ,True,False,False,DECPVR,False,False,False,46.2070778,14.6049572,1,Cajero automático disponible y funciona sin errores
+BA02035N,0250,TUŠ RAČE,Ljubljanska cesta 13,Rače,2327      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02036N,0900,Trgovina Blatnik,Vrtnarija 2,Vrhnika,1360      ,True,False,False,DECPVR,False,False,False,45.9740512,14.3033727,1,Cajero automático disponible y funciona sin errores
+BA02037N,0900,Market TUŠ,Tolstojeva ulica 1a,Vir,1230      ,True,False,False,DECPVR,False,False,False,46.1588778,14.6047638,1,Cajero automático disponible y funciona sin errores
+BA02038C,0250,MOL MS LENDAVSKA,Lendavska ulica 60D,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.6665716,16.1772531,1,Cajero automático disponible y funciona sin errores
+BA02041N,0900,PETROL KOBARID,Goriška cesta 8,Kobarid,5222      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02042S,0900,PETROL CERKNO,Goriška cesta 37,Cerkno,5282      ,True,False,False,DECPVR,False,False,False,46.1130979,13.9685442,1,Cajero automático disponible y funciona sin errores
+BA02046N,0250,PETROL,Mariborska cesta 21,Celje,3000      ,True,False,False,PVCEDR,False,False,False,46.2354047,15.2702082,1,Cajero automático disponible y funciona sin errores
+BA02048N,0250,TC TUŠ,Mariborska cesta 8,Šentilj v Slov. goricah,2212      ,False,False,False,PVCEDR,False,False,False,46.6777287,15.6531314,1,Cajero automático disponible y funciona sin errores
+BA02049S,0900,NEK KRŠKO,Vrbina 12,Vrbina,8270      ,True,False,False,DECPVR,False,False,False,45.9382509,15.5165865,1,Cajero automático disponible y funciona sin errores
+BA02050S,0900,BS LOGO VELIKA PIREŠICA,Velika Pirešica 60,Velika Pirešica,3310      ,True,False,False,DECPVR,False,False,False,46.2767598,15.187447,1,Cajero automático disponible y funciona sin errores
+BA02059N,0250,TUŠ,Kovaška cesta 37,Zreče,3325      ,True,False,False,DCERPV,False,True,False,46.3826849,15.3802165,3,Impresión de recibo no disponible
+BA02061N,0250,SUPERMARKET TUŠ LAŠKO,Celjska cesta 36,Laško,3270      ,True,False,False,DECPVR,False,False,False,46.1661199,15.2319486,3,Impresión de recibo no disponible
+BA02062N,0250,SUPERMARKET TUŠ  GLAZIJA,Ljubljanska cesta 16,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.234047,15.256048,3,Impresión de recibo no disponible
+BA02064N,0700,CASINO ADMIRAL LJUBLJANA,Letališka cesta 1,Ljubljana,1000      ,True,False,True,DECRPV,False,False,False,46.068191,14.5418797,1,Cajero automático disponible y funciona sin errores
+BA02066S,0900,BOLNIŠNICA,Gosposvetska cesta 1,Slovenj Gradec,2380      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02067N,0820,DH ATM MARIBOR,Glavni trg 25,Maribor,2000      ,True,False,False,DECRPV,False,True,False,46.5573623,15.646416,1,Cajero automático disponible y funciona sin errores
+BA02069S,0900,KULTURNI DOM,Ljubljanska cesta 41,Šmarje-Sap,1293      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02070N,0900,Trgovina KZ Krka Novo Mesto,Šentjernejska cesta 6,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.799676,15.1820941,1,Cajero automático disponible y funciona sin errores
+BA02073N,0250,MOL Dramlje,Laze pri Dramljah 6b,Laze pri Dramljah,3222      ,True,False,False,DECPVR,False,False,False,46.261015,15.392666,1,Cajero automático disponible y funciona sin errores
+BA02075N,0250,INA LJUBLJANA  ZALOŠKA ,Zaloška cesta 157,Ljubljana,1000      ,True,False,False,PVCEDR,False,False,False,46.0565356,14.5581497,1,Cajero automático disponible y funciona sin errores
+BA02078N,0700,Casino LEV,Vošnjakova ulica 1,Ljubljana,1000      ,True,False,False,DECRPV,False,False,False,46.0558403,14.5026014,1,Cajero automático disponible y funciona sin errores
+BA02080N,0250,INA NOVO MESTO LEVIČNIKOVA,Levičnikova cesta 4,Novo mesto,8000      ,True,False,False,PVCEDR,False,False,False,45.8040858,15.1818251,1,Cajero automático disponible y funciona sin errores
+BA02084N,0250,Trine Neblo,Neblo 11,Neblo,5212      ,True,False,True,DECPVR,False,False,False,46.003855,13.486828,1,Cajero automático disponible y funciona sin errores
+BA02085S,0250,OTP VRHNIKA,Ljubljanska cesta 29,Vrhnika,1360      ,True,False,False,DECPVR,False,True,False,45.9752279,14.3054009,1,Cajero automático disponible y funciona sin errores
+BA02089S,0250,POŠTA RADOVLJICA,Kranjska cesta 1,Radovljica,4240      ,True,False,False,DECPVR,False,False,False,46.34379,14.172369,1,Cajero automático disponible y funciona sin errores
+BA02090N,0820,DH ATM CELJE,Miklošičeva ulica 4,Celje,3000      ,True,False,False,DECRPV,False,True,False,46.2314086,15.2648879,1,Cajero automático disponible y funciona sin errores
+BA02091S,0900,POSLOVALNICA POLJE BA2,Zadobrovška cesta 14,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0560536,14.5843639,1,Cajero automático disponible y funciona sin errores
+BA02093N,0250,SPAR - KLET,Kidričeva cesta 2b,Velenje,3320      ,True,False,True,PVCEDR,False,False,False,46.3597619,15.1196641,1,Cajero automático disponible y funciona sin errores
+BA02097S,0900,KULTURNI DOM           ,Savinjska cesta 2,Nazarje,3331      ,True,False,False,DECPVR,False,False,False,46.3199677,14.9507608,1,Cajero automático disponible y funciona sin errores
+BA02098N,0250,PTC TUŠ - ZUNANJI,Oplotniška cesta 1b,Slovenske Konjice,3210      ,True,False,False,DECPVR,False,False,False,46.342033,15.431386,1,Cajero automático disponible y funciona sin errores
+BA02102N,0250,PRODAJALNA KZ B. OB SOTLI,Bistrica ob Sotli 57,Bistrica ob Sotli,3256      ,True,False,False,DECPVR,False,False,False,46.0561236,15.6628713,3,Impresión de recibo no disponible
+BA02103N,0250,SPAR LITIJA,Brodarska ulica 1,Litija,1270      ,True,False,False,DECPVR,False,False,False,46.058142,14.8334766,1,Cajero automático disponible y funciona sin errores
+BA02104C,0900,TUŠ KOČEVJE,Reška cesta 25,Kočevje,1330      ,True,False,False,DECPVR,False,False,False,45.6351133,14.862901,1,Cajero automático disponible y funciona sin errores
+BA02105N,0250,MARIBOR EUROPARK SPAR VI,Pobreška cesta 18,Maribor,2000      ,True,False,True,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02106N,0250,MARIBOR EUROPARK SPAR V,Pobreška cesta 18,Maribor,2000      ,True,False,True,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02109N,0250,BOVEC - JULIJANA,Ledina 4,Bovec,5230      ,True,False,False,PVCEDR,False,False,False,46.33825,13.5538,1,Cajero automático disponible y funciona sin errores
+BA02111N,0250,SUPERMARKET KEA ŠMARJE,Celjska cesta 41,Šmarje pri Jelšah,3240      ,True,False,True,DECPVR,False,False,False,46.2287779,15.5095404,1,Cajero automático disponible y funciona sin errores
+BA02112C,0250,CASINO RADENCI,Panonska cesta 1,Radenci,9252      ,True,False,False,DECPVR,False,False,False,46.6420985,16.0398063,1,Cajero automático disponible y funciona sin errores
+BA02115N,0250,Mercator,Cesta Ste Marie aux mines 17,Bistrica pri Tržiču,4290      ,True,False,False,PVCEDR,False,False,False,46.3548401,14.2918903,1,Cajero automático disponible y funciona sin errores
+BA02117N,0250,Mercator,Slovenska cesta 10,Cerklje na Gorenjskem,4207      ,True,False,False,PVCEDR,False,False,False,46.2514523,14.4872708,1,Cajero automático disponible y funciona sin errores
+BA02121N,0900,PETROL PTUJ OSOJNIKOVA,Osojnikova cesta 10,Ptuj,2250      ,True,False,False,DECPVR,False,False,False,46.427125,15.8834711,1,Cajero automático disponible y funciona sin errores
+BA02122N,0250,Market TUŠ,Bratislavska cesta 9,Ljubljana,1000      ,True,False,False,PVCEDR,False,False,False,46.0651229,14.5520709,1,Cajero automático disponible y funciona sin errores
+BA02126S,0250,INTERSPAR VIČ,Jamova cesta 105,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0396209,14.4772638,1,Cajero automático disponible y funciona sin errores
+BA02127C,0250,TUŠ,Šolska cesta 55,Mislinja,2382      ,True,False,True,DECPVR,False,False,False,46.4446527,15.1952901,1,Cajero automático disponible y funciona sin errores
+BA02128N,0250,DELPINOVA 5,Delpinova ulica 5,Nova Gorica,5000      ,True,False,False,DECPVR,False,False,False,45.9549856,13.6452972,1,Cajero automático disponible y funciona sin errores
+BA02130S,0250,TRGOVSKA HIŠA MAK KRANJ,Škofjeloška cesta 20,Kranj,4000      ,True,False,False,DECPVR,False,False,False,46.2311527,14.3457586,0,Cajero automático no disponible
+BA02136N,0820,DH ATM JESENICE,Skladiščna ulica 19,Jesenice,4270      ,True,False,False,DECRPV,False,False,False,46.4336158,14.0588202,1,Cajero automático disponible y funciona sin errores
+BA02139N,0250,SPAR,Kidričeva ulica 56a,Rogaška Slatina,2382      ,True,False,False,PVCEDR,False,False,False,46.2247183,15.6420354,1,Cajero automático disponible y funciona sin errores
+BA02140N,0250,TUŠ Dravograd,Mariborska cesta 64,Dravograd,2370      ,True,False,False,PVCEDR,False,False,False,46.5920878,15.0303156,1,Cajero automático disponible y funciona sin errores
+BA02141N,0250,LOGO,Ljubljanska cesta 66,Grosuplje,1260      ,True,False,False,PVCEDR,False,False,False,45.9682008,14.6606186,1,Cajero automático disponible y funciona sin errores
+BA02145N,0700,TUŠ C-C,Tržaška cesta 25,Maribor,2000      ,True,False,False,DECRPV,False,False,False,46.5573993,15.645982,1,Cajero automático disponible y funciona sin errores
+BA02153N,0250,TUŠ DOGOŠE,Dupleška cesta 255a,Dogoše,2000      ,True,False,False,DECPVR,False,False,False,46.5217344,15.7056566,1,Cajero automático disponible y funciona sin errores
+BA02154S,0830,QLANDIA KRANJ BA1,Cesta 1. maja 77,Kranj,4000      ,True,False,True,DECRPV,False,False,False,46.231381,14.3655225,1,Cajero automático disponible y funciona sin errores
+BA02158S,0900,Poslovalnica banke BA2,Koroška cesta 21,Kranj,4000      ,True,False,False,DECPVR,False,True,False,46.2433623,14.3544921,1,Cajero automático disponible y funciona sin errores
+BA02161N,0250,TUŠ,Partizanska cesta 31,Oplotnica,2317      ,True,False,False,PVCEDR,False,False,False,46.3839126,15.4480315,1,Cajero automático disponible y funciona sin errores
+BA02166N,0900,MERCATOR CENTER II,Kolodvorska cesta 4,Koper,6000      ,True,False,False,DECPVR,False,False,False,45.5418975,13.73355,1,Cajero automático disponible y funciona sin errores
+BA02171N,0700,Casino Riviera,Obala 33,Portorož,6320      ,True,False,False,DECRPV,False,False,False,45.5139258,13.5888064,1,Cajero automático disponible y funciona sin errores
+BA02172N,0250,"Šentilj, Sadjarska 15/1",Sadjarska pot 15,Šentilj v Slov. goricah,2212      ,True,False,False,DECPVR,False,False,False,46.6810353,15.6518784,1,Cajero automático disponible y funciona sin errores
+BA02173N,0900,ENOTA BANKE,Rečica ob Savinji 70,Rečica ob Savinji,3332      ,True,False,False,DECPVR,False,False,False,46.3235616,14.9225327,1,Cajero automático disponible y funciona sin errores
+BA02176N,0820,DH ATM MURSKA SOBOTA,Lendavska ulica 3,Murska Sobota,9000      ,True,False,False,DECRPV,False,True,False,46.66379,16.165166,1,Cajero automático disponible y funciona sin errores
+BA02188N,0700,Supernova Ljubljana - glavni vhod,Jurčkova cesta 224,Ljubljana,1000      ,True,False,True,DECRPV,False,False,False,46.0192555,14.5357495,1,Cajero automático disponible y funciona sin errores
+BA02191S,0830,ENOTA BANKE,Ulica 1. junija 2,Trbovlje,1420      ,True,False,False,DECRPV,False,True,False,45.92828,14.35778,1,Cajero automático disponible y funciona sin errores
+BA02192N,0250,TUŠ,Koroška cesta 20,Muta,2366      ,True,False,False,PVCEDR,False,False,False,46.603589,15.1630106,1,Cajero automático disponible y funciona sin errores
+BA02194S,0900,PETROL ŠMARSKA KOPER,Šmarska cesta 5F,Koper,6000      ,True,False,False,DECPVR,False,False,False,45.5325459,13.7358046,1,Cajero automático disponible y funciona sin errores
+BA02196C,0250,TUŠ TRGOVINA ZAVRČ ,Hrastovec 25b,Hrastovec,2283      ,True,False,False,DECPVR,False,False,False,46.37792,16.05443,1,Cajero automático disponible y funciona sin errores
+BA02197N,0900,BS Petrol Kajuhova,Kajuhova ulica 32s,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0614876,14.5382477,1,Cajero automático disponible y funciona sin errores
+BA02200N,0250,SPAR,Prvomajska cesta 8A,Šentjernej,8310      ,True,False,False,PVCEDR,False,False,False,45.8434931,15.3406718,1,Cajero automático disponible y funciona sin errores
+BA02201S,0250,TUŠ,Ljutomerska cesta 10,Gornja Radgona,9250      ,True,False,False,DECPVR,False,False,False,46.6698531,15.9955117,0,Cajero automático no disponible
+BA02205N,0900,TUŠ LENDAVA,Kranjčeva ulica 61,Lendava,9220      ,True,False,False,DECPVR,False,False,False,46.5562097,16.4619553,1,Cajero automático disponible y funciona sin errores
+BA02206N,0590,PARTIZANSKA SEŽANA,Partizanska cesta 37a,Sežana,6210      ,True,False,False,DECPVR,False,True,False,45.7074145,13.8695265,1,Cajero automático disponible y funciona sin errores
+BA02207S,0900,MAXIMUS,Ulica Štefana Kovača 43,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.6618403,16.1453402,1,Cajero automático disponible y funciona sin errores
+BA02208S,0830,QLANDIA MARIBOR 2,Cesta proletarskih brigad 100,Maribor,2000      ,True,False,True,DECRPV,False,False,False,46.5459993,15.618447,1,Cajero automático disponible y funciona sin errores
+BA02212N,0250,OBZORJE doo,Ljubljanska cesta 80,Slovenska Bistrica,2310      ,True,False,False,DECPVR,False,False,False,46.3839239,15.5646592,3,Impresión de recibo no disponible
+BA02215N,0250,SPAR ŽALEC,Celjska cesta 8,Žalec,3310      ,True,False,False,DECPVR,False,False,False,46.250036,15.1725451,1,Cajero automático disponible y funciona sin errores
+BA02230N,0820,DH ATM SLOVENJ GRADEC,Glavni trg 26,Slovenj Gradec,2380      ,True,False,False,DECRPV,False,False,False,46.5090634,15.0787487,3,Impresión de recibo no disponible
+BA02231N,0700,Fortuna Bar,Vipavska cesta 2,Rožna Dolina,5000      ,True,False,True,DECRPV,False,False,False,45.9419621,13.6380484,1,Cajero automático disponible y funciona sin errores
+BA02233S,0830,QLANDIA NOVA GORICA 2,Cesta 25. junija 1A,Nova Gorica,5000      ,True,False,True,DECRPV,False,False,False,45.9572183,13.6573554,1,Cajero automático disponible y funciona sin errores
+BA02234N,0590,BS OMV Smednik,Smednik 12A,Smednik,8274      ,True,False,False,DECPVR,False,False,False,45.9098231,15.3764671,2,Retiro de efectivo no disponible
+BA02235N,0900,MERCATOR ŠENTJERNEJ,Trubarjeva cesta 5,Šentjernej,8310      ,True,False,False,DECPVR,False,False,False,45.8474229,15.3376963,2,Retiro de efectivo no disponible
+BA02237N,0250,PETROL - SEVER,Zagrad pri Otočcu 110,Zagrad pri Otočcu,8000      ,True,False,False,PVCEDR,False,False,False,45.8421584,15.2166721,1,Cajero automático disponible y funciona sin errores
+BA02242N,0250,SPAR,Titova cesta 51,Senovo,8281      ,True,False,False,PVCEDR,False,False,False,46.0116156,15.4750787,1,Cajero automático disponible y funciona sin errores
+BA02250S,0250,OTP AJDOVŠČINA 2,Goriška cesta 25,Ajdovščina,5270      ,True,False,False,DECPVR,False,True,False,0.0,13.9060517,1,Cajero automático disponible y funciona sin errores
+BA02251N,0250,Supermarket Tolmin,Na logu 12,Tolmin,5220      ,True,False,True,PVCEDR,False,False,False,46.1835377,13.7284871,1,Cajero automático disponible y funciona sin errores
+BA02253N,0250,SPAR,Ulica Veljka Vlahovića 62,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,46.5519445,15.6780021,1,Cajero automático disponible y funciona sin errores
+BA02255S,0830,ENOTA BANKE,Šaleška cesta 19,Velenje,3320      ,True,False,False,DECRPV,False,True,False,46.359123,15.1168838,1,Cajero automático disponible y funciona sin errores
+BA02256C,0680,ENOTA BANKE,Cesta na Brdo 69,Ljubljana,1000      ,True,True,False,DCER,False,False,False,46.0460424,14.4690224,0,Cajero automático no disponible
+BA02260N,0590,PETROL,Tržaška cesta 21,Logatec,1370      ,True,False,False,DECPVR,False,False,False,45.9181037,14.2271164,0,Cajero automático no disponible
+BA02263N,0590,LJUBLJANSKA CESTA KAMNIK,Ljubljanska cesta 4b,Kamnik,1240      ,True,False,False,DECPVR,False,True,False,46.2172542,14.6030033,1,Cajero automático disponible y funciona sin errores
+BA02264N,0590,GORENJSKA CESTA RADOVLJICA,Gorenjska cesta 24,Radovljica,4240      ,True,False,False,DECPVR,False,True,False,46.3451378,14.1714071,0,Cajero automático no disponible
+BA02269S,0900,PGD Velike Brusnice,Velike Brusnice 13,Velike Brusnice,8321      ,True,False,False,DECPVR,False,False,False,45.8110573,15.2582769,1,Cajero automático disponible y funciona sin errores
+BA02271N,0250,PETROL,Jobstova cesta 35,Žiri,4226      ,True,False,False,PVCEDR,False,False,False,46.0437977,14.1079538,1,Cajero automático disponible y funciona sin errores
+BA02274S,0900,IBUS,Ulica Pohorski bataljon 2,Slovenj Gradec,2380      ,True,False,False,DECPVR,False,False,False,46.5107895,15.0866429,1,Cajero automático disponible y funciona sin errores
+BA02277N,0700,Casino Tivoli,Hraška cesta 21,Lesce,4248      ,True,False,False,DECRPV,False,False,False,46.3646255,14.1610488,1,Cajero automático disponible y funciona sin errores
+BA02281N,0250,Kidričeva,Kidričeva ulica 7,Nova Gorica,5000      ,True,False,False,PVCEDR,False,False,False,45.9596711,13.6494413,1,Cajero automático disponible y funciona sin errores
+BA02290N,0820,DH ATM KRANJ,Koroška cesta 19,Kranj,4000      ,True,False,False,DECRPV,False,True,False,46.2434,14.35467,1,Cajero automático disponible y funciona sin errores
+BA02292N,0900,MERCATOR PESJE,Partizanska cesta 64,Velenje,3320      ,True,False,False,DECPVR,False,False,False,46.367578,15.0817953,1,Cajero automático disponible y funciona sin errores
+BA02297N,0700,Enota banke,Gregorčeva ulica 11,Nova Gorica,5000      ,True,False,False,DECRPV,False,False,False,45.9560137,13.6497412,1,Cajero automático disponible y funciona sin errores
+BA02300N,0700,Enota banke,Rutarjeva ulica 35,Tolmin,5220      ,True,False,False,DECRPV,False,False,False,46.1841405,13.7371588,1,Cajero automático disponible y funciona sin errores
+BA02301N,0250,MARKET PLANINA,Planina pri Sevnici 35a,Planina pri Sevnici,3225      ,True,False,False,DECPVR,False,False,False,46.1041375,15.4057137,1,Cajero automático disponible y funciona sin errores
+BA02303N,0250,SPAR,Slovenčeva ulica 24,Ljubljana,1000      ,True,False,False,PVCEDR,False,False,False,46.0769027,14.5062342,1,Cajero automático disponible y funciona sin errores
+BA02314S,0900,MAXIMUS,Lackova ulica 22,Gornja Radgona,9250      ,True,False,False,DECPVR,False,False,False,46.6822748,15.9901318,1,Cajero automático disponible y funciona sin errores
+BA02318N,0250,OTP ROGAŠKA SLATINA,Kidričeva ulica 5,Rogaška Slatina,3250      ,True,False,False,DECPVR,False,True,False,46.2347686,15.6383439,1,Cajero automático disponible y funciona sin errores
+BA02326C,0250,MERCATOR,Godovič 3,Godovič,5275      ,True,False,False,DECPVR,False,False,False,45.957101,14.092084,1,Cajero automático disponible y funciona sin errores
+BA02331N,0250,MERKUR,Celovška cesta 479,Ljubljana,1000      ,True,False,False,PVCEDR,False,False,False,46.100288,14.4582604,1,Cajero automático disponible y funciona sin errores
+BA02333N,0590,enota banke,Pristaniška ulica 12,Koper,6000      ,True,False,False,DECPVR,False,True,False,45.544394,13.7291975,1,Cajero automático disponible y funciona sin errores
+BA02340N,0250,SPAR,Ljubljanska cesta 30,Rače,2327      ,True,False,False,PVCEDR,False,False,False,46.4529136,15.6720824,3,Impresión de recibo no disponible
+BA02341N,0250,ŠOŠTANJ,Cesta Lole Ribarja 6,Šoštanj,3325      ,True,False,False,DCERPV,False,False,False,46.3745618,15.0510185,4,Retiro de efectivo e impresión de recibo no disponibles
+BA02348N,0250,Market Tuš ,Mariborska cesta 10,Selnica ob Dravi,2250      ,True,False,False,PVCEDR,False,False,False,46.5533444,15.5018427,1,Cajero automático disponible y funciona sin errores
+BA02349S,0830,SPAR DRAVOGRAD,Mariborska cesta 12A,Dravograd,2370      ,True,False,False,DECRPV,False,False,False,46.5894029,15.0260348,1,Cajero automático disponible y funciona sin errores
+BA02352N,0250,SPAR Koper Semedela,Ulica 15.maja 30,Koper,5000      ,True,False,False,PVCEDR,False,False,False,45.538062,13.728722,1,Cajero automático disponible y funciona sin errores
+BA02372N,0250,TUŠ,Notranje Gorice 276,Notranje Gorice,1357      ,True,False,False,PVCEDR,False,False,False,45.9962666,14.4072329,1,Cajero automático disponible y funciona sin errores
+BA02373S,0250,SPAR SEVNICA,Kvedrova cesta 28,Sevnica,8290      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02376S,0250,TC E.LECLERC,Tržaška cesta 67A,Maribor,2000      ,True,False,True,DECPVR,False,True,False,46.5218059,15.6487949,1,Cajero automático disponible y funciona sin errores
+BA02378N,0820,DH ATM NOVA GORICA,Ulica tolminskih puntarjev 4,Nova Gorica,5000      ,True,False,False,DECRPV,False,False,False,45.9561607,13.6488635,3,Impresión de recibo no disponible
+BA02397N,0590,BS SHELL Petrovče,Mala Pirešica 22,Mala Pirešica,3301      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02398N,0590,BS SHELL,Fram 5d,Fram,2313      ,True,False,False,DECPVR,False,False,False,46.4525621,15.6549345,1,Cajero automático disponible y funciona sin errores
+BA02400S,0900,TC MERCATOR,Šaleška cesta 1,Velenje,3320      ,True,False,False,DECPVR,False,False,False,46.3576435,15.1145009,1,Cajero automático disponible y funciona sin errores
+BA02403S,0250,OTP MARIBOR PREMIUM,Razlagova ulica 4,Maribor,2000      ,True,False,False,DECPVR,False,True,False,46.5620429,15.6520241,1,Cajero automático disponible y funciona sin errores
+BA02404S,0250,ASK KRANJSKA GORA,Borovška cesta 99A,Kranjska Gora,4280      ,True,False,False,DECPVR,False,True,False,46.4847998,13.7813554,1,Cajero automático disponible y funciona sin errores
+BA02408S,0250,OTP LJUBLJANA STRITARJEVA,Stritarjeva ulica 2,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02409S,0250,SPAR,Pot na brod b,Radeče,1433      ,False,True,False,DECPVR,False,True,False,46.0646107,15.186565,1,Cajero automático disponible y funciona sin errores
+BA02410N,0250,Kidričeva,Kidričeva ulica 7,Nova Gorica,5000      ,True,False,True,DECPVR,False,False,False,45.959054,13.649445,1,Cajero automático disponible y funciona sin errores
+BA02412S,0830,TRGOVSKI CENTER,Grenc 56,Grenc,4220      ,True,False,False,DECRPV,False,False,False,46.174521,14.3236614,1,Cajero automático disponible y funciona sin errores
+BA02413S,0250,OTP GORNJA RADGONA,Partizanska cesta 26,Gornja Radgona,9250      ,True,False,False,DECPVR,False,True,False,46.6759914,15.9918074,1,Cajero automático disponible y funciona sin errores
+BA02414S,0250,OTP PTUJ,Puhova ulica 21,Ptuj,2250      ,True,False,False,DECPVR,False,True,False,46.419136,15.8856591,1,Cajero automático disponible y funciona sin errores
+BA02415N,0250,OTP LJUBLJANA NJEGOŠEVA,Njegoševa cesta 8,Ljubljana,1000      ,True,False,False,PVCEDR,False,True,False,46.0547873,14.519212,1,Cajero automático disponible y funciona sin errores
+BA02417N,0700,MLEKARNA KOBARID,Gregorčičeva ulica 32,Kobarid,5222      ,True,False,False,DECRPV,False,False,False,46.2458506,13.5843735,1,Cajero automático disponible y funciona sin errores
+BA02419N,0250,PETROL,Postojnska cesta 20,Pivka,6257      ,True,False,False,PVCEDR,False,False,False,45.6861095,14.197133,1,Cajero automático disponible y funciona sin errores
+BA02427N,0250,PETROL,Celjska cesta 2,Velenje,3320      ,True,False,False,PVCEDR,False,False,False,46.3562133,15.1145754,1,Cajero automático disponible y funciona sin errores
+BA02428S,0830,QLANDIA NOVO MESTO,Otoška cesta 5,Novo mesto,8000      ,True,False,True,DECRPV,False,False,False,45.827501,15.184015,1,Cajero automático disponible y funciona sin errores
+BA02429S,0830,QLANDIA NOVO MESTO 2,Otoška cesta 5,Novo mesto,8000      ,True,False,True,DECRPV,False,False,False,45.8041957,15.1696785,1,Cajero automático disponible y funciona sin errores
+BA02430N,0250,SPAR,Cesta na Roglo 9b,Zreče,3214      ,True,False,False,PVCEDR,False,False,False,46.3664699,15.3934575,1,Cajero automático disponible y funciona sin errores
+BA02431N,0820,DH ATM NOVO MESTO,Glavni trg 10,Novo mesto,8000      ,True,True,False,DECRPV,False,False,False,45.8033369,15.1701912,1,Cajero automático disponible y funciona sin errores
+BA02434N,0590,PE Šentjur,Cesta Leona Dobrotinška 3a,Šentjur,3230      ,True,False,False,DECPVR,False,True,False,46.2147142,15.394082,1,Cajero automático disponible y funciona sin errores
+BA02435N,0590,PE Maribor Magdalena,Žolgarjeva ulica 19,Maribor,2000      ,True,False,False,DECPVR,False,True,False,46.5499018,15.6420671,1,Cajero automático disponible y funciona sin errores
+BA02438S,0830,ENOTA BANKE,Trg Leona Štuklja 4,Maribor,2000      ,True,False,False,DECRPV,False,True,False,46.5573993,15.645982,1,Cajero automático disponible y funciona sin errores
+BA02441N,0820,DH ATM MESTINJE,Mestinje 6,Mestinje,3253      ,True,False,False,DECRPV,False,False,False,46.232945,15.561384,1,Cajero automático disponible y funciona sin errores
+BA02447N,0250,OTP KRANJ,Nazorjeva ulica 1,Kranj,4000      ,True,False,False,DECPVR,False,True,False,46.2474682,14.3550267,1,Cajero automático disponible y funciona sin errores
+BA02448N,0250,PETROL,Rašica 40,Rašica,1315      ,True,False,False,PVCEDR,False,False,False,45.8495849,14.623945,1,Cajero automático disponible y funciona sin errores
+BA02450S,0900,Mercator center Dravlje  BA 1,Cesta Ljubljanske brigade 33,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.0882947,14.4771806,1,Cajero automático disponible y funciona sin errores
+BA02451S,0900,Mercator center Dravlje BA 2,Cesta Ljubljanske brigade 33,Ljubljana,1000      ,True,False,True,DECPVR,False,True,False,46.0882947,14.4771806,1,Cajero automático disponible y funciona sin errores
+BA02452S,0900,MERCATOR KIDRIČEVA 45,Kidričeva cesta 45,Velenje,3320      ,True,False,False,DECPVR,False,False,False,46.3643865,15.1103434,1,Cajero automático disponible y funciona sin errores
+BA02453N,0900,PETROL MARTJANCI,Martjanci 83b,Martjanci,9221      ,True,False,False,DECPVR,False,False,False,46.6875888,16.1962587,1,Cajero automático disponible y funciona sin errores
+BA02454N,0900,Mercator Domžale  BA1,Cesta talcev 4,Domžale,1230      ,True,False,False,DECPVR,False,False,False,46.1370541,14.6007774,1,Cajero automático disponible y funciona sin errores
+BA02455N,0900,Mercator Kisovec,Borovniško naselje 1,Kisovec,1412      ,True,False,False,DECPVR,False,False,False,46.1398836,14.9602193,1,Cajero automático disponible y funciona sin errores
+BA02456S,0900,FRIZERSTVO ROP,Attemsov trg 8,Gornji Grad,3342      ,True,False,False,DECPVR,False,False,False,46.2958813,14.8047292,1,Cajero automático disponible y funciona sin errores
+BA02459S,0900,PODVELKA,Podvelka 2,Podvelka,2363      ,True,False,False,DECPVR,False,False,False,46.5897055,15.32924,1,Cajero automático disponible y funciona sin errores
+BA02460N,0900,CVETLIČARNA CVETJE NM,Stari trg 16,Lukovica pri Domžalah,1225      ,True,False,False,DECPVR,False,False,False,46.1699026,14.6908057,1,Cajero automático disponible y funciona sin errores
+BA02463S,0900,SALLAUMINES TRBOVLJE,Ulica Sallaumines 2,Trbovlje,1420      ,True,False,False,DECPVR,False,False,False,46.1547016,15.0514482,1,Cajero automático disponible y funciona sin errores
+BA02467N,0250,Mercator,Teharska cesta 52,Celje,3000      ,True,False,False,PVCEDR,False,True,False,46.2306173,15.2780152,1,Cajero automático disponible y funciona sin errores
+BA02468N,0250,RC TEZNO,Zagrebška cesta 104a,Maribor,2000      ,True,False,False,DECPVR,False,True,False,46.5228563,15.6709888,1,Cajero automático disponible y funciona sin errores
+BA02477N,0590,SUPERNOVA QLANDIA,Cesta krških žrtev 141,Krško,8270      ,True,False,False,DECPVR,False,True,False,45.9403833,15.4772869,1,Cajero automático disponible y funciona sin errores
+BA02479N,0590,MERCATOR SUPERMARKET,Obala 142,Lucija,6320      ,True,False,False,DECPVR,False,True,False,45.50444,13.6030349,0,Cajero automático no disponible
+BA02485C,0250,PESNICA MERCATOR,Pesnica 43b,Pesnica,2211      ,True,False,False,DECPVR,False,False,False,46.603122,15.668421,1,Cajero automático disponible y funciona sin errores
+BA02487S,0850,ENOTA BANKE,Šmartinska cesta 58,Ljubljana,1000      ,True,False,False,DEC,False,False,False,46.0637729,14.5273927,1,Cajero automático disponible y funciona sin errores
+BA02494S,0250,BLED,Ljubljanska cesta 4,Bled,4260      ,True,False,False,DECPVR,False,True,False,46.3670821,14.1096822,1,Cajero automático disponible y funciona sin errores
+BA02497N,0820,DH ATM HRASTNIK,Ulica prvoborcev 1a,Hrastnik,1430      ,True,False,False,DECRPV,False,False,False,46.1479525,15.0852956,1,Cajero automático disponible y funciona sin errores
+BA02500N,0250,MARIBOR MERCATOR EVE LOVŠE NOTRANJI,Ulica Eve Lovše 1,Maribor,2000      ,True,False,True,PVCEDR,False,False,False,46.5397088,15.6404299,1,Cajero automático disponible y funciona sin errores
+BA02501N,0250,TUŠ CashCarry,Tržaška cesta 25,Maribor,2000      ,True,False,True,DECPVR,False,False,False,46.540405,15.640878,1,Cajero automático disponible y funciona sin errores
+BA02504N,0250,SPAR,Adamičeva cesta 4a,Grosuplje,1290      ,True,False,False,PVCEDR,False,False,False,45.9602562,14.6458043,1,Cajero automático disponible y funciona sin errores
+BA02506N,0590,POSLOVNA CONA ŠENČUR,Poslovna cona A 2,Šenčur,4208      ,True,False,False,DECPVR,False,True,False,46.2372273,14.4090915,1,Cajero automático disponible y funciona sin errores
+BA02511C,0250,BS PETROL - ZAHOD,Cesta 2. julija 19,Šentilj v Slov. goricah,2212      ,True,False,False,DECPVR,False,False,False,46.6851803,15.6496169,1,Cajero automático disponible y funciona sin errores
+BA02515N,0820,DH ATM OBČINA ŽALEC,Ulica Savinjske čete 5,Žalec,3310      ,True,False,False,DECRPV,False,False,False,46.250406,15.164188,1,Cajero automático disponible y funciona sin errores
+BA02516C,0900,Službeni vhod pasaža MM,Trg republike 2,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.0499611,14.500808,1,Cajero automático disponible y funciona sin errores
+BA02528N,0250,BS Petrol Postojna,Reška cesta 5,Postojna,6230      ,True,False,False,PVCEDR,False,False,False,45.7670111,14.1982515,1,Cajero automático disponible y funciona sin errores
+BA02529N,0250,PETROL RUDNIK LJ,Dolenjska cesta 242f,Ljubljana,1000      ,True,False,False,PVCEDR,False,False,False,46.0199515,14.5421148,1,Cajero automático disponible y funciona sin errores
+BA02530C,0250,PETROL DOBRNA,Pristova 21,Pristova,3204      ,True,False,False,DECPVR,False,False,False,46.3272201,15.2210247,1,Cajero automático disponible y funciona sin errores
+BA02531S,0250,,Cesta 4. maja 3a,Cerknica,1380      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02537N,0250,LOGO,Tržaška cesta 357,Brezovica pri Ljubljani,1351      ,True,False,False,PVCEDR,False,False,False,46.0260568,14.4283576,1,Cajero automático disponible y funciona sin errores
+BA02540N,0820,DH ATM DOLSKO,Dolsko 116,Dolsko,1262      ,True,False,False,DECRPV,False,False,False,46.095291,14.679413,1,Cajero automático disponible y funciona sin errores
+BA02542N,0250,SPAR,Ptujska cesta 31,Miklavž na Dravskem polju,2204      ,True,False,False,PVCEDR,False,False,False,46.5114344,15.692535,1,Cajero automático disponible y funciona sin errores
+BA02544N,0900,PUCONCI,Puconci 79,Puconci,9201      ,True,False,False,DECPVR,False,False,False,46.7046963,16.1544251,1,Cajero automático disponible y funciona sin errores
+BA02545C,0900,BS PETROL HORJUL,Vrhniška cesta 11,Horjul,1354      ,True,False,False,DECPVR,False,False,False,46.0213598,14.3013029,1,Cajero automático disponible y funciona sin errores
+BA02549N,0820,DH ATM KARDELJEVA,Kardeljeva cesta 57,Maribor,2000      ,True,False,False,DECRPV,False,False,False,46.542361,15.634268,1,Cajero automático disponible y funciona sin errores
+BA02550N,0820,DH ATM RAVNE,Trg svobode 20,Ravne na Koroškem,2390      ,True,True,False,DECRPV,False,True,False,46.544671,14.965944,1,Cajero automático disponible y funciona sin errores
+BA02551N,0820,DH ATM SEŽANA,Partizanska cesta 7,Sežana,6210      ,True,True,False,DECRPV,False,False,False,45.708902,13.873201,1,Cajero automático disponible y funciona sin errores
+BA02552N,0820,DH ATM ROGAŠKA SLATINA,Prvomajska ulica 29a,Rogaška Slatina,3250      ,True,False,False,DECRPV,False,False,False,46.243695,15.627228,1,Cajero automático disponible y funciona sin errores
+BA02557S,0830,TC MURSKA SOBOTA,Lendavska ulica 66B,Murska Sobota,9000      ,True,False,False,DECRPV,False,False,False,46.667801,16.179793,1,Cajero automático disponible y funciona sin errores
+BA02558N,0250,Spar Koper Ferrarska,Ferrarska ulica 3,Koper,6000      ,True,False,False,PVCEDR,False,False,False,45.5441396,13.7328959,1,Cajero automático disponible y funciona sin errores
+BA02559N,0820,DH ATM SLOV. KONJICE,Stari trg 12,Slovenske Konjice,3210      ,True,False,False,DECRPV,False,False,False,46.338377,15.422967,1,Cajero automático disponible y funciona sin errores
+BA02560N,0820,DH ATM ZAGORJE,Cesta Borisa Kidriča 5,Zagorje ob Savi,1410      ,True,True,False,DECRPV,False,False,False,46.134841,14.994139,1,Cajero automático disponible y funciona sin errores
+BA02564N,0250,SPAR Brod,Marinovševa cesta 2,Ljubljana,1000      ,True,False,False,PVCEDR,False,True,False,46.1157748,14.4605932,1,Cajero automático disponible y funciona sin errores
+BA02569N,0250,OTP LJUBLJANA TRNOVO,Ziherlova ulica 4,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0399423,14.5004253,1,Cajero automático disponible y funciona sin errores
+BA02571S,0900,PETROL DUL,Dolenji Podboršt 50,Dolenji Podboršt,8210      ,True,False,False,DECPVR,False,False,False,45.9200607,15.0734219,1,Cajero automático disponible y funciona sin errores
+BA02575N,0820,DH ATM KOPER,Piranska cesta 2,Koper,6000      ,True,False,False,DECRPV,False,True,False,45.544497,13.72595,1,Cajero automático disponible y funciona sin errores
+BA02578S,0250,TERME OLIMIA PODČETRTEK,Zdraviliška cesta 24,Podčetrtek,3254      ,True,False,False,DECPVR,False,False,False,46.157486,15.607385,1,Cajero automático disponible y funciona sin errores
+BA02581S,0250,OTP ČRNOMELJ,Zadružna cesta 16,Črnomelj,8340      ,True,False,False,DECPVR,False,True,False,45.57934,15.195904,1,Cajero automático disponible y funciona sin errores
+BA02582S,0250,OTP METLIKA,Naselje Borisa Kidriča 14,Metlika,8330      ,True,False,False,DECPVR,False,True,False,45.645771,15.317117,1,Cajero automático disponible y funciona sin errores
+BA02585C,0900,BLOKE,Nova vas 48A,Nova vas,1385      ,True,False,False,DECPVR,False,False,False,45.7730318,14.504426,1,Cajero automático disponible y funciona sin errores
+BA02586S,0900,Mercator Parmova,Parmova ulica 51,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0642513,14.5027253,1,Cajero automático disponible y funciona sin errores
+BA02587S,0900,TRIGLAV NEPREMIČNINE D.D.,Dunajska cesta 22,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0622146,14.5086146,1,Cajero automático disponible y funciona sin errores
+BA02588S,0900,PETROL DUNAJSKA 70,Dunajska cesta 70,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0689884,14.5110012,1,Cajero automático disponible y funciona sin errores
+BA02598S,0900,JAGER VRANSKO,Vransko 54b,Vransko,3305      ,True,False,False,DECPVR,False,False,False,46.244346,14.952901,1,Cajero automático disponible y funciona sin errores
+BA02600S,0900,MERCATOR ADAMIČEVA,Adamičeva ulica 16,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.2418323,15.2633445,1,Cajero automático disponible y funciona sin errores
+BA02604N,0900,MERCATOR Vitanje,Na gmajni 1,Vitanje,3205      ,True,False,False,DECPVR,False,False,False,46.381533,15.2952474,1,Cajero automático disponible y funciona sin errores
+BA02605S,0900,PETROL LOPATA,Lopata 81,Lopata,3000      ,True,False,False,DECPVR,False,False,False,46.2624465,15.2221245,1,Cajero automático disponible y funciona sin errores
+BA02606S,0900,TUŠ Celje,Ulica mesta Grevenbroich 1,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.2453369,15.2622173,1,Cajero automático disponible y funciona sin errores
+BA02607S,0900,MERCATOR,Obrtniška ulica 11,Šmarje pri Jelšah,3240      ,True,False,False,DECPVR,False,False,False,46.2311669,15.5286421,1,Cajero automático disponible y funciona sin errores
+BA02608N,0900,PETROL Šmarje pri Jelšah,Rogaška cesta 48,Šmarje pri Jelšah,3240      ,True,False,False,DECPVR,False,False,False,46.2316252,15.5278324,1,Cajero automático disponible y funciona sin errores
+BA02609N,0900,PETROL Podčetrtek,Zdraviliška cesta 27,Podčetrtek,3254      ,True,False,False,DECPVR,False,False,False,46.1516485,15.5993146,1,Cajero automático disponible y funciona sin errores
+BA02623S,0900,TUŠ MURSKA SOBOTA,Lendavska ulica 29D,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.6648834,16.1708486,1,Cajero automático disponible y funciona sin errores
+BA02624N,0900,BTC INTERSPAR,Nemčavci 1d,Nemčavci,9000      ,True,False,False,DECPVR,False,False,False,46.6697928,16.1781169,1,Cajero automático disponible y funciona sin errores
+BA02625S,0900,BTC Murska Sobota,Nemčavci 1d,Nemčavci,9000      ,True,False,False,DECPVR,False,False,False,46.6697928,16.1781169,1,Cajero automático disponible y funciona sin errores
+BA02627S,0900,ŠMARTNO OB PAKI,Šmartno ob Paki 84,Šmartno ob Paki,3327      ,True,False,False,DECPVR,False,False,False,46.3290147,15.0320453,1,Cajero automático disponible y funciona sin errores
+BA02629S,0900,DOM STAREJŠIH OBČANOV IZLAKE,Izlake 15A,Izlake,1411      ,True,False,False,DECPVR,False,False,False,46.1554851,14.9292675,1,Cajero automático disponible y funciona sin errores
+BA02631S,0900,PETROL ŽABJA VAS,Belokranjska cesta 3,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.7977339,15.1811743,1,Cajero automático disponible y funciona sin errores
+BA02637N,0900,PETROL BREŽICE RONDO,Tovarniška cesta 2,Brežice,8250      ,True,False,False,DECPVR,False,False,False,45.9185912,15.5934472,1,Cajero automático disponible y funciona sin errores
+BA02638N,0900,PETROL ČATEŽ OB SAVI,Rimska cesta 11,Čatež ob Savi,8251      ,True,False,False,DECPVR,False,False,False,45.8923423,15.5985016,1,Cajero automático disponible y funciona sin errores
+BA02639N,0900,zdravstvena postaja,Ljubljanska cesta 16,Kostanjevica na Krki,8311      ,True,False,False,DECPVR,False,True,False,45.8445904,15.4183395,1,Cajero automático disponible y funciona sin errores
+BA02640C,0900,MERCATOR,Cerklje ob Krki 2a,Cerklje ob Krki,8263      ,True,False,False,DECPVR,False,False,False,45.8844839,15.5235286,3,Impresión de recibo no disponible
+BA02646N,0820,DH ATM POSTOJNA,Titov trg 3,Postojna,6230      ,True,False,False,DECRPV,False,False,False,45.775471,14.213408,1,Cajero automático disponible y funciona sin errores
+BA02647C,0250,ŠPAR LAŠKO,Trg svobode 8,Laško,3270      ,True,False,False,DECPVR,False,False,False,46.154097,15.232693,1,Cajero automático disponible y funciona sin errores
+BA02653N,0820,DH ATM KAMNIK,Glavni trg 3,Kamnik,1240      ,True,True,False,DECRPV,False,False,False,46.226901,14.613534,1,Cajero automático disponible y funciona sin errores
+BA02654N,0820,DH ATM LITIJA,Ljubljanska cesta 3,Litija,1270      ,True,True,False,DECRPV,False,False,False,46.057374,14.825266,1,Cajero automático disponible y funciona sin errores
+BA02658S,0900,MERCATOR,Krmelj 39,Krmelj,8296      ,True,False,False,DECPVR,False,False,False,45.9845041,15.1863064,1,Cajero automático disponible y funciona sin errores
+BA02659S,0900,LETALIŠČE JOŽETA PUČNIKA LJUBLJANA,Zgornji Brnik 130A,Zgornji Brnik,4210      ,True,False,False,DECPVR,False,False,False,46.2308973,14.4542725,1,Cajero automático disponible y funciona sin errores
+BA02662N,0820,DH ATM KRŠKO,Cesta krških žrtev 14,Krško,8270      ,True,False,False,DECRPV,False,False,False,45.966445,15.485013,1,Cajero automático disponible y funciona sin errores
+BA02666N,0820,DH ATM RADLJE,Mariborska cesta 6,Radlje ob Dravi,2360      ,True,False,False,DECRPV,False,False,False,46.614378,15.22324,3,Impresión de recibo no disponible
+BA02669S,0830,TC MERCATOR,Ulica Eve Lovše 1,Maribor,2000      ,True,False,False,DECRPV,False,True,False,46.539587,15.640229,1,Cajero automático disponible y funciona sin errores
+BA02670N,0820,DH ATM ŠIŠKA,Pavšičeva ulica 4,Ljubljana,1000      ,True,False,False,DECRPV,False,True,False,46.072357,14.486655,1,Cajero automático disponible y funciona sin errores
+BA02672N,0820,DH ATM ŠMARJE,Rogaška cesta 25,Šmarje pri Jelšah,3240      ,True,False,False,DECRPV,False,False,False,46.229985,15.52163,1,Cajero automático disponible y funciona sin errores
+BA02682N,0820,DH ATM FUŽINE,Nove Fužine 8,Ljubljana,1000      ,True,False,False,DECRPV,False,False,False,46.054236,14.552838,1,Cajero automático disponible y funciona sin errores
+BA02685S,0900,ENOTA BANKE,Cesta ob Sori 6,Medvode,1215      ,True,False,False,DECPVR,False,True,False,46.1386596,14.4118463,1,Cajero automático disponible y funciona sin errores
+BA02686C,0250,DORNAVA,Dornava 136,Dornava,2252      ,True,False,False,DECPVR,False,False,False,46.434454,15.951871,1,Cajero automático disponible y funciona sin errores
+BA02687N,0820,DH ATM PODGORJE,Podgorje 34,Podgorje,2381      ,True,False,False,DECRPV,False,False,False,46.471753,15.088185,1,Cajero automático disponible y funciona sin errores
+BA02693N,0820,DH ATM SEVNICA,Glavni trg 24,Sevnica,8290      ,True,False,False,DECRPV,False,False,False,46.006391,15.314625,1,Cajero automático disponible y funciona sin errores
+BA02694S,0900,BS PETROL PLESE,Panonska ulica 5,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,46.656645,16.178564,1,Cajero automático disponible y funciona sin errores
+BA02697C,0250,TALUM,Tovarniška cesta 10,Kidričevo,2325      ,True,False,False,DECPVR,False,False,False,46.395763,15.797763,1,Cajero automático disponible y funciona sin errores
+BA02699N,0250,SPAR TRZIN,Mengeška cesta 1,Trzin,1236      ,True,False,False,PVCEDR,False,False,False,46.133476,14.56432,1,Cajero automático disponible y funciona sin errores
+BA02700N,0250,SPAR MEDVODE,Cesta komandanta Staneta 4,Medvode,1215      ,True,False,False,PVCEDR,False,False,False,46.138009,14.413624,1,Cajero automático disponible y funciona sin errores
+BA02702N,0820,DH ATM TOPOLŠICA,Topolšica 77,Topolšica,3326      ,True,False,False,DECRPV,False,False,False,46.402813,15.016276,1,Cajero automático disponible y funciona sin errores
+BA02705N,0820,DH ATM ZG. JEZERSKO,Zgornje Jezersko 65A,Zgornje Jezersko,4206      ,True,False,False,DECRPV,False,False,False,46.394591,14.50101,1,Cajero automático disponible y funciona sin errores
+BA02711S,0830,TC CITY CENTER CELJE 2,Mariborska cesta 100,Celje,3000      ,True,False,True,DECRPV,False,False,False,46.241822,15.277369,1,Cajero automático disponible y funciona sin errores
+BA02712C,0900,PETROL OC MB VZHOD,Na polju 20,Dogoše,2000      ,True,False,False,DECPVR,False,False,False,46.5325369,15.6991474,1,Cajero automático disponible y funciona sin errores
+BA02713S,0900,MERCATOR,Glavni trg 23,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.803159,15.169974,1,Cajero automático disponible y funciona sin errores
+BA02714C,0250,SPAR ŠEMPETER PRI GORICI,Vrtojbenska cesta 79,Šempeter pri Gorici,5290      ,True,False,False,DECPVR,False,False,False,45.921545,13.640135,1,Cajero automático disponible y funciona sin errores
+BA02715N,0900,POSLOVALNICA TRBOVLJE,Trg revolucije 25c,Trbovlje,1420      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02716N,0820,DH ATM ŽALEC,Šlandrov trg 28,Žalec,3310      ,True,False,False,DECRPV,False,True,False,46.251578,15.166707,0,Cajero automático no disponible
+BA02718S,0900,METRO,Prešernova ulica 19,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.2287744,15.2648202,1,Cajero automático disponible y funciona sin errores
+BA02719C,0900,BS PETROL BARJANSKA,Barjanska cesta 90,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0339511,14.5002364,1,Cajero automático disponible y funciona sin errores
+BA02721N,0820,DH ATM IZOLA,Cankarjev drevored 2A,Izola,6310      ,True,False,False,DECRPV,False,False,False,45.536639,13.660913,1,Cajero automático disponible y funciona sin errores
+BA02723C,0900,JAGER LJUTOMER,Ormoška cesta 44a,Ljutomer,9240      ,True,False,False,DECPVR,False,False,False,46.5148873,16.2036625,1,Cajero automático disponible y funciona sin errores
+BA02724S,0900,PS EMONA,Šmartinska cesta 130,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.0681068,14.5386558,1,Cajero automático disponible y funciona sin errores
+BA02726N,0900,MERCATOR SAVSKO NASELJE,Knobleharjeva ulica 27,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.064982,14.5226277,1,Cajero automático disponible y funciona sin errores
+BA02727S,0900,URI SOČA,Štajerska cesta 1,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.068445,14.5251746,1,Cajero automático disponible y funciona sin errores
+BA02728S,0900,SUPERMESTO,Ormoška cesta 30,Ptuj,2250      ,True,False,False,DECPVR,False,False,False,46.4162868,15.8842063,1,Cajero automático disponible y funciona sin errores
+BA02731S,0900,SODRAŽICA,Trg 25. maja 9,Sodražica,1317      ,True,False,False,DECPVR,False,False,True,45.7623098,14.6369769,1,Cajero automático disponible y funciona sin errores
+BA02732N,0900,LOŠKI POTOK,Hrib-Loški Potok 16,Hrib-Loški Potok,1318      ,True,False,False,DECPVR,False,False,False,45.7011288,14.5911752,1,Cajero automático disponible y funciona sin errores
+BA02733N,0900,NAKUPOVALNI CENTER BA1,Kidričeva cesta 2B,Velenje,3320      ,True,False,True,DECPVR,False,True,False,46.3598065,15.1196386,1,Cajero automático disponible y funciona sin errores
+BA02734S,0900,NAKUPOVALNI CENTER BA2   ,Kidričeva cesta 2b,Velenje,3320      ,True,False,True,DECPVR,False,False,False,46.3598065,15.1196386,1,Cajero automático disponible y funciona sin errores
+BA02735S,0900,KS GORICA,Goriška cesta 45,Velenje,3320      ,True,False,False,DECPVR,False,False,False,46.3570131,15.1315354,1,Cajero automático disponible y funciona sin errores
+BA02737N,0900,PETROL,Topliška cesta 9,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.7986872,15.1508952,1,Cajero automático disponible y funciona sin errores
+BA02739N,0250,SADJARSKA 15/2,Sadjarska pot 15,Šentilj v Slov. goricah,2212      ,True,False,True,PVCEDR,False,False,False,46.677636,15.64716,1,Cajero automático disponible y funciona sin errores
+BA02740C,0900,SPAR ZALOG,Agrokombinatska cesta 2,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0608379,14.614065,1,Cajero automático disponible y funciona sin errores
+BA02741N,0820,DH ATM DOMŽALE,Ljubljanska cesta 82,Domžale,1230      ,True,False,False,DECRPV,False,False,False,46.140179,14.593766,1,Cajero automático disponible y funciona sin errores
+BA02745N,0820,DH ATM TABOR,Tabor 21,Tabor,3304      ,True,False,False,DECRPV,False,False,False,46.234489,15.014497,1,Cajero automático disponible y funciona sin errores
+BA02746N,0820,DH ATM BILJE,Bilje 105,Bilje,5292      ,True,False,False,DECRPV,False,False,False,45.893815,13.637676,1,Cajero automático disponible y funciona sin errores
+BA02747S,0900,DOKTOR 24,Savska cesta ,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0643941,14.5252298,1,Cajero automático disponible y funciona sin errores
+BA02748N,0820,DH ATM VIČ,Čampova ulica 2,Ljubljana,1000      ,True,False,False,DECRPV,False,False,False,46.043161,14.482411,1,Cajero automático disponible y funciona sin errores
+BA02749N,0820,DH ATM ŠMARJEŠKE TOPLICE,Šmarjeta 66,Šmarjeta,5292      ,True,False,False,DECRPV,False,False,False,45.888255,15.24703,1,Cajero automático disponible y funciona sin errores
+BA02752C,0900,BS PETROL IZOLA,Industrijska cesta 9A,Izola,6310      ,True,False,False,DECPVR,False,False,False,45.5338436,13.6715198,1,Cajero automático disponible y funciona sin errores
+BA02753C,0900,PETROL,Kopališka cesta 11,Domžale,1000      ,True,False,False,DECPVR,False,False,False,46.1350145,14.6025505,1,Cajero automático disponible y funciona sin errores
+BA02754N,0250,CITY CENTER - TRAFIKA,Mariborska cesta 100,Celje,3000      ,True,False,True,DECPVR,False,True,False,46.240972,15.277407,1,Cajero automático disponible y funciona sin errores
+BA02756N,0250,MERCATOR,Opekarniška cesta 9,Celje,3000      ,True,False,False,PVCEDR,False,False,False,46.246448,15.271741,1,Cajero automático disponible y funciona sin errores
+BA02757N,0250,TUŠ,Ulica heroja Staneta 8,Žalec,3310      ,True,False,False,PVCEDR,False,False,False,46.256051,15.161036,1,Cajero automático disponible y funciona sin errores
+BA02758N,0250,SPAR KOLIČEVO,Virska cesta 21,Dob,1330      ,True,False,False,PVCEDR,False,False,False,46.150786,14.613973,1,Cajero automático disponible y funciona sin errores
+BA02759S,0250,MERCATOR RIMSKA PEČ,Rimska ploščad 25,Ptuj,2250      ,True,False,False,DECPVR,False,False,False,46.426823,15.873514,1,Cajero automático disponible y funciona sin errores
+BA02760N,0250,SHELL TEPANJE,Tepanje 4B,Tepanje,3210      ,True,False,False,PVCEDR,False,False,False,46.340641,15.469581,1,Cajero automático disponible y funciona sin errores
+BA02761N,0250,SPAR,Rimska cesta 25,Šempeter v Savinj. dolini,3311      ,True,False,False,PVCEDR,False,False,False,46.257683,15.115664,1,Cajero automático disponible y funciona sin errores
+BA02763S,0830,"ENOTA BANKE BTC, HALA A",Ameriška ulica 13,Ljubljana,1000      ,True,False,True,DECRPV,False,False,False,46.067175,14.542497,1,Cajero automático disponible y funciona sin errores
+BA02764S,0830,ENOTA BANKE BTC,Ameriška ulica 13,Ljubljana,1000      ,True,False,True,DECRPV,False,True,False,46.067175,14.542497,1,Cajero automático disponible y funciona sin errores
+BA02765N,0250,POŠTA BOHINJSKA BISTRICA,Trg svobode 2c,Bohinjska Bistrica,4264      ,True,False,False,PVCEDR,False,False,False,46.272336,13.952835,1,Cajero automático disponible y funciona sin errores
+BA02767N,0250,POŠTA POLZELA,Malteška cesta 38,Polzela,3313      ,True,False,False,DECPVR,False,True,False,46.28044,15.076072,0,Cajero automático no disponible
+BA02770C,0900,MERCATOR,Slovenska cesta 55,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0564408,14.5050599,1,Cajero automático disponible y funciona sin errores
+BA02772C,0250,POŠTA LJ - SLOVENSKA,Slovenska cesta 32,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.05222,14.503731,1,Cajero automático disponible y funciona sin errores
+BA02773S,0830,SPAR VIDEM KRŠKO,Cesta 4. julija 63,Krško,8270      ,True,False,False,DECRPV,False,False,False,45.965701,15.495774,1,Cajero automático disponible y funciona sin errores
+BA02776N,0250,QLANDIA MARIBOR   ,Cesta proletarskih brigad 100,Maribor,2000      ,True,False,True,DECPVR,False,False,False,46.54661,15.619139,1,Cajero automático disponible y funciona sin errores
+BA02777S,0250,QLANDIA PTUJ,Ormoška cesta 15,Ptuj,2250      ,True,False,False,DECPVR,False,False,False,46.418408,15.878634,1,Cajero automático disponible y funciona sin errores
+BA02778N,0820,DH ATM SLOVENSKA BISTRICA,Ljubljanska cesta 1,Slovenska Bistrica,2310      ,True,False,False,DECRPV,False,False,False,46.391748,15.573086,1,Cajero automático disponible y funciona sin errores
+BA02779N,0820,DH ATM VUHRED,Vuhred 1,Vuhred,2365      ,True,False,False,DECRPV,False,False,False,46.595492,15.231961,1,Cajero automático disponible y funciona sin errores
+BA02780N,0250,CELJE MERCATOR NOVA VAS,Ulica bratov Vošnjakov 1,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.245991,15.263452,1,Cajero automático disponible y funciona sin errores
+BA02782N,0250,OTP ŠMARJE PRI JELŠAH,Aškerčev trg 13,Šmarje pri Jelšah,3240      ,True,False,False,DECPVR,False,True,False,46.2289191,15.519771,1,Cajero automático disponible y funciona sin errores
+BA02783N,0250,OTP LAŠKO APG,Valvasorjev trg 5,Laško,3270      ,True,False,False,DECPVR,False,True,False,46.154744,15.235062,1,Cajero automático disponible y funciona sin errores
+BA02786N,0900,LETALIŠČE JOŽETA PUČNIKA - prihodi nov terminal,Zgornji Brnik 130a,Zgornji Brnik,4000      ,True,False,False,DECPVR,False,False,False,46.230955,14.454694,1,Cajero automático disponible y funciona sin errores
+BA02789N,0820,DH ATM JAGER PREBOLD,Latkova vas 214B,Latkova vas,3312      ,True,False,False,DECRPV,False,False,False,46.252497,15.094828,1,Cajero automático disponible y funciona sin errores
+BA02791N,0900,GORENJI LOGATEC,Tržaška cesta 148,Logatec,1370      ,True,False,False,DECPVR,False,False,False,45.909819,14.202888,1,Cajero automático disponible y funciona sin errores
+BA02793N,0250,CELJE CMH,Krekov trg 6,Celje,3000      ,True,False,False,DECPVR,False,True,False,46.228695,15.266947,1,Cajero automático disponible y funciona sin errores
+BA02794C,0900,SPAR ROVTE,Rovte 159A,Rovte,1373      ,True,False,False,DECPVR,False,False,False,45.9858175,14.1740421,1,Cajero automático disponible y funciona sin errores
+BA02797N,0900,ENOTA BANKE,Ploščad Osvobodilne fronte 3,Ivančna Gorica,1295      ,True,False,False,DECPVR,False,True,False,45.938329,14.805757,1,Cajero automático disponible y funciona sin errores
+BA02798S,0830,ENOTA BANKE - QLANDIA KRŠKO,Cesta krških žrtev 141,Krško,8270      ,True,False,True,DECRPV,False,True,False,45.938672,15.486344,1,Cajero automático disponible y funciona sin errores
+BA02799N,0250,MERCATOR ROGATEC,Celjska cesta 31a,Rogatec,3252      ,True,False,False,PVCEDR,False,False,False,46.225166,15.698111,1,Cajero automático disponible y funciona sin errores
+BA02800N,0250,CELJSKE MESNINE,Cesta v Trnovlje 17,Celje,3000      ,True,False,False,PVCEDR,False,False,False,46.245037,15.28048,3,Impresión de recibo no disponible
+BA02803C,0250,QLANDIA KRANJ,Cesta 1. maja 77,Kranj,4000      ,True,False,True,DECPVR,False,False,False,46.232035,14.367421,1,Cajero automático disponible y funciona sin errores
+BA02804N,0250,VRŠIŠKA 23/1,Vršiška cesta 23a,Kranjska Gora,4280      ,True,False,False,DECPVR,False,False,False,46.482499,13.787481,1,Cajero automático disponible y funciona sin errores
+BA02806N,0900,BS PETROL,Ptujska cesta 188,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5282879,15.6722841,1,Cajero automático disponible y funciona sin errores
+BA02807N,0900,BS PETROL MARIBOR ČUFARJEVA,Čufarjeva cesta 22,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5542797,15.6692418,1,Cajero automático disponible y funciona sin errores
+BA02809S,0900,BAUHAUS MARIBOR,Tržaška cesta 69,Maribor,2000      ,True,False,True,DECPVR,False,False,False,46.5199311,15.6519137,1,Cajero automático disponible y funciona sin errores
+BA02811N,0900,TUŠ,Ulica 21. oktobra 12,Črnomelj,8340      ,True,False,False,DECPVR,False,False,False,45.5789884,15.1874066,1,Cajero automático disponible y funciona sin errores
+BA02812S,0900,TC BEGRAD ČRNOMELJ,Zadružna cesta 14A,Črnomelj,8340      ,True,False,False,DECPVR,False,False,False,45.5786822,15.196658,1,Cajero automático disponible y funciona sin errores
+BA02814N,0900,PETROL BRŠLJIN,Ljubljanska cesta 28A,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.8163362,15.1546623,1,Cajero automático disponible y funciona sin errores
+BA02815S,0900,BTC,Ljubljanska cesta 27,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.8165031,15.1539713,1,Cajero automático disponible y funciona sin errores
+BA02816N,0900,MERCATOR BRŠLJIN,Ljubljanska cesta 47,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.8214236,15.1553801,3,Impresión de recibo no disponible
+BA02819S,0900,TUŠ,Mestni trg 1,Domžale,1230      ,True,False,False,DECPVR,False,False,False,46.1394091,14.5949489,1,Cajero automático disponible y funciona sin errores
+BA02825S,0830,POSL. SLOV. GRADEC NOTRANJI,Trg svobode 1,Slovenj Gradec,2380      ,True,False,True,DECRPV,False,True,False,46.509085,15.079328,1,Cajero automático disponible y funciona sin errores
+BA02826S,0830,POSL. SLOV. GRADEC ZUNANJI,Trg svobode 1,Slovenj Gradec,2380      ,True,False,False,DECRPV,False,True,False,46.509085,15.079328,1,Cajero automático disponible y funciona sin errores
+BA02828N,0820,DH ATM NM BRŠLJIN,Ljubljanska cesta 27,Novo mesto,8000      ,True,False,False,DECRPV,False,True,False,45.816712,15.153928,1,Cajero automático disponible y funciona sin errores
+BA02829S,0900,MERCATOR CENTER POBREŽJE,Puhova ulica 1,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.5482707,15.6767434,1,Cajero automático disponible y funciona sin errores
+BA02834S,0900,MHL Čopova,Čopova ulica 3,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.051752,14.505122,1,Cajero automático disponible y funciona sin errores
+BA02835S,0900,MHL KNAFLJEV PREHOD,Čopova ulica 3,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.051599,14.505057,1,Cajero automático disponible y funciona sin errores
+BA02839S,0250,JAGER CENTER CELJE,Ipavčeva ulica 25,Celje,3000      ,True,False,False,DECPVR,False,False,False,46.21155,15.23791,3,Impresión de recibo no disponible
+BA02842S,0900,PARK TIVOLI,Celovška cesta 25,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0575738,14.4978306,0,Cajero automático no disponible
+BA02843N,0900,RAKITNA,Rakitna 66,Rakitna,1352      ,True,False,False,DECPVR,False,True,False,45.8908977,14.4400286,1,Cajero automático disponible y funciona sin errores
+BA02844S,0830,POSLOVALNICA TC MERCATOR,Kolodvorska cesta 6,Kočevje,1330      ,True,False,False,DECRPV,False,True,False,45.64346,14.857112,1,Cajero automático disponible y funciona sin errores
+BA02847S,0830,bolnišnica Golnik,Golnik 36,Golnik,4204      ,True,False,False,DECRPV,False,True,False,46.329067,14.332669,1,Cajero automático disponible y funciona sin errores
+BA02849S,0900,MERCATOR DRSKA,Drska 42,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.8001801,15.1579747,1,Cajero automático disponible y funciona sin errores
+BA02851S,0900,BIVŠA POSLOVALNICA NLB,Videm 35A,Videm,1312      ,True,False,False,DECPVR,False,False,False,45.8483136,14.6951333,1,Cajero automático disponible y funciona sin errores
+BA02853N,0900,PETROL BOROVNICA,Ljubljanska cesta 10,Borovnica,1353      ,True,False,False,DECPVR,False,False,False,45.9217158,14.3603531,1,Cajero automático disponible y funciona sin errores
+BA02854N,0900,PETROL PODPEČ,Jezero 103,Jezero,1352      ,True,False,False,DECPVR,False,False,False,45.9734187,14.4223173,1,Cajero automático disponible y funciona sin errores
+BA02858N,0900,OMV,Hardek 44c,Hardek,2270      ,True,False,False,DECPVR,False,False,False,46.4094986,16.1603255,1,Cajero automático disponible y funciona sin errores
+BA02859S,0900,MERCATOR,Ljutomerska cesta 32b,Ormož,8257      ,True,False,False,DECPVR,False,True,False,46.4073456,16.1593207,1,Cajero automático disponible y funciona sin errores
+BA02862S,0900,PETROL ILIRSKA BISTRICA,Vilharjeva cesta 31a,Ilirska Bistrica,6250      ,True,False,False,DECPVR,False,False,False,45.5754634,14.2319408,1,Cajero automático disponible y funciona sin errores
+BA02863N,0900,ENOTA BANKE,Stjenkova ulica 1,Sežana,6210      ,True,False,False,DECPVR,False,True,False,45.7059287,13.8673785,1,Cajero automático disponible y funciona sin errores
+BA02864N,0900,PETROL POVIR JUG,Povir 95,Povir,6210      ,True,False,False,DECPVR,False,False,False,45.7034045,13.9402394,1,Cajero automático disponible y funciona sin errores
+BA02866N,0900,SAM PC,Preserska cesta 1,Zgornje Jarše,1235      ,True,False,False,DECPVR,False,False,False,46.1625056,14.5974865,1,Cajero automático disponible y funciona sin errores
+BA02867S,0900,OBČINA MORAVČE,Vegova ulica 9,Moravče,1251      ,True,False,False,DECPVR,False,True,False,46.13697,14.74666,1,Cajero automático disponible y funciona sin errores
+BA02868N,0900,PETROL,Ključarovci pri Ljutomeru 83,Ključarovci pri Ljutomeru,9242      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02870N,0900,ENOTA BANKE,Center 23,Črna na Koroškem,2393      ,True,False,False,DECPVR,False,True,False,46.4703533,14.8496147,1,Cajero automático disponible y funciona sin errores
+BA02871S,0900,MPI,Žerjav 79,Žerjav,2393      ,True,False,False,DECPVR,False,False,False,46.4819685,14.8682547,1,Cajero automático disponible y funciona sin errores
+BA02873S,0900,PETROL,Ulica bratov Gerjovičev 24,Dobova,8257      ,True,False,False,DECPVR,False,True,False,45.8951612,15.6624303,1,Cajero automático disponible y funciona sin errores
+BA02876N,0250,TUŠ PREBOLD,Hmeljarska cesta 12,Prebold,3312      ,True,False,False,DECPVR,False,True,False,46.23896,15.09293,1,Cajero automático disponible y funciona sin errores
+BA02877S,0830,INTERMARKET BREŽICE,Tovarniška cesta 10,Brežice,8250      ,True,False,False,DECRPV,False,True,False,45.91761,15.59585,1,Cajero automático disponible y funciona sin errores
+BA02878N,0900,ADMIRAL,Bazoviška cesta 23,Kozina,6240      ,True,False,False,DECPVR,False,False,False,45.6080452,13.9321166,1,Cajero automático disponible y funciona sin errores
+BA02879N,0900,KONGO,Ljubljanska cesta 65,Grosuplje,1290      ,True,False,True,DECPVR,False,False,False,45.9678589,14.6568982,1,Cajero automático disponible y funciona sin errores
+BA02881N,0900,PETOVIA,Vinarski trg 5,Ptuj,2250      ,True,False,True,DECPVR,False,False,False,46.4197113,15.8749793,1,Cajero automático disponible y funciona sin errores
+BA02882N,0900,KARNEVAL,Spodnje Škofije 259,Spodnje Škofije,6281      ,True,False,True,DECPVR,False,False,False,45.579335,13.7972542,1,Cajero automático disponible y funciona sin errores
+BA02883N,0820,DH ATM MERCATOR PREBOLD,Graščinska cesta 3,Prebold,3312      ,True,False,False,DECRPV,False,False,False,46.23591,15.09066,1,Cajero automático disponible y funciona sin errores
+BA02886S,0850,PE KAVARNA EVROPA,Gosposvetska cesta 2,Ljubljana,1000      ,True,False,False,DEC,False,False,False,46.05493,14.50419,1,Cajero automático disponible y funciona sin errores
+BA02887N,0820,DH ATM DALMATINOVA,Dalmatinova ulica 4,Ljubljana,1000      ,True,False,False,DECRPV,False,True,False,46.053889,14.506198,0,Cajero automático no disponible
+BA02888N,0250,TIC PORTOROŽ,Obala 16,Portorož,6320      ,True,False,False,PVCEDR,False,False,False,45.51046,13.59667,1,Cajero automático disponible y funciona sin errores
+BA02889N,0820,DH ATM KRANJSKA GORA,Naselje Slavka Černeta 33,Kranjska Gora,4280      ,True,False,False,DECRPV,False,False,False,46.487757,13.790301,1,Cajero automático disponible y funciona sin errores
+BA02890N,0900,JAGER CENTER,Cesta pod Rifnikom 24,Šentjur,3230      ,True,False,False,DECPVR,False,False,False,46.20774,15.3972871,1,Cajero automático disponible y funciona sin errores
+BA02891N,0820,DH ATM DVOR,Dvor 7,Dvor,8361      ,True,False,False,DECRPV,False,False,False,45.808245,14.967806,1,Cajero automático disponible y funciona sin errores
+BA02892N,0900,INCLUB,Bevkov trg 6,Nova Gorica,5000      ,True,False,True,DECPVR,False,False,False,45.95763,13.64675,1,Cajero automático disponible y funciona sin errores
+BA02893N,0900,PRINOVEC,Šmarješke Toplice 115,Šmarješke Toplice,8220      ,True,False,False,DECPVR,False,False,False,45.868631,15.246104,1,Cajero automático disponible y funciona sin errores
+BA02894N,0820,DH ATM GROSUPLJE,Adamičeva cesta 10,Grosuplje,1290      ,True,False,False,DECRPV,False,False,False,45.95671,14.65928,1,Cajero automático disponible y funciona sin errores
+BA02900N,0900,TUŠ,Seidlova cesta 25,Novo mesto,8000      ,True,False,False,DECPVR,False,True,False,45.81232,15.1712,1,Cajero automático disponible y funciona sin errores
+BA02902S,0900,KRKA,Šmarješka cesta 6,Novo mesto,8000      ,True,False,False,DECPVR,False,False,False,45.81557,15.17899,1,Cajero automático disponible y funciona sin errores
+BA02903N,0900,PETROL,Grajska cesta 6,Otočec,8222      ,True,False,False,DECPVR,False,False,False,45.841165,15.218224,1,Cajero automático disponible y funciona sin errores
+BA02904N,0820,DH ATM PAMEČE,Pameče 134,Pameče,2380      ,True,False,False,DECRPV,False,False,False,46.528655,15.083046,1,Cajero automático disponible y funciona sin errores
+BA02908S,0800,POSLOVNA ENOTA KRANJ,Koroška cesta 5,Kranj,4000      ,True,False,False,DEC,False,True,False,46.24197,14.35491,1,Cajero automático disponible y funciona sin errores
+BA02909S,0800,PE LJUBLJANA ŠIŠKA,Verovškova ulica 55A,Ljubljana,1000      ,True,False,False,DEC,False,True,False,46.07531,14.49959,1,Cajero automático disponible y funciona sin errores
+BA02910S,0800,PE SLOVENJ GRADEC,Glavni trg 22,Slovenj Gradec,2380      ,True,False,False,DEC,False,True,False,46.5095,15.07896,1,Cajero automático disponible y funciona sin errores
+BA02911S,0800,POSL. ENOTA DOMŽALE,Ljubljanska cesta 64,Domžale,1230      ,True,False,False,DEC,False,True,False,46.13805,14.59306,1,Cajero automático disponible y funciona sin errores
+BA02912S,0800,PE LJUBLJANA TRNOVO,Riharjeva ulica 38,Ljubljana,1000      ,True,False,False,DEC,False,True,False,46.03902,14.49935,1,Cajero automático disponible y funciona sin errores
+BA02913S,0800,poslovna enota celje,Krekov trg 5,Celje,3000      ,True,False,False,DEC,False,True,False,46.22853,15.26696,1,Cajero automático disponible y funciona sin errores
+BA02914S,0800,PE MARIBOR,Prešernova ulica 2,Maribor,2000      ,True,False,False,DEC,False,True,False,46.56074,15.65191,1,Cajero automático disponible y funciona sin errores
+BA02915S,0800,PE LJUBLJANA BEŽIGRAD,Dunajska cesta 161,Ljubljana,1000      ,True,False,False,DEC,False,True,False,46.08215,14.51247,1,Cajero automático disponible y funciona sin errores
+BA02916N,0250,TRGOVINA JAGER,K železnici 1,Bistrica ob Dravi,2345      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02917N,0900,PETROL MENGEŠ,Kamniška cesta 10,Mengeš,1234      ,True,False,False,DECPVR,False,False,False,46.16927,14.57374,1,Cajero automático disponible y funciona sin errores
+BA02918S,0900,ALEJA 2.NADSTROPJE,Rakuševa ulica 1,Ljubljana,1000      ,True,False,True,DECPVR,False,True,False,46.07819,14.48488,1,Cajero automático disponible y funciona sin errores
+BA02919S,0900,ALEJA 1.NADSTROPJE,Rakuševa ulica 1,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,46.07819,14.48488,1,Cajero automático disponible y funciona sin errores
+BA02921S,0250,OTP LJUBLJANA ALEJA  ,Rakuševa ulica 1,Ljubljana,1000      ,True,False,True,DECPVR,False,True,False,46.07785,14.48506,1,Cajero automático disponible y funciona sin errores
+BA02922S,0900,PETROL OBREŽJE     ,Jesenice 32A,Jesenice,8261      ,True,False,False,DECPVR,False,False,False,45.854474,15.686165,0,Cajero automático no disponible
+BA02923S,0900,MERCATOR,Tržaška cesta 123,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.03962,14.47243,1,Cajero automático disponible y funciona sin errores
+BA02924S,0900,MERCATOR,Tržaška cesta 37b,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.04416,14.48589,1,Cajero automático disponible y funciona sin errores
+BA02925S,0900,PETROL,Tržaška cesta 130,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.03845,14.46935,1,Cajero automático disponible y funciona sin errores
+BA02926S,0900,MERCATOR C. DOLOMITSKEGA ODREDA,Cesta Dolomitskega odreda 2,Log pri Brezovici,1358      ,True,False,False,DECPVR,False,False,False,46.00891,14.37116,1,Cajero automático disponible y funciona sin errores
+BA02928N,0900,PEKARNA PEČJAK,Tržaška cesta 202,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.034481,14.45454,1,Cajero automático disponible y funciona sin errores
+BA02929N,0900,BS PETROL,Tržaška cesta 131a,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0387171,14.4709145,1,Cajero automático disponible y funciona sin errores
+BA02931S,0900,STARI TRG,Cesta Notranjskega odreda 24,Stari trg pri Ložu,1386      ,True,False,False,DECPVR,False,True,False,45.71389,14.47079,1,Cajero automático disponible y funciona sin errores
+BA02932N,0900,PETROL,Celovška cesta 226,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.08179,14.4798,1,Cajero automático disponible y funciona sin errores
+BA02935S,0900,SPAR,Pečnikova ulica 9,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.08547,14.47084,1,Cajero automático disponible y funciona sin errores
+BA02936N,0900,BLED,Ljubljanska cesta 9,Bled,4260      ,True,False,False,DECPVR,False,True,False,46.36836,14.11337,1,Cajero automático disponible y funciona sin errores
+BA02937N,0900,PETROL,Seliška cesta 4B,Bled,4260      ,True,False,False,DECPVR,False,False,False,46.37025,14.1169,1,Cajero automático disponible y funciona sin errores
+BA02938N,0900,SUPERNOVA,Spodnji Plavž 5,Jesenice,4270      ,True,False,False,DECPVR,False,False,False,46.44277,14.03445,1,Cajero automático disponible y funciona sin errores
+BA02939N,0900,MERCATOR,Triglavska cesta 28,Mojstrana,4281      ,True,False,False,DECPVR,False,False,False,46.46059,13.93847,1,Cajero automático disponible y funciona sin errores
+BA02941N,0900,MERCATOR,Borovška cesta 92,Kranjska Gora,4280      ,True,False,False,DECPVR,False,False,False,46.48496,13.78214,1,Cajero automático disponible y funciona sin errores
+BA02945S,0900,MERCATOR,Obala 53,Portorož,6320      ,True,False,False,DECPVR,False,False,False,45.51343,13.5951,1,Cajero automático disponible y funciona sin errores
+BA02946N,0900,TUŠ,Liminjanska cesta 107,Lucija,6320      ,True,False,False,DECPVR,False,False,False,45.50757,13.60614,1,Cajero automático disponible y funciona sin errores
+BA02947N,0900,RADENCI,Panonska cesta 7,Radenci,9252      ,True,False,False,DECPVR,False,True,False,46.64274,16.03932,1,Cajero automático disponible y funciona sin errores
+BA02948S,0900,JAGER RADENCI,Boračevska cesta 3,Radenci,9252      ,True,False,False,DECPVR,False,False,False,46.64183,16.04072,1,Cajero automático disponible y funciona sin errores
+BA02949S,0900,MERCATOR,Radgonska cesta 9f,Radenci,9252      ,True,False,False,DECPVR,False,False,False,46.6412,16.04264,1,Cajero automático disponible y funciona sin errores
+BA02950S,0900,KZ METLIKA SEMIČ,Metliška cesta 12,Semič,8333      ,True,False,False,DECPVR,False,True,False,45.65094,15.18416,1,Cajero automático disponible y funciona sin errores
+BA02951N,0900,MERCATOR MISLINJA,Šentlenart 35,Mislinja,2382      ,True,False,False,DECPVR,False,True,False,46.44268,15.1942,1,Cajero automático disponible y funciona sin errores
+BA02952S,0900,HOTEL PLANJA,Rogla 1,Rogla,3214      ,True,False,False,DECPVR,False,False,False,46.45268,15.3339,1,Cajero automático disponible y funciona sin errores
+BA02953S,0900,SENOVO,Titova cesta 86,Senovo,8281      ,True,False,False,DECPVR,False,True,False,46.01929,15.47657,1,Cajero automático disponible y funciona sin errores
+BA02954N,0900,PETROL,Cesta prvih borcev 17,Brestanica,8280      ,True,False,False,DECPVR,False,False,False,45.99661,15.47732,1,Cajero automático disponible y funciona sin errores
+BA02957S,0250,TRGOVSKI CENTER,Cesta na Lenivec 5,Sežana,6210      ,True,False,False,DECPVR,False,True,False,45.7065331,13.8664116,1,Cajero automático disponible y funciona sin errores
+BA02958S,0900,SPAR LOGATEC,Cesta talcev 16,Logatec,1370      ,True,False,False,DECPVR,False,False,False,45.91185,14.20584,1,Cajero automático disponible y funciona sin errores
+BA02960S,0900,POSLOVALNICA BEžIGRAD BA1 ,Železna cesta 18,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.06307,14.51356,1,Cajero automático disponible y funciona sin errores
+BA02961S,0900,POSLOVALNICA BEŽIGRAD BA2,Železna cesta 18,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.06307,14.51356,1,Cajero automático disponible y funciona sin errores
+BA02962N,0250,SPAR RABELČJA VAS,Ulica 5. prekomorske 8,Ptuj,2250      ,False,False,True,DECPVR,False,False,False,46.429675,15.871458,3,Impresión de recibo no disponible
+BA02963N,0250,TUŠ,Spodnja Ščavnica 19A,Spodnja Ščavnica,9250      ,True,False,False,DCERPV,False,False,False,46.65161,15.92483,1,Cajero automático disponible y funciona sin errores
+BA02964S,0850,ENOTA BANKE,Dunajska cesta 47,Ljubljana,1000      ,True,False,False,DEC,False,False,False,46.06408,14.50826,1,Cajero automático disponible y funciona sin errores
+BA02965S,0900,MOBILNA POSLOVALNICA NLB,Trg republike 2,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.05005,14.50046,1,Cajero automático disponible y funciona sin errores
+BA02966N,0700,KRAJEVNA SKUPNOST STARA FUŽINA,Stara Fužina 53b,Stara Fužina,4265      ,True,False,False,DECRPV,False,False,False,46.28764,13.89443,0,Cajero automático no disponible
+BA02967S,0900,IKEA,Ulica Ambrožiča Novljana 10,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.065958,14.541048,1,Cajero automático disponible y funciona sin errores
+BA02968N,0250,SPAR LENART,Industrijska ulica 49,Lenart v Slov. goricah,2230      ,True,False,False,DECPVR,False,False,False,46.57563,15.83556,1,Cajero automático disponible y funciona sin errores
+BA02970S,0900,TUŠ ŠKOFLJICA,Ob pošti 29,Škofljica,1291      ,True,False,False,DECPVR,False,False,False,45.985748,14.5727938,1,Cajero automático disponible y funciona sin errores
+BA02971N,0900,OBČINA,Levstikov trg 1,Velike Lašče,1315      ,True,False,False,DECPVR,False,False,False,45.8337687,14.6366797,1,Cajero automático disponible y funciona sin errores
+BA02972N,0900,BS PETROL,Dolenjska cesta 136,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0332471,14.5269305,1,Cajero automático disponible y funciona sin errores
+BA02973S,0900,BIVŠA POSLOVALNICA,Banija 4,Ig,1292      ,True,False,False,DECPVR,False,True,False,45.9589512,14.5271738,1,Cajero automático disponible y funciona sin errores
+BA02974S,0900,PETROL IG,Ljubljanska cesta 69,Ig,1292      ,True,False,False,DECPVR,False,False,False,45.9626904,14.5300062,1,Cajero automático disponible y funciona sin errores
+BA02975C,0250,SPAR RADENCI,Šratovci 63,Radenci,9252      ,True,False,False,DECPVR,False,False,False,46.64739,16.03025,1,Cajero automático disponible y funciona sin errores
+BA02976S,0250,OTP LJUBLJANA CENTER I APG 1,Ajdovščina 4,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0536281,14.5052628,1,Cajero automático disponible y funciona sin errores
+BA02977N,0250,OTP NOVA GORICA C2 NOTRANJI ,Kidričeva ulica 11,Nova Gorica,5000      ,True,False,False,DECPVR,False,True,False,45.95772,13.64871,0,Cajero automático no disponible
+BA02979S,0250,SPAR NM DRSKA,Topliška cesta 10,Novo mesto,8000      ,True,False,False,DECPVR,False,True,False,45.80028,15.15739,1,Cajero automático disponible y funciona sin errores
+BA02982S,0250,SPAR RIBNICA,Hrovača 14A,Ribnica,1310      ,True,False,False,DECPVR,False,True,False,45.73568,14.73271,1,Cajero automático disponible y funciona sin errores
+BA02983N,0250,SPAR TRBOVLJE ,Vodenska cesta 49,Trbovlje,1420      ,True,False,True,DECPVR,False,False,False,46.150153,15.045314,1,Cajero automático disponible y funciona sin errores
+BA02984N,0590,ENOTA BANKE,Ameriška ulica 2,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,46.0686468,14.5409798,1,Cajero automático disponible y funciona sin errores
+BA02986S,0900,UKC KLET, ,,1000      ,True,False,False,DECPVR,False,True,False,46.0537325,14.5213706,1,Cajero automático disponible y funciona sin errores
+BA02987S,0900,IMPERIAL MODA,Potrčeva ulica 4,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0556455,14.5258398,1,Cajero automático disponible y funciona sin errores
+BA02988S,0900,UKC PRITLIČJE,Zaloška cesta 7,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0537325,14.5213706,1,Cajero automático disponible y funciona sin errores
+BA02989S,0900,TRGOVINA KEA,Plac 14,Ljubno ob Savinji,3333      ,True,False,False,DECPVR,False,True,False,46.34484,14.83345,1,Cajero automático disponible y funciona sin errores
+BA02990S,0900,ZADRUŽNI DOM,Solčava 18,Solčava,3335      ,True,False,False,DECPVR,False,False,False,46.4195819,14.6926582,1,Cajero automático disponible y funciona sin errores
+BA02991N,0900,OBČINA LUČE,Luče 106,Luče,3334      ,True,False,False,DECPVR,False,False,False,46.3564041,14.7441566,1,Cajero automático disponible y funciona sin errores
+BA02992S,0900,VUZENICA,Mladinska ulica 4,Vuzenica,2367      ,True,False,False,DECPVR,False,False,False,46.5996457,15.1641859,1,Cajero automático disponible y funciona sin errores
+BA02993C,0900,MUTA,Glavni trg 4B,Muta,2366      ,True,False,False,DECPVR,False,True,False,46.6086789,15.1639271,1,Cajero automático disponible y funciona sin errores
+BA02994S,0900,MERCATOR CENTER,Cesta krških žrtev 132a,Krško,8270      ,True,False,False,DECPVR,False,False,False,45.94309,15.48532,1,Cajero automático disponible y funciona sin errores
+BA02995S,0900,TUŠ GRIČ KRŠKO,Cesta krških žrtev 134d,Krško,8270      ,True,False,False,DECPVR,False,True,False,45.9427126,15.4875158,1,Cajero automático disponible y funciona sin errores
+BA02996S,0900,PETROL,Cesta krških žrtev 136a,Krško,8270      ,True,False,False,DECPVR,False,False,False,45.9412273,15.4848616,1,Cajero automático disponible y funciona sin errores
+BA02997N,0250,VRŠIŠKA 23/2,Vršiška cesta 23,Kranjska Gora,4280      ,True,False,True,PVCEDR,False,False,False,46.48288,13.78733,1,Cajero automático disponible y funciona sin errores
+BA02998S,0850,PE RUDNIK,Ukmarjeva ulica 4 6,Ljubljana,1000      ,True,False,False,DEC,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA02999N,0700,ENOTA BANKE,Novi trg 9,Novo mesto,8000      ,True,False,False,DECRPV,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03001N,0900,MERCATOR,Litijska cesta 262,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,46.0404841,14.5959662,1,Cajero automático disponible y funciona sin errores
+BA03003S,0900,PETROL,Litijska cesta 31,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03005C,0900,BS PETROL,Ljubljanska cesta 74,Slovenska Bistrica,2310      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03006N,0900,ČRENŠOVCI,Zadružna ulica 1,Črenšovci,9232      ,True,False,False,DECPVR,False,True,False,46.5682537,16.2944812,1,Cajero automático disponible y funciona sin errores
+BA03007S,0900,MERCATOR,Velika Polana 111,Velika Polana,9225      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03008N,0900,OBCINA ODRANCI,Panonska ulica 33,Odranci,9233      ,True,False,False,DECPVR,False,False,False,46.5871693,16.2768892,1,Cajero automático disponible y funciona sin errores
+BA03009C,0900,JAGER TURNIŠČE,Industrijska ulica 4A,Turnišče,9224      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03010N,0900,PETROL VAVTA VAS,Vavta vas 1A,Vavta vas,8351      ,True,False,False,DECPVR,False,True,False,45.7827385,15.0739714,1,Cajero automático disponible y funciona sin errores
+BA03011N,0900,OBČINA DOLENJSKE TOPLICE,Sokolski trg 4,Dolenjske Toplice,8350      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03012N,0900,ENOTA BANKE,Grajski trg 7,Žužemberk,8360      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03013S,0830,SUPERNOVA RUDNIK 1,Jurčkova cesta 223,Ljubljana,1000      ,True,False,False,DECRPV,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03014S,0830,SUPERNOVA RUDNIK,Jurčkova cesta 223,Ljubljana,1000      ,True,False,False,DECRPV,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03015N,0900,Market KEA,Senožeče 147,Senožeče,6244      ,True,False,False,DECPVR,False,False,False,45.72058,14.03868,1,Cajero automático disponible y funciona sin errores
+BA03016C,0250,JAGER Pragersko,Ptujska cesta 4,Pragersko,2331      ,True,False,False,DECPVR,False,False,False,46.397456,15.654688,1,Cajero automático disponible y funciona sin errores
+BA03017N,0700,CASINO ADMIRAL MARIBOR,Mlinska ulica 2,Maribor,2000      ,True,False,False,DECRPV,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03018S,0900,MIKLOŠIČEVA,Miklošičeva cesta 30,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03021N,0820,DH JAKOBSKI DOL,Zgornji Jakobski Dol 1b,Zgornji Jakobski Dol,2222      ,True,False,False,DECRPV,False,False,False,46.62829,15.73418,1,Cajero automático disponible y funciona sin errores
+BA03022S,0900,HOTEL VETER,Mariborska cesta 31,Ruše,2342      ,True,False,False,DECPVR,False,False,False,46.540042,15.518299,1,Cajero automático disponible y funciona sin errores
+BA03023S,0250,AVTO KRKA,Zagrebška cesta 85,Maribor,2000      ,True,False,False,DECPVR,False,False,False,46.53243,15.66368,1,Cajero automático disponible y funciona sin errores
+BA03024S,0900,BTC TRŽNICA,Italijanska ulica 7,Ljubljana,1000      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03026C,0900,BIVŠA POSLOVALNICA,Ulica bratov Učakar 60,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03027S,0900,POSLOVNA ZGRADBA,Glavna cesta 28,Mirna,8233      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03028S,0900,MERCATOR,Šentrupert 128,Šentrupert,8232      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03029S,0900,KZ TRGOVINA,Gubčeva cesta 33,Mokronog,8230      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03030N,0900,PETROL ROGAŠOVCI,Sveti Jurij 7a,Rogašovci,9262      ,True,False,False,DECPVR,False,True,False,46.803228,16.0360466,1,Cajero automático disponible y funciona sin errores
+BA03031S,0900,GRAD NA GORIČKEM,Grad 187,Grad,9264      ,True,False,False,DECPVR,False,False,False,46.8014657,16.0918574,0,Cajero automático no disponible
+BA03032S,0900,MERCATOR,Kuzma 26c,Kuzma,9263      ,True,False,False,DECPVR,False,False,False,46.833724,16.0821076,1,Cajero automático disponible y funciona sin errores
+BA03033S,0900,GORNJI PETROVCI,Gornji Petrovci 40c,Gornji Petrovci,9203      ,True,False,False,DECPVR,False,True,False,46.8029979,16.2175543,1,Cajero automático disponible y funciona sin errores
+BA03034S,0900,PREVALJE,Trg 1A,Prevalje,2391      ,True,False,False,DECPVR,False,True,False,46.546643,14.919066,1,Cajero automático disponible y funciona sin errores
+BA03037N,0900,PETROL TRZIN,Ljubljanska cesta 50,Trzin,1236      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03038S,0830,POSLOVALNICA AJDOVŠČINA,Tovarniška cesta 4c,Ajdovščina,5270      ,True,False,False,DECRPV,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03039S,0900,ZD PIRAN,Cankarjevo nabrežje 9a,Piran,6330      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03040N,0900,ZD LUCIJA,Cesta solinarjev 1,Lucija,6320      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03041S,0900,Poslovalnica Dvorni trg,Gosposka ulica 1,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03042S,0900,POSLOVALNICA MARIBOR 2  ,Ulica heroja Bračiča 6,Maribor,2000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03043S,0900,PETROL KROŽIŠČE,Ljubljanska cesta 45,Slovenska Bistrica,2310      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03044S,0900,PETROL GROSUPLJE,Ljubljanska cesta 16A,Grosuplje,1290      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03045N,0700,TC HOLERMOUS,Opekarniška cesta 2,Ormož,2270      ,True,False,True,DECRPV,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03051N,0900,POSLOVALNICA SPEKTRA,Celovška cesta 178,Ljubljana,1000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03052N,0250,MONS,Pot za Brdom 4,Ljubljana,1000      ,True,False,False,PVCEDR,False,False,False,46.051877,14.452157,1,Cajero automático disponible y funciona sin errores
+BA03053N,0700,Trgovina KZ Apače ,Apače 4c,Apače,2270      ,True,False,False,DECRPV,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03054S,0900,Nordijski center Planica,Rateče 167,Rateče,4283      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03055S,0900,POSLOVALNICA MURSKA SOBOTA BA3 ,Trg zmage 7,Murska Sobota,9000      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03056S,0900,PETROL ŠTALONI,Goriška cesta 1b,Dobrovo,5294      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03057N,0250,ŠEMPETER PRI GORICI   ,Polje 12,Šempeter pri Gorici,5290      ,True,False,False,DECPVR,True,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03058S,0850,ENOTA BANKE,Vodnikova ulica 2,Celje,3000      ,True,False,False,DEC,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03059N,0900,Poslovalnica NLB Domžale BA1,Mestni trg 1,Domžale,1230      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03060N,0900,Poslovalnica NLB Domžale BA2,Mestni trg 1,Domžale,1230      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03061S,0900,JAGER Mirna,Glavna cesta 49,Mirna,8233      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03062N,0900,Petrol Zaloke sever,Zaloke 15,Zaloke,8274      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03064N,0250,ODISEJADA 2,Moskovska ulica 11,Ljubljana,1000      ,True,False,True,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03065N,0900,OBČINA RADEČE,Ulica Milana Majcna 1,Radeče,1433      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03066N,0900,POSLOVALNICA NLB STUDENCI MARIBOR,Studenška ulica 104,Maribor,2000      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03067N,0900,NLB ŠOŠTANJ,Trg svobode 5,Šoštanj,3325      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03068N,0900,NLB HRASTNIK,Trg Franca Kozarja 7a,Hrastnik,1430      ,True,False,False,DECPVR,False,True,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03069S,0900,PETROL HRASTNIK,Podkraj 77b,Podkraj,1430      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03070S,0900,DURS HRASTNIK,Log 9,Hrastnik,1430      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03071S,0900,FRIZERSTVO MONI,Trg borcev NOB 13,Dol pri Hrastniku,1431      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03072N,0900,PETROL ŠOŠTANJ,Aškerčeva cesta 7,Šoštanj,3325      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03073C,0900,MERCATOR ŠOŠTANJ,Trg svobode 11,Šoštanj,3325      ,True,False,False,DECPVR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
+BA03074N,0250,POHORSKA VZPENJAČA,Pohorska ulica 60,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,46.532787,15.599622,1,Cajero automático disponible y funciona sin errores
+BA03075N,0250,AVTOBUSNA POSTAJA MARIBOR,Mlinska ulica 1,Maribor,2000      ,True,False,False,PVCEDR,False,False,False,0.0,0.0,1,Cajero automático disponible y funciona sin errores
